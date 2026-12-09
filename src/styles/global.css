@@ -1,0 +1,53 @@
+@import '../tokens/tokens.css';
+@import '../tokens/typography.css';
+@import '../foundations/foundations.css';
+
+@font-face { font-family: 'Sansation'; src: url('/fonts/Sansation-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/fonts/InstrumentSans_600SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/fonts/InstrumentSans_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter_300Light.ttf') format('truetype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter_500Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter_600SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Geist Pixel Square'; src: url('/fonts/GeistPixel-Square.woff2') format('woff2'); font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body, .cj-root {
+  background: var(--cj-theme-color-background-default);
+  color: var(--cj-theme-color-content-default);
+  font-family: var(--cj-theme-typography-body-md-font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco visível consistente (WCAG 2.4.7 / 2.4.13): anel de 2px com 2px de afastamento */
+.cj-root :focus-visible {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+
+/* Texto só para leitores de tela */
+.cj-visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Botão sem estilo nativo */
+.cj-reset-button {
+  appearance: none; background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; color: inherit; cursor: pointer;
+}
+
+/* WCAG 2.3.3: respeita a preferência por menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .cj-root *, .cj-root *::before, .cj-root *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Modo de alto contraste do sistema (Windows) */
+@media (forced-colors: active) {
+  .cj-root :focus-visible { outline-color: Highlight; }
+}

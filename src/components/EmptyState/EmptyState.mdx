@@ -1,0 +1,45 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './EmptyState.stories';
+import { Checklist } from '../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# EmptyState
+
+Ocupa o lugar de uma lista vazia. Diz o que aconteceu e o que fazer.
+
+<Canvas of={Stories.Saved} />
+
+## Exemplos
+
+### Busca sem resultado
+Repete o termo buscado e sugere o próximo passo. É anunciado pelo leitor de tela.
+
+<Canvas of={Stories.NoResults} />
+
+### Erro com ação
+Quando algo falhou, ofereça o botão para tentar de novo.
+
+<Canvas of={Stories.Error} />
+
+## Uso
+
+### Quando usar
+- Lista sem itens, busca sem resultado, conteúdo que não carregou.
+
+### Sempre aponte um caminho
+Diga como a lista vai se encher ou ofereça uma ação.
+
+## Conteúdo
+- Título: o que a pessoa vê, em uma frase. “Nada salvo ainda”.
+- Texto: o que fazer. “Posts, jogos e listas que você salvar vão aparecer aqui”.
+- Sem ponto final, sem culpa: “Não deu para carregar”, não “Você está sem internet”.
+
+## Acessibilidade
+<Checklist items={[
+  'Com live, o estado é anunciado assim que aparece (role="status").',
+  'O ícone é decorativo: o título já diz tudo.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

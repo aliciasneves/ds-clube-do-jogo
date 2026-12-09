@@ -1,0 +1,251 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "default": {
+        "$value": "{color.ink.950}",
+        "$description": "Fundo da página"
+      },
+      "card": {
+        "$value": "{color.violet.975}",
+        "$description": "Cartões de conteúdo sobre a página"
+      },
+      "media": {
+        "$value": "{color.neutral.gray-900}",
+        "$description": "Área atrás de capas e fotos enquanto carregam"
+      },
+      "brand": {
+        "$value": "{color.violet.500}",
+        "$description": "Botão principal e botão Criar"
+      },
+      "overlay": {
+        "scrim": {
+          "$value": "{color.ink-alpha.a60}",
+          "$description": "Escurece a tela atrás de painéis abertos"
+        },
+        "glass": {
+          "$value": "{color.ink-alpha.glass}",
+          "$description": "Vidro regular: controles flutuantes"
+        },
+        "glass-strong": {
+          "$value": "{color.ink-alpha.glass-strong}",
+          "$description": "Vidro denso: menus e painéis"
+        }
+      },
+      "utility": {
+        "success": {
+          "subtle": {
+            "$value": "{color.green.950}",
+            "$description": "Fundo de selo de concluído"
+          }
+        },
+        "danger": {
+          "subtle": {
+            "$value": "{color.red.950}",
+            "$description": "Fundo de selo de erro ou interrompido"
+          }
+        },
+        "attention": {
+          "subtle": {
+            "$value": "{color.amber.950}",
+            "$description": "Fundo de selo de algo em andamento"
+          }
+        }
+      },
+      "default-subtle": {
+        "$value": "{color.violet-400-alpha.a08}",
+        "$description": "Campos, chips e linhas de lista"
+      },
+      "default-raised": {
+        "$value": "{color.violet-400-alpha.a14}",
+        "$description": "Hover e toque em superfícies sutis; blocos dentro de painéis"
+      },
+      "default-selected": {
+        "$value": "{color.violet-400-alpha.a16}",
+        "$description": "Item selecionado em abas, filtros e menus"
+      },
+      "default-strong": {
+        "$value": "{color.ink.900}",
+        "$description": "Fundo de selo neutro"
+      },
+      "card-strong": {
+        "$value": "{color.violet.950}",
+        "$description": "Cartões em destaque e painéis fixos"
+      },
+      "card-pill": {
+        "$value": "{color.violet.925}",
+        "$description": "Pílulas e contadores dentro de cartões"
+      },
+      "media-placeholder": {
+        "$value": "{color.neutral.gray-700}",
+        "$description": "Capa vazia, sem imagem"
+      },
+      "media-scrim": {
+        "$value": "{color.neutral.black-a40}",
+        "$description": "Véu sobre imagens para o texto ficar legível"
+      },
+      "media-scrim-subtle": {
+        "$value": "{color.neutral.black-a15}",
+        "$description": "Véu leve sobre imagens sem texto"
+      },
+      "media-fallback": {
+        "$value": "{color.teal.700}",
+        "$description": "Fundo de clube sem capa"
+      },
+      "brand-subtle": {
+        "$value": "{color.violet.900}",
+        "$description": "Fundo de selos e tags de marca"
+      },
+      "brand-hover": {
+        "$value": "{color.violet.600}",
+        "$description": "Hover do botão principal"
+      }
+    },
+    "content": {
+      "default": {
+        "$value": "{color.violet.50}",
+        "$description": "Texto e ícones principais"
+      },
+      "disabled": {
+        "$value": "{color.violet-50-alpha.a45}",
+        "$description": "Texto e ícones de controles desabilitados"
+      },
+      "brand": {
+        "$value": "{color.violet.400}",
+        "$description": "Links, ícones ativos e realces de marca"
+      },
+      "media": {
+        "$value": "{color.neutral.white}",
+        "$description": "Texto sobre imagens, com véu"
+      },
+      "utility": {
+        "success": {
+          "$value": "{color.green.400}",
+          "$description": "Texto e ícone de concluído"
+        },
+        "danger": {
+          "$value": "{color.red.400}",
+          "$description": "Texto e ícone de erro ou interrompido"
+        },
+        "attention": {
+          "$value": "{color.amber.200}",
+          "$description": "Texto e ícone de algo em andamento"
+        },
+        "success-strong": {
+          "$value": "{color.green.300}",
+          "$description": "Texto de selo forte de concluído"
+        },
+        "danger-strong": {
+          "$value": "{color.red.300}",
+          "$description": "Texto de selo forte de erro"
+        },
+        "attention-strong": {
+          "$value": "{color.amber.100}",
+          "$description": "Texto de selo forte de andamento"
+        }
+      },
+      "default-subtle": {
+        "$value": "{color.violet-50-alpha.a62}",
+        "$description": "Texto de apoio e ícones inativos"
+      },
+      "default-muted": {
+        "$value": "{color.violet-50-alpha.a58}",
+        "$description": "Metadados: datas, anos e contagens"
+      },
+      "brand-strong": {
+        "$value": "{color.violet.100}",
+        "$description": "Texto de selos e tags de marca"
+      },
+      "brand-subtle": {
+        "$value": "{color.violet.200}",
+        "$description": "Ícones de selos de marca"
+      },
+      "brand-knockout": {
+        "$value": "{color.neutral.white}",
+        "$description": "Texto e ícones sobre o roxo da marca"
+      },
+      "media-subtle": {
+        "$value": "{color.neutral.white-a59}",
+        "$description": "Texto de apoio sobre imagens, com véu"
+      },
+      "default-strong": {
+        "$value": "{color.neutral.white}",
+        "$description": "Títulos sobre imagens e selo neutro forte"
+      },
+      "default-knockout": {
+        "$value": "{color.ink.950}",
+        "$description": "Texto sobre superfícies claras, como avatares em tons pastel"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.violet-50-alpha.a12}",
+        "$description": "Divisores decorativos entre áreas"
+      },
+      "neutral": {
+        "$value": "{color.ink.700}",
+        "$description": "Contorno de selo neutro"
+      },
+      "media": {
+        "$value": "{color.neutral.white-a31}",
+        "$description": "Contorno de capas e fotos"
+      },
+      "brand": {
+        "$value": "{color.violet.700}",
+        "$description": "Contorno de selos e tags de marca"
+      },
+      "glass": {
+        "$value": "{color.neutral.white-a08}",
+        "$description": "Contorno de superfícies de vidro"
+      },
+      "utility": {
+        "success": {
+          "$value": "{color.green.800}",
+          "$description": "Contorno de selo de concluído"
+        },
+        "danger": {
+          "$value": "{color.red.800}",
+          "$description": "Contorno de selo de erro"
+        },
+        "attention": {
+          "$value": "{color.amber.700}",
+          "$description": "Contorno de selo de andamento"
+        },
+        "success-strong": {
+          "$value": "{color.green.600}",
+          "$description": "Contorno de selo forte de concluído"
+        },
+        "danger-strong": {
+          "$value": "{color.red.600}",
+          "$description": "Contorno de selo forte de erro"
+        },
+        "attention-strong": {
+          "$value": "{color.amber.500}",
+          "$description": "Contorno de selo forte de andamento"
+        }
+      },
+      "default-strong": {
+        "$value": "{color.violet-50-alpha.a45}",
+        "$description": "Contorno de controles interativos"
+      },
+      "neutral-strong": {
+        "$value": "{color.ink.500}",
+        "$description": "Contorno de selo neutro forte"
+      },
+      "brand-strong": {
+        "$value": "{color.violet.600}",
+        "$description": "Contorno de selos de marca em destaque"
+      }
+    },
+    "dataviz": {
+      "gradient-start": {
+        "$value": "{color.violet.800}",
+        "$description": "Início do gradiente de gráficos e barras de progresso"
+      },
+      "gradient-end": {
+        "$value": "{color.plum.700}",
+        "$description": "Fim do gradiente de gráficos e barras de progresso"
+      }
+    }
+  }
+}

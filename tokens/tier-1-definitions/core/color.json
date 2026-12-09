@@ -1,0 +1,96 @@
+{
+  "color": {
+    "$type": "color",
+    "neutral": {
+      "white": {
+        "$value": "#ffffff"
+      },
+      "black": {
+        "$value": "#000000"
+      },
+      "gray-700": {
+        "$value": "#3a3640",
+        "$description": "Base da capa vazia"
+      },
+      "gray-900": {
+        "$value": "#151515",
+        "$description": "Base do fundo de cartões"
+      },
+      "white-a59": {
+        "$value": "rgba(255, 255, 255, 0.59)"
+      },
+      "white-a31": {
+        "$value": "rgba(255, 255, 255, 0.31)"
+      },
+      "white-a08": {
+        "$value": "rgba(255, 255, 255, 0.08)"
+      },
+      "black-a40": {
+        "$value": "rgba(0, 0, 0, 0.4)"
+      },
+      "black-a15": {
+        "$value": "rgba(0, 0, 0, 0.15)"
+      }
+    },
+    "green": {
+      "300": {
+        "$value": "#57e69c"
+      },
+      "400": {
+        "$value": "#63d99b"
+      },
+      "600": {
+        "$value": "#1e7950"
+      },
+      "800": {
+        "$value": "#204d36"
+      },
+      "950": {
+        "$value": "#062c1b"
+      }
+    },
+    "red": {
+      "300": {
+        "$value": "#ff8c9a"
+      },
+      "400": {
+        "$value": "#fb5b5d"
+      },
+      "600": {
+        "$value": "#99262e"
+      },
+      "800": {
+        "$value": "#4f2026"
+      },
+      "950": {
+        "$value": "#2b1216"
+      }
+    },
+    "amber": {
+      "100": {
+        "$value": "#fff4ab"
+      },
+      "200": {
+        "$value": "#fecf81"
+      },
+      "400": {
+        "$value": "#ffbb45"
+      },
+      "500": {
+        "$value": "#f4ad2d"
+      },
+      "700": {
+        "$value": "#a96a0f"
+      },
+      "950": {
+        "$value": "#633400"
+      }
+    },
+    "teal": {
+      "700": {
+        "$value": "#087686",
+        "$description": "Fundo de clube sem capa (5.32:1 com branco)"
+      }
+    }
+  }
+}

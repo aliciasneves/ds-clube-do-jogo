@@ -1,0 +1,58 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './GameCard.stories';
+import { Checklist, DoDont } from '../../docs/DocBlocks';
+import { GameCard } from './GameCard';
+import { games } from '../../fixtures';
+
+<Meta of={Stories} />
+
+# GameCard
+
+Mostra um jogo com capa, título e ano. O cartão inteiro leva à página do jogo e encolhe levemente ao toque.
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Sem capa
+Quando a capa não carrega, um ícone de controle ocupa o lugar dela.
+
+<Canvas of={Stories.NoCover} />
+
+### Linha
+Versão compacta para listas, com a capa pequena ao lado do texto.
+
+<Canvas of={Stories.Row} />
+
+### Catálogo
+Duas colunas no celular. O selo “Lançamento” marca jogos do ano.
+
+<Canvas of={Stories.GridOfGames} />
+
+## Uso
+
+### Mais opções fica no botão de três pontos
+O botão abre um menu de vidro com ações sobre o jogo. Ele é separado do link do cartão, para não disparar os dois ao mesmo tempo.
+
+### Use títulos completos
+<DoDont
+  doo={<div style={{ width: 150 }}><GameCard game={games[1]} /></div>}
+  dont={<div style={{ width: 150 }}><GameCard game={{ ...games[1], title: 'TW3' }} /></div>}
+  doText="Escreva o nome oficial. O texto quebra em duas linhas se precisar."
+  dontText="Abrevie ou use apelidos."
+/>
+
+## Conteúdo
+- Título: nome oficial do jogo.
+- Ano: ano de lançamento, sem mês.
+
+## Acessibilidade
+<Checklist items={[
+  'O título é o link do cartão. A área clicável cobre o cartão todo, com um só ponto de Tab.',
+  'A capa tem alt vazio: o título ao lado já diz qual é o jogo.',
+  'O botão de opções inclui o jogo no nome: “Mais opções para The Witcher 3”.',
+  'O ano é lido como “Lançado em 2015”.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

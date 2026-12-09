@@ -1,0 +1,64 @@
+{
+  "glass": {
+    "background": {
+      "regular": {
+        "$type": "color",
+        "$value": "{color.ink-alpha.glass}",
+        "$description": "Vidro padrão: controles flutuantes sobre o conteúdo"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.ink-alpha.glass-strong}",
+        "$description": "Vidro denso: menus, painéis e barra de navegação"
+      },
+      "solid": {
+        "$type": "color",
+        "$value": "{color.violet.950}",
+        "$description": "Substituto opaco quando o usuário pede menos transparência"
+      }
+    },
+    "border": {
+      "regular": {
+        "$type": "color",
+        "$value": "{color.neutral.white-a08}"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.violet-50-alpha.a45}",
+        "$description": "Borda em modo de alto contraste"
+      }
+    },
+    "filter": {
+      "regular": {
+        "$type": "other",
+        "$value": "blur(10px) saturate(190%) brightness(1.06)"
+      },
+      "strong": {
+        "$type": "other",
+        "$value": "blur(22px) saturate(190%) brightness(1.04)"
+      }
+    },
+    "rim": {
+      "$type": "shadow",
+      "$value": "inset 1.5px 1.5px 1px -1px rgba(255,255,255,0.6), inset -1.5px -1.5px 1px -1px rgba(255,255,255,0.3), inset 0 0 0 1px rgba(255,255,255,0.07), inset 0 0 14px rgba(255,255,255,0.06), 0 8px 24px rgba(0,0,0,0.28)",
+      "$description": "Borda especular + sombra de elevação"
+    },
+    "sheen": {
+      "$type": "other",
+      "$value": "linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.03) 32%, rgba(255,255,255,0) 55%, rgba(255,255,255,0.05) 100%)",
+      "$description": "Reflexo diagonal da superfície"
+    },
+    "specular": {
+      "$type": "color",
+      "$value": "rgba(255,255,255,0.16)",
+      "$description": "Brilho que acompanha o ponteiro"
+    },
+    "tint": {
+      "brand": {
+        "$type": "color",
+        "$value": "rgba(146,73,247,0.35)",
+        "$description": "Tinta roxa no topo de menus"
+      }
+    }
+  }
+}

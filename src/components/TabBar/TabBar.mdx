@@ -1,0 +1,59 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './TabBar.stories';
+import { Checklist, DoDont } from '../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# TabBar
+
+Barra de navegação principal do app, em vidro transparente, flutuando sobre o conteúdo. Ao abrir o painel Criar, o vidro fica mais denso para o texto ser lido. Ao lado dela fica o botão Criar.
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Painel Criar
+O botão Criar transforma a barra num painel de ações. A pílula encolhe por um instante, estica com mola até o tamanho do painel e as ações aparecem saindo do desfoque. O **+** quica e gira para virar **×**. Toque fora, no **×** ou aperte Esc para fechar.
+
+<Canvas of={Stories.CreatePanel} />
+
+### Recolhida
+Ao rolar a página para baixo, a barra encolhe até um círculo e some atrás do botão Criar, liberando espaço para o conteúdo. Ela volta ao rolar para cima ou quando recebe foco.
+
+<Canvas of={Stories.Collapsed} />
+
+## Uso
+
+### Quando usar
+- Uma vez por tela, fixa no rodapé.
+- Para as 3 a 5 áreas principais do app. Mais do que isso vira menu.
+
+### Cada item é uma tela
+Os itens são links, não abas. Tocar troca de tela e o indicador desliza com mola até o novo item.
+
+<DoDont
+  doo={<span>Clube · Explorar · Diário · Perfil</span>}
+  dont={<span>Jogos · Listas · Pessoas · Posts</span>}
+  doText="Use para as áreas principais do app."
+  dontText="Use para seções de uma mesma tela. Para isso, use SegmentedTabs."
+/>
+
+### O botão Criar reúne o que a pessoa produz
+Publicar, resenhar e anotar ficam juntos num só lugar, sempre à mão.
+
+## Conteúdo
+- Nomeie cada área com um substantivo de uma palavra: “Clube”, “Explorar”.
+- Os nomes não aparecem na barra, mas são lidos pelo leitor de tela. Use os mesmos títulos das telas.
+
+## Acessibilidade
+<Checklist items={[
+  'Fica dentro de um <nav aria-label="Principal">: aparece na lista de regiões do leitor de tela.',
+  'A tela atual tem aria-current="page": o leitor diz “Explorar, página atual”.',
+  'Criar expõe aria-expanded e vira “Fechar” quando o painel está aberto.',
+  'Com o painel aberto, o foco fica preso entre as ações e o botão Fechar. Esc fecha e devolve o foco.',
+  'Recolhida, a barra volta ao receber foco pelo teclado.',
+  'Com “reduzir movimento”, o painel abre com um esmaecimento simples, sem mola.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

@@ -1,0 +1,55 @@
+/* Gerado por scripts/build-tokens.mjs — não edite à mão */
+.cj-typography-title-lg {
+  font-family: var(--cj-theme-typography-title-lg-font-family);
+  font-size: var(--cj-theme-typography-title-lg-font-size);
+  line-height: var(--cj-theme-typography-title-lg-line-height);
+  font-weight: var(--cj-theme-typography-title-lg-font-weight);
+}
+.cj-typography-title-md {
+  font-family: var(--cj-theme-typography-title-md-font-family);
+  font-size: var(--cj-theme-typography-title-md-font-size);
+  line-height: var(--cj-theme-typography-title-md-line-height);
+  font-weight: var(--cj-theme-typography-title-md-font-weight);
+}
+.cj-typography-title-sm {
+  font-family: var(--cj-theme-typography-title-sm-font-family);
+  font-size: var(--cj-theme-typography-title-sm-font-size);
+  line-height: var(--cj-theme-typography-title-sm-line-height);
+  font-weight: var(--cj-theme-typography-title-sm-font-weight);
+}
+.cj-typography-body-md {
+  font-family: var(--cj-theme-typography-body-md-font-family);
+  font-size: var(--cj-theme-typography-body-md-font-size);
+  line-height: var(--cj-theme-typography-body-md-line-height);
+  font-weight: var(--cj-theme-typography-body-md-font-weight);
+}
+.cj-typography-body-sm {
+  font-family: var(--cj-theme-typography-body-sm-font-family);
+  font-size: var(--cj-theme-typography-body-sm-font-size);
+  line-height: var(--cj-theme-typography-body-sm-line-height);
+  font-weight: var(--cj-theme-typography-body-sm-font-weight);
+}
+.cj-typography-label-md {
+  font-family: var(--cj-theme-typography-label-md-font-family);
+  font-size: var(--cj-theme-typography-label-md-font-size);
+  line-height: var(--cj-theme-typography-label-md-line-height);
+  font-weight: var(--cj-theme-typography-label-md-font-weight);
+}
+.cj-typography-label-sm {
+  font-family: var(--cj-theme-typography-label-sm-font-family);
+  font-size: var(--cj-theme-typography-label-sm-font-size);
+  line-height: var(--cj-theme-typography-label-sm-line-height);
+  font-weight: var(--cj-theme-typography-label-sm-font-weight);
+}
+.cj-typography-meta-md {
+  font-family: var(--cj-theme-typography-meta-md-font-family);
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+  font-weight: var(--cj-theme-typography-meta-md-font-weight);
+}
+.cj-typography-meta-sm {
+  font-family: var(--cj-theme-typography-meta-sm-font-family);
+  font-size: var(--cj-theme-typography-meta-sm-font-size);
+  line-height: var(--cj-theme-typography-meta-sm-line-height);
+  font-weight: var(--cj-theme-typography-meta-sm-font-weight);
+}

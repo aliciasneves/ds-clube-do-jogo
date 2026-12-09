@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Builds
+storybook-static/
+dist/
+
+# Logs e cache
+*.log
+npm-debug.log*
+.cache/
+.vite/
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Variáveis de ambiente
+.env
+.env.*

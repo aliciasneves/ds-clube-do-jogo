@@ -1,0 +1,53 @@
+import { Meta } from '@storybook/blocks';
+import { TypeScale } from './TypeScale';
+import { DoDont, Checklist } from '../docs/DocBlocks';
+
+<Meta title="Fundamentos/Tipografia" />
+
+# Tipografia
+
+Duas famílias: **Sansation** para títulos, com personalidade de jogo, e **Inter** para todo o resto, legível em tamanhos pequenos.
+
+<div className="cj-type-hero">
+  <p className="cj-typography-title-lg">Noir & Neon</p>
+  <p className="cj-typography-body-md">Jogo de novembro · 15 membros</p>
+</div>
+
+## Escala
+
+Quatro funções, cada uma com tamanhos próprios. Aplique com a classe `.cj-typography-*`.
+
+<TypeScale />
+
+## Uso
+
+### Títulos
+`title` só para nomes de telas, clubes e seções. Um `title-lg` por tela.
+
+### Corpo
+`body` para textos de leitura: resenhas, descrições, mensagens.
+
+### Rótulos
+`label` para botões, abas e chips.
+
+### Metadados
+`meta` para datas, contagens e informações de apoio.
+
+### Hierarquia pelo tamanho e peso, não pela cor
+<DoDont
+  doo={<div><p className="cj-typography-title-sm" style={{ margin: 0 }}>Grand Theft Auto VI</p><p className="cj-typography-meta-md" style={{ margin: 0, color: 'var(--cj-theme-color-content-default-subtle)' }}>2026</p></div>}
+  dont={<div><p className="cj-typography-body-md" style={{ margin: 0, color: 'var(--cj-theme-color-content-brand)' }}>Grand Theft Auto VI</p><p className="cj-typography-body-md" style={{ margin: 0 }}>2026</p></div>}
+  doText="Use estilos diferentes para título e apoio."
+  dontText="Diferencie só pela cor."
+/>
+
+## Conteúdo
+- Só a primeira letra em maiúscula, em títulos e botões.
+- Sem ponto final em títulos, rótulos e estados vazios.
+
+## Acessibilidade
+<Checklist items={[
+  'Tamanhos em rem: o texto cresce com o zoom de texto do sistema.',
+  'Nada menor que 11px.',
+  'Altura de linha de pelo menos 1.25 em textos de leitura.',
+]} />
