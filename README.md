@@ -2,6 +2,13 @@
 
 Protótipo de um aplicativo para clubes de videogame e seu design system em React, documentado no Storybook.
 
+## Acessar online
+
+- [Protótipo](https://aliciasneves.github.io/ds-clube-do-jogo/prototype/)
+- [Storybook](https://aliciasneves.github.io/ds-clube-do-jogo/storybook/)
+
+A publicação é atualizada automaticamente a cada push na branch `main`.
+
 ## Requisitos
 
 Node.js 24 e npm.
