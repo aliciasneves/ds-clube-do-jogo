@@ -1,0 +1,44 @@
+.cj-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--cj-theme-space-1);
+  block-size: var(--cj-size-24);
+  padding-inline: var(--cj-theme-space-2);
+  border-radius: var(--cj-theme-border-radius-full);
+  font-family: var(--cj-theme-typography-meta-sm-font-family);
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+  font-weight: var(--cj-font-weight-semibold);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.cj-tag__icon { display: inline-flex; }
+/* Gênero: cor do jogo, escurecida até o texto branco passar de 4.5:1, com faixa de luz, facetas e borda refletiva.
+   --cj-tag-accent e --cj-tag-shade vêm da prop hue ou do GenrePills. */
+.cj-tag--genre {
+  --cj-tag-color: var(--cj-tag-accent, var(--cj-component-tag-genre-background));
+  block-size: auto;
+  border: var(--cj-theme-border-width-hairline) solid transparent;
+  background:
+    var(--cj-component-tag-genre-streak) padding-box,
+    var(--cj-component-tag-genre-facets) padding-box,
+    linear-gradient(rgb(0 0 0 / var(--cj-tag-shade, 0.28)), rgb(0 0 0 / var(--cj-tag-shade, 0.28))) padding-box,
+    linear-gradient(var(--cj-tag-color), var(--cj-tag-color)) padding-box,
+    var(--cj-component-tag-genre-rim) border-box,
+    linear-gradient(var(--cj-tag-color), var(--cj-tag-color)) border-box;
+  box-shadow: var(--cj-component-tag-genre-highlight), 0 0 6px color-mix(in srgb, var(--cj-tag-color) 35%, transparent);
+  font-size: var(--cj-theme-typography-meta-sm-font-size);
+  line-height: var(--cj-line-height-18);
+  color: var(--cj-component-tag-genre-text);
+}
+.cj-tag--release {
+  padding-inline-start: var(--cj-theme-space-2);
+  background: var(--cj-theme-color-background-brand);
+  color: var(--cj-theme-color-content-brand-knockout);
+}
+.cj-tag--count {
+  border: var(--cj-theme-border-width-hairline) solid var(--cj-theme-color-border-default);
+  color: var(--cj-theme-color-content-default-subtle);
+  font-weight: var(--cj-font-weight-medium);
+}
+@media (forced-colors: active) { .cj-tag { border: 1px solid CanvasText; background: Canvas; color: CanvasText; box-shadow: none; } }

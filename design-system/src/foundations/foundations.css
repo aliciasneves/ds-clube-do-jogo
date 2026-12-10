@@ -1,0 +1,46 @@
+.cj-table { inline-size: 100%; border-collapse: collapse; font: 13px/1.4 var(--cj-font-family-inter); color: var(--cj-theme-color-content-default); margin-block-end: var(--cj-theme-space-8); }
+.cj-table caption { text-align: start; padding-block-end: var(--cj-theme-space-3); color: var(--cj-theme-color-content-default-subtle); }
+.cj-table th { text-align: start; color: var(--cj-theme-color-content-default-subtle); font-weight: 500; }
+.cj-table th, .cj-table td { padding: var(--cj-theme-space-2) var(--cj-theme-space-3) var(--cj-theme-space-2) 0; border-block-end: 1px solid var(--cj-theme-color-border-default); vertical-align: middle; }
+.cj-sample { display: inline-grid; place-items: center; inline-size: 44px; block-size: 32px; border-radius: 8px; border: 1px solid; font-weight: 600; }
+.cj-fdoc { font-family: var(--cj-font-family-inter); color: var(--cj-theme-color-content-default); max-inline-size: 960px; }
+.cj-fdoc h2 { font: 700 22px/28px var(--cj-font-family-sansation); margin: var(--cj-theme-space-8) 0 var(--cj-theme-space-2); }
+.cj-fdoc p { color: var(--cj-theme-color-content-default-subtle); margin: 0 0 var(--cj-theme-space-4); max-inline-size: 70ch; line-height: 1.5; }
+
+/* Tabelas do MDX no tema escuro */
+.sbdocs .cj-fdoc table tr,
+.sbdocs .cj-fdoc table tr:nth-of-type(2n) { background: transparent; }
+.sbdocs .cj-fdoc table tr:nth-of-type(2n) { background: var(--cj-theme-color-background-default-subtle); }
+.sbdocs .cj-fdoc table th,
+.sbdocs .cj-fdoc table td { color: var(--cj-theme-color-content-default); border-color: var(--cj-theme-color-border-default); }
+.cj-type-hero { padding: var(--cj-theme-space-8); border-radius: 22px; background: var(--cj-theme-color-background-default-subtle); margin-block: var(--cj-theme-space-4); }
+.cj-type-hero p { margin: 0; }
+
+/* Tabela de cores */
+.cj-swatch-table { table-layout: fixed; }
+.cj-swatch-table th:nth-child(1) { inline-size: 72px; }
+.cj-swatch-table th:nth-child(2) { inline-size: 55%; }
+.cj-swatch__chip { display: block; inline-size: 40px; block-size: 40px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.12); overflow: hidden; }
+.cj-swatch__chip > span { display: block; block-size: 100%; }
+.cj-swatch__name { display: block; font-size: 12px; color: var(--cj-theme-color-content-default); overflow-wrap: anywhere; background: none !important; padding: 0 !important; }
+.cj-swatch__ref { display: block; margin-block-start: var(--cj-theme-space-1); font-size: 12px; color: var(--cj-theme-color-content-default-muted); overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .cj-swatch-table th:nth-child(3), .cj-swatch-table td:nth-child(3) { display: none; }
+  .cj-swatch-table th:nth-child(2) { inline-size: auto; }
+}
+
+/* Galeria da paleta */
+.cj-palette { display: grid; gap: var(--cj-theme-space-8); margin-block: var(--cj-theme-space-4) var(--cj-theme-space-8); }
+.cj-palette__title { margin: 0 0 var(--cj-theme-space-3) !important; font: 700 18px/normal Inter, system-ui, sans-serif !important; color: #fff !important; }
+.cj-palette__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: var(--cj-theme-space-5) var(--cj-theme-space-3); list-style: none; margin: 0 !important; padding: 0 !important; }
+.cj-palette__item { display: grid; gap: var(--cj-theme-space-1); min-inline-size: 0; align-content: start; margin: 0 !important; padding: 0 !important; }
+.cj-palette__chip { margin-block-end: var(--cj-theme-space-2); }
+.cj-palette__chip {
+  display: block; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  /* xadrez para mostrar a transparência das cores com alfa */
+  background: repeating-conic-gradient(#1c1032 0% 25%, #110821 0% 50%) 50% / 12px 12px;
+}
+.cj-palette__chip > span { display: block; block-size: 100%; }
+.cj-palette__name { font: 500 13px/18px var(--cj-font-family-inter) !important; color: var(--cj-theme-color-content-default); }
+.cj-palette__value { font: 400 12px/18px var(--cj-font-family-inter) !important; color: var(--cj-theme-color-content-default-muted); overflow-wrap: anywhere; }

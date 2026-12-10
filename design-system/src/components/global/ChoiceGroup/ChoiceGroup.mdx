@@ -1,0 +1,47 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './ChoiceGroup.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# ChoiceGroup
+
+Grupo de pílulas para escolher uma opção entre poucas. A escolha vale na hora, sem botão de confirmar. Cada pílula é um [ChoiceButton](?path=/docs/componentes-gerais-choicebutton--documentação): estados, tons e superfícies estão documentados lá.
+
+<Canvas of={Stories.RSVP} />
+
+## Exemplos
+
+### Ícone e contagem
+Para o status no jogo do mês: quantas pessoas estão jogando, pausaram ou finalizaram.
+
+<Canvas of={Stories.GameStatus} />
+
+### Sobre cartão
+Com `surface="card"`, as pílulas sem seleção ganham fundo escuro translúcido e contorno claro, para ler bem sobre a capa do jogo. A opção marcada troca o ícone pela versão preenchida.
+
+<Canvas of={Stories.OnCard} />
+
+## Uso
+
+### Quando usar
+- De 2 a 4 opções que cabem numa linha.
+- Quando a escolha é imediata: presença no encontro, status no jogo.
+
+### Quando não usar
+- Para filtrar uma lista. Use `FilterChip`.
+- Para mais de 4 opções. Use um `Menu`.
+
+## Conteúdo
+- Respostas curtas, na voz da pessoa: “Sim”, “Talvez”, “Não”.
+
+## Acessibilidade
+<Checklist items={[
+  'Padrão WAI-ARIA Radio Group: o grupo tem nome e cada pílula é um radio.',
+  '← → movem e marcam. Só a opção marcada entra no Tab.',
+  'Contagens são lidas junto: “Jogando, 9 jogando”.',
+  'A opção marcada muda fundo e borda, não só cor do texto.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

@@ -1,0 +1,48 @@
+.cj-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-block-size: var(--cj-theme-target-default);
+  border-radius: var(--cj-theme-border-radius-md);
+  background: var(--cj-theme-color-background-default-subtle);
+}
+.cj-search:focus-within {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+.cj-search__icon {
+  position: absolute;
+  inset-inline-start: var(--cj-theme-space-3);
+  color: var(--cj-theme-color-content-default-subtle);
+  pointer-events: none;
+}
+.cj-search__input {
+  appearance: none;
+  flex: 1;
+  min-inline-size: 0;
+  block-size: var(--cj-theme-target-default);
+  padding-inline: var(--cj-theme-space-10) var(--cj-theme-space-2);
+  border: 0;
+  background: transparent;
+  color: var(--cj-theme-color-content-default);
+  font-family: var(--cj-theme-typography-body-md-font-family);
+  font-size: var(--cj-font-size-16); /* 16px evita zoom automático no iOS */
+  line-height: var(--cj-theme-typography-body-md-line-height);
+}
+.cj-search__input::placeholder { color: var(--cj-theme-color-content-default-muted); opacity: 1; }
+.cj-search__input:focus-visible { outline: none; } /* o anel fica no container via :focus-within */
+.cj-search__input::-webkit-search-cancel-button { display: none; }
+.cj-search__clear {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  inline-size: var(--cj-theme-target-default);
+  block-size: var(--cj-theme-target-default);
+  border: 0;
+  border-radius: var(--cj-theme-border-radius-md);
+  background: transparent;
+  color: var(--cj-theme-color-content-default-subtle);
+  cursor: pointer;
+}
+.cj-search__clear:hover { color: var(--cj-theme-color-content-default); }
+@media (forced-colors: active) { .cj-search { border: 1px solid FieldText; } }

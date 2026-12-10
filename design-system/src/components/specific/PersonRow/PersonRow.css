@@ -1,0 +1,18 @@
+.cj-person { display: flex; align-items: center; gap: var(--cj-theme-space-3); }
+.cj-person__text { flex: 1; min-inline-size: 0; display: grid; gap: var(--cj-theme-space-1); }
+.cj-person__name, .cj-person__meta { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cj-person__name {
+  font-family: var(--cj-theme-typography-body-md-font-family);
+  font-size: var(--cj-theme-typography-body-md-font-size);
+  line-height: var(--cj-theme-typography-body-md-line-height);
+  font-weight: var(--cj-font-weight-semibold);
+}
+.cj-person__meta {
+  color: var(--cj-theme-color-content-default-subtle);
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+}
+/* Seguir: Button ghost, sem borda. Encosta na margem direita como no app. */
+.cj-person__follow.cj-button--md { padding-inline: var(--cj-theme-space-3); margin-inline-end: calc(-1 * var(--cj-theme-space-2)); }
+/* Seguindo: texto claro em vez de roxo */
+.cj-person__follow.is-following { color: var(--cj-theme-color-content-default); }

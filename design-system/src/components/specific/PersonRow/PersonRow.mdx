@@ -1,0 +1,40 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './PersonRow.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# PersonRow
+
+Linha com avatar, nome, contexto e botão Seguir.
+
+<Canvas of={Stories.NotFollowing} />
+
+## Exemplos
+
+### Seguindo
+O botão vira “Seguindo”, com fundo neutro. Tocar de novo deixa de seguir.
+
+<Canvas of={Stories.Following} />
+
+## Uso
+
+### Quando usar
+- Em listas de pessoas: sugestões, membros, resultados de busca.
+
+### Diga por que a pessoa aparece
+A linha de contexto explica a ligação: um clube em comum, quantos clubes ela tem.
+
+## Conteúdo
+- Nome como a pessoa escreveu no perfil.
+- Contexto curto: “Clube das Quintas”, “3 clubes”.
+
+## Acessibilidade
+<Checklist items={[
+  'O botão diz o que faz e com quem: “Seguir Ana Ribeiro”.',
+  'O texto visível do botão faz parte do nome lido (WCAG 2.5.3).',
+  'O avatar é decorativo: o nome já está escrito ao lado.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

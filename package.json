@@ -5,10 +5,10 @@
   "type": "module",
   "description": "Design System do Clube do Jogo — tokens em três camadas, componentes React acessíveis (WCAG 2.2 AA) e Storybook.",
   "scripts": {
-    "tokens": "node scripts/build-tokens.mjs && node scripts/check-contrast.mjs",
+    "tokens": "cd design-system && node scripts/build-tokens.mjs && node scripts/build-game-color.mjs && node scripts/build-themes.mjs && node scripts/check-contrast.mjs",
     "storybook": "npm run tokens && storybook dev -p 6006 --no-open",
     "build-storybook": "npm run tokens && storybook build",
-    "test:a11y": "node scripts/check-contrast.mjs"
+    "test:a11y": "node design-system/scripts/check-contrast.mjs"
   },
   "dependencies": {
     "@tabler/icons-react": "3.24.0",

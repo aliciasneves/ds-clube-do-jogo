@@ -1,0 +1,83 @@
+import { Meta } from '@storybook/blocks';
+import { Stage, Checklist } from './docs/DocBlocks';
+import { Button } from './components/global/Button/Button';
+import { IconButton } from './components/global/IconButton/IconButton';
+import { IconUpload, IconPlus } from './icons';
+
+<Meta title="Introdução" />
+
+# Clube do Jogo
+
+Design system do app Clube do Jogo: tokens, componentes React e padrões de uso para telas escuras, em vidro, com movimento de mola.
+
+<Stage height={220}>
+  <Button icon={<IconPlus size={20} stroke={2} />}>Publicar</Button>
+  <Button variant="glass">Ver encontro</Button>
+  <IconButton label="Compartilhar" icon={<IconUpload size={22} stroke={2} />} />
+</Stage>
+
+## Princípios
+
+### Vidro sobre o conteúdo
+Capas de jogos e fotos ocupam a tela. Os controles flutuam por cima, em vidro, e deixam a imagem aparecer.
+
+### Movimento que responde
+Cada toque tem resposta física: botões encolhem, indicadores deslizam, painéis nascem do botão que os abriu.
+
+### Acessível por padrão
+Todo componente atende ao WCAG 2.2 nível AA sem configuração extra. Preferências do sistema, como reduzir movimento e transparência, são respeitadas.
+
+## Como usar
+
+```bash
+npm install
+npm run storybook
+```
+
+```tsx
+import '@clube-do-jogo/design-system/styles/global.css';
+import { Button, TabBar } from '@clube-do-jogo/design-system';
+```
+
+O tema fica no `<html>`: `roxo` (padrão), `vermelho` ou `rosa`.
+
+```html
+<html data-theme="rosa">
+```
+
+## Onde encontrar
+O sistema tem cinco níveis, do mais básico ao mais composto.
+
+| Nível | O que tem |
+|---|---|
+| **Fundamentos** | Cor, tipografia, espaço e forma, vidro, movimento |
+| **Padrões** | Como resolver situações que se repetem, combinando componentes: escolha única, cor do jogo, controles sobre imagens |
+| **Componentes gerais** | Peças comuns, sem regra de negócio: Button, Tag, Menu, TabBar. Servem em qualquer tela. |
+| **Componentes específicos** | Peças do domínio do Clube do Jogo, montadas com os gerais: cards de jogo, capa, votação, pessoa. |
+| **Templates** | Telas completas montadas só com o sistema |
+
+### Geral ou específico
+Um componente é geral se faria sentido em outro app sem mudar nada. Se ele conhece jogos, clubes, votos ou pessoas, é específico. Específicos podem usar gerais; gerais nunca usam específicos.
+
+No código, os gerais ficam em `src/components/global` e os específicos em `src/components/specific`.
+
+## Tokens
+Os tokens têm três camadas. Componentes usam só as duas últimas.
+
+| Camada | O que guarda | Exemplo |
+|---|---|---|
+| **Definições** | Valores crus: paleta, escalas | `--cj-color-brand-400` |
+| **Uso** | A função de cada valor | `--cj-theme-color-content-brand` |
+| **Componente** | Exceções de um componente | `--cj-component-focus-ring-color` |
+
+`npm run tokens` gera o CSS e reprova o build se algum par de cores ficar abaixo do contraste mínimo.
+
+## Acessibilidade
+<Checklist items={[
+  'Texto com contraste de 4.5:1 ou mais. Bordas de controle e foco com 3:1 ou mais.',
+  'Tudo funciona pelo teclado, nos padrões WAI-ARIA.',
+  'Anel de foco de 2px visível em todo elemento interativo.',
+  'Alvos de toque de 44px, ou 36px no tamanho compacto.',
+  'Respeita reduzir movimento, reduzir transparência, aumentar contraste e alto contraste.',
+  'Cada exemplo roda testes de teclado e o verificador axe (WCAG 2.2 A e AA).',
+]} />

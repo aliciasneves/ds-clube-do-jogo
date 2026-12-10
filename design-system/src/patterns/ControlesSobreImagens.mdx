@@ -1,0 +1,47 @@
+import { Meta, Canvas } from '@storybook/blocks';
+import * as ClubGameCoverStories from '../components/specific/ClubGameCover/ClubGameCover.stories';
+import * as ChoiceGroupStories from '../components/global/ChoiceGroup/ChoiceGroup.stories';
+import { Checklist } from '../docs/DocBlocks';
+
+<Meta title="Padrões/Controles sobre imagens" />
+
+# Controles sobre imagens
+
+Capas e fotos ocupam a tela. Texto e controles ficam por cima e precisam ler bem com qualquer imagem atrás, clara ou escura.
+
+<Canvas of={ClubGameCoverStories.Full} />
+
+## Qual camada usar
+
+| O que vai por cima da imagem | Use |
+|---|---|
+| Botão de ícone flutuante | [IconButton](?path=/docs/componentes-gerais-iconbutton--documentação) `glass` |
+| Painel com título e dados | Vidro denso, como o painel do [ClubGameCover](?path=/docs/componentes-específicos-clubgamecover--documentação) |
+| Escolha sobre a capa | [ChoiceGroup](?path=/docs/componentes-gerais-choicegroup--documentação) com `surface="card"` |
+| Tags de gênero | [Tag](?path=/docs/componentes-gerais-tag--documentação) `genre`, que escurece até o texto passar de 4.5:1 |
+| Texto solto sobre a capa | Véu escuro `media-scrim` atrás do texto |
+| Barra de navegação sobre a lista | [TabBar](?path=/docs/componentes-gerais-tabbar--documentação): vidro escurecido e véu no rodapé |
+
+<Canvas of={ChoiceGroupStories.OnCard} />
+
+## Regras
+
+### Calcule o contraste no pior caso
+A imagem atrás muda. Verifique o texto com um fundo branco atrás do vidro ou do véu, não só com a capa do exemplo.
+
+### Vidro só nos controles
+Texto longo, como uma resenha, vai numa superfície sólida. Vidro serve para botões, barras e painéis curtos. Veja [Vidro](?path=/docs/fundamentos-vidro--documentação).
+
+### Não empilhe vidro sobre vidro
+Dentro de um painel de vidro, use fundos sólidos sutis. Duas camadas de desfoque viram uma mancha.
+
+### Controle sem seleção também precisa de fundo
+Sobre a capa, a opção sem seleção ganha fundo escuro translúcido e contorno claro. Sem isso, ela some numa capa clara.
+
+## Acessibilidade
+<Checklist items={[
+  'Texto acima de 4.5:1 e ícones e bordas acima de 3:1, com fundo branco atrás.',
+  'Com “reduzir transparência”, o vidro vira uma superfície sólida.',
+  'Com “aumentar contraste”, o vidro ganha borda visível.',
+  'Imagens de capa ao lado de texto que já nomeia o jogo são decorativas: o leitor de tela não repete o nome.',
+]} />

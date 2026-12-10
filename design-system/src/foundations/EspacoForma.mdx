@@ -1,0 +1,51 @@
+import { Meta } from '@storybook/blocks';
+import { ValueTable, byPrefix } from './TokenTable';
+import { Checklist } from '../docs/DocBlocks';
+
+<Meta title="Fundamentos/Espaço e forma" />
+
+# Espaço e forma
+
+Tudo se alinha a uma grade de 4px. Cantos são arredondados e concêntricos: quanto mais para dentro, menor o raio.
+
+## Unidades
+
+Os valores são pensados em px e entregues em `rem` (16px = 1rem). Assim espaços, alvos e raios crescem junto com o texto quando a pessoa aumenta a letra no sistema. Só as bordas finas (1px, 1.5px e 2px) ficam em px.
+
+O layout se adapta à largura da tela com grade e flex: colunas que se reorganizam, linhas que quebram e larguras máximas. Não há tamanhos fixos de tela.
+
+## Espaçamento
+
+Todo padding, margin, gap e inset usa a escala `space`. O número do token vezes 4 dá o valor: `space-4` é 16px. Não há passos fora da grade.
+
+- `space-1` (4px): entre ícone e texto, entre pílulas.
+- `space-2` (8px): entre elementos dentro de um componente.
+- `space-3` (12px): entre itens de uma lista.
+- `space-4` (16px): padding de cartões e margem lateral das telas.
+- `space-6` (24px): entre seções.
+
+<ValueTable list={byPrefix('cj-theme-space')} preview={(t) => <span style={{ display: 'block', height: 12, width: `var(--${t.name})`, background: 'var(--cj-theme-color-background-brand)', borderRadius: 2 }} />} />
+
+## Raio
+
+`full` para botões, chips e a barra de navegação. `xl` para cartões e painéis. Dentro de um painel, use o raio do painel menos o respiro interno.
+
+<ValueTable list={byPrefix('cj-theme-border-radius')} preview={(t) => <span style={{ display: 'block', width: 48, height: 32, borderRadius: `var(--${t.name})`, border: '2px solid var(--cj-theme-color-content-brand)' }} />} />
+
+## Alvos de toque
+
+Todo elemento tocável tem 44px. Em listas densas e dentro de cartões, 36px.
+
+<ValueTable list={byPrefix('cj-theme-target')} />
+
+## Ícones
+
+Ícones Tabler com traço de 2px. 20px dentro de chips e campos, 24px na navegação.
+
+<ValueTable list={byPrefix('cj-theme-icon')} />
+
+## Acessibilidade
+<Checklist items={[
+  'Alvos de 44px e 36px, acima do mínimo de 24px (WCAG 2.5.8).',
+  'Espaços, alvos e raios em rem crescem com o tamanho de letra do sistema (WCAG 1.4.4).',
+]} />

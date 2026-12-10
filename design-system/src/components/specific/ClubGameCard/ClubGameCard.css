@@ -1,0 +1,142 @@
+/* Cartão de jogo do clube. Fundo: capa desfocada sob dois véus, para o texto ter contraste com qualquer capa. */
+.cj-club-game {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  overflow: hidden;
+  border-radius: var(--cj-component-club-game-card-radius);
+  background: var(--cj-component-club-game-card-background);
+  color: var(--cj-theme-color-content-media);
+  text-decoration: none;
+}
+.cj-club-game__backdrop { position: absolute; inset: 0; z-index: -1; }
+.cj-club-game__backdrop img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  filter: var(--cj-component-club-game-card-backdrop-blur);
+  transform: scale(1.1);
+}
+/* Os dois véus numa camada só, acima da imagem (a imagem tem transform e criaria outra camada). */
+.cj-club-game__backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--cj-component-club-game-card-tint), var(--cj-component-club-game-card-tint)),
+    linear-gradient(var(--cj-component-club-game-card-scrim), var(--cj-component-club-game-card-scrim));
+}
+
+/* Texto */
+.cj-club-game__info { display: flex; flex-direction: column; flex: 1; min-inline-size: 0; }
+.cj-club-game__info--spread { justify-content: space-between; gap: var(--cj-theme-space-4); }
+.cj-club-game__overline {
+  margin: 0;
+  font-family: var(--cj-theme-typography-meta-md-font-family);
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+  color: var(--cj-theme-color-content-media-subtle);
+  font-variant-numeric: tabular-nums;
+}
+.cj-club-game__title, .cj-club-game__shelf-title {
+  margin: var(--cj-theme-space-1) 0 0;
+  font-family: var(--cj-theme-typography-title-lg-font-family);
+  font-weight: var(--cj-font-weight-bold);
+  color: var(--cj-theme-color-content-media);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cj-club-game__title { font-size: var(--cj-component-club-game-card-title-size); line-height: var(--cj-component-club-game-card-title-line-height); }
+.cj-club-game__shelf-title { font-size: var(--cj-component-club-game-card-shelf-title-size); line-height: var(--cj-component-club-game-card-shelf-title-line-height); }
+.cj-club-game__year {
+  margin: 0;
+  font-family: var(--cj-theme-typography-body-sm-font-family);
+  font-size: var(--cj-theme-typography-body-sm-font-size);
+  line-height: var(--cj-theme-typography-body-sm-line-height);
+  color: var(--cj-theme-color-content-media-subtle);
+  font-variant-numeric: tabular-nums;
+}
+.cj-club-game__genres { margin-block-start: var(--cj-theme-space-2); }
+
+/* Link estendido: o cartão inteiro abre o jogo; botões e opções ficam por cima. */
+.cj-club-game__link { color: inherit; text-decoration: none; }
+.cj-club-game__link::after { content: ''; position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
+.cj-club-game__link:focus-visible { outline: none; }
+.cj-club-game__link:focus-visible::after {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: calc(-1 * var(--cj-component-focus-ring-width));
+}
+.cj-club-game__action, .cj-club-game__status { position: relative; z-index: 1; }
+
+/* Jogo do mês e mês passado */
+.cj-club-game--current, .cj-club-game--month {
+  flex-direction: column;
+  gap: var(--cj-theme-space-3);
+  padding: var(--cj-component-club-game-card-padding);
+}
+.cj-club-game__row { display: flex; gap: var(--cj-theme-space-4); }
+.cj-club-game__row > .cj-club-cover { align-self: center; }
+.cj-club-game__progress { display: flex; gap: var(--cj-theme-space-2); margin: 0; padding: 0; list-style: none; }
+/* As pílulas do progresso são ChoiceButton só leitura (surface card). */
+
+/* Estante: linha */
+.cj-club-game--shelf { align-items: center; gap: var(--cj-theme-space-4); padding: var(--cj-component-club-game-card-padding); }
+.cj-club-game__rate { display: flex; align-items: center; flex-wrap: wrap; gap: var(--cj-theme-space-2); }
+.cj-club-game__rate--shelf { margin-block-start: var(--cj-theme-space-2); }
+.cj-club-game__stars { display: inline-flex; gap: var(--cj-theme-space-1); }
+.cj-club-game__stars > span { display: inline-flex; }
+.cj-club-game__star--on { color: var(--cj-component-club-game-card-star); }
+.cj-club-game__star--off { color: var(--cj-component-club-game-card-star-empty); }
+.cj-club-game__done { display: flex; align-items: center; gap: var(--cj-theme-space-2); margin-block-start: var(--cj-theme-space-3); }
+.cj-club-game__done-text { font-size: var(--cj-theme-typography-body-sm-font-size); line-height: var(--cj-theme-typography-body-sm-line-height); color: var(--cj-theme-color-content-media); font-variant-numeric: tabular-nums; }
+
+/* Estante: mosaico (sem fundo) */
+.cj-club-game--tile {
+  flex-direction: column;
+  inline-size: 100%;
+  overflow: visible;
+  background: none;
+  border-radius: var(--cj-theme-border-radius-md);
+  color: var(--cj-theme-color-content-default);
+}
+/* Uma linha só: títulos longos são truncados para os mosaicos da mesma fileira ficarem alinhados */
+.cj-club-game__tile-title {
+  margin-block-start: var(--cj-theme-space-2);
+  font-family: var(--cj-theme-typography-title-lg-font-family);
+  font-weight: var(--cj-font-weight-bold);
+  font-size: var(--cj-font-size-16);
+  line-height: var(--cj-line-height-20);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cj-club-game__tile-meta {
+  margin-block-start: var(--cj-theme-space-1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+  color: var(--cj-theme-color-content-default-subtle);
+  font-variant-numeric: tabular-nums;
+}
+.cj-club-game__tile-meta--tight { margin-block-start: 0; }
+.cj-club-game--tile .cj-club-game__rate { flex-wrap: nowrap; margin-block-start: var(--cj-theme-space-1); }
+.cj-club-game__tile-rate { font-size: var(--cj-theme-typography-meta-md-font-size); line-height: var(--cj-theme-typography-meta-md-line-height); font-variant-numeric: tabular-nums; }
+
+/* Foco em cartões que são um link só */
+.cj-club-game--shelf:focus-visible, .cj-club-game--tile:focus-visible {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+
+@media (forced-colors: active) {
+  .cj-club-game { border: 1px solid CanvasText; }
+}
+
+/* Contagem de quem finalizou: ícone de pessoas antes do número, como em “6/15 votaram” */
+.cj-club-game__count { display: flex; align-items: center; gap: var(--cj-theme-space-1); }
+.cj-club-game__count > svg { flex: none; }
+.cj-club-game__count-text { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

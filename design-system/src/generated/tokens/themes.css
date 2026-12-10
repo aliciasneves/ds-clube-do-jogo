@@ -1,0 +1,79 @@
+/* Gerado por scripts/build-themes.mjs — não edite à mão */
+
+[data-theme="vermelho"] {
+  --cj-color-brand-50: rgb(255, 209, 205);
+  --cj-color-brand-100: rgb(255, 221, 210);
+  --cj-color-brand-200: rgb(255, 184, 170);
+  --cj-color-brand-400: rgb(248, 91, 97);
+  --cj-color-brand-500: rgb(232, 0, 66);
+  --cj-color-brand-600: rgb(191, 0, 45);
+  --cj-color-brand-700: rgb(145, 0, 42);
+  --cj-color-brand-800: rgb(102, 0, 29);
+  --cj-color-brand-900: rgb(88, 0, 26);
+  --cj-color-brand-925: rgb(62, 15, 18);
+  --cj-color-brand-950: rgb(48, 8, 13);
+  --cj-color-brand-975: rgb(32, 4, 6);
+  --cj-color-ink-500: rgb(94, 59, 57);
+  --cj-color-ink-700: rgb(55, 31, 30);
+  --cj-color-ink-900: rgb(23, 5, 5);
+  --cj-color-ink-950: rgb(15, 2, 3);
+  --cj-color-ink-990: rgb(14, 0, 0);
+  --cj-color-accent-500: rgb(161, 121, 0);
+  --cj-color-accent-700: rgb(122, 71, 0);
+  --cj-color-brand-50-alpha-a12: rgba(255, 209, 205, 0.12);
+  --cj-color-brand-50-alpha-a16: rgba(255, 209, 205, 0.16);
+  --cj-color-brand-50-alpha-a25: rgba(255, 209, 205, 0.25);
+  --cj-color-brand-50-alpha-a45: rgba(255, 209, 205, 0.45);
+  --cj-color-brand-50-alpha-a58: rgba(255, 209, 205, 0.58);
+  --cj-color-brand-50-alpha-a62: rgba(255, 209, 205, 0.62);
+  --cj-color-brand-400-alpha-a08: rgba(248, 91, 97, 0.08);
+  --cj-color-brand-400-alpha-a14: rgba(248, 91, 97, 0.14);
+  --cj-color-brand-400-alpha-a16: rgba(248, 91, 97, 0.16);
+  --cj-color-ink-alpha-a32: rgba(14, 0, 0, 0.32);
+  --cj-color-ink-alpha-a60: rgba(14, 0, 0, 0.6);
+  --cj-color-ink-alpha-a72: rgba(15, 2, 3, 0.72);
+  --cj-color-ink-alpha-glass: rgba(32, 24, 24, 0.56);
+  --cj-color-ink-alpha-glass-strong: rgba(16, 5, 5, 0.84);
+  --cj-color-brand-500-alpha-a34: rgba(232, 0, 66, 0.34);
+  --cj-color-brand-500-alpha-a35: rgba(232, 0, 66, 0.35);
+  --cj-color-brand-500-alpha-a45: rgba(232, 0, 66, 0.45);
+}
+
+[data-theme="rosa"] {
+  --cj-color-brand-50: rgb(255, 207, 222);
+  --cj-color-brand-100: rgb(255, 220, 222);
+  --cj-color-brand-200: rgb(255, 181, 197);
+  --cj-color-brand-400: rgb(239, 91, 157);
+  --cj-color-brand-500: rgb(222, 6, 140);
+  --cj-color-brand-600: rgb(184, 0, 108);
+  --cj-color-brand-700: rgb(139, 0, 89);
+  --cj-color-brand-800: rgb(96, 4, 62);
+  --cj-color-brand-900: rgb(83, 0, 56);
+  --cj-color-brand-925: rgb(59, 15, 36);
+  --cj-color-brand-950: rgb(46, 9, 28);
+  --cj-color-brand-975: rgb(30, 4, 17);
+  --cj-color-ink-500: rgb(92, 58, 70);
+  --cj-color-ink-700: rgb(54, 31, 39);
+  --cj-color-ink-900: rgb(22, 5, 12);
+  --cj-color-ink-950: rgb(14, 2, 7);
+  --cj-color-ink-990: rgb(13, 0, 3);
+  --cj-color-accent-500: rgb(191, 105, 0);
+  --cj-color-accent-700: rgb(151, 47, 0);
+  --cj-color-brand-50-alpha-a12: rgba(255, 207, 222, 0.12);
+  --cj-color-brand-50-alpha-a16: rgba(255, 207, 222, 0.16);
+  --cj-color-brand-50-alpha-a25: rgba(255, 207, 222, 0.25);
+  --cj-color-brand-50-alpha-a45: rgba(255, 207, 222, 0.45);
+  --cj-color-brand-50-alpha-a58: rgba(255, 207, 222, 0.58);
+  --cj-color-brand-50-alpha-a62: rgba(255, 207, 222, 0.62);
+  --cj-color-brand-400-alpha-a08: rgba(239, 91, 157, 0.08);
+  --cj-color-brand-400-alpha-a14: rgba(239, 91, 157, 0.14);
+  --cj-color-brand-400-alpha-a16: rgba(239, 91, 157, 0.16);
+  --cj-color-ink-alpha-a32: rgba(13, 0, 3, 0.32);
+  --cj-color-ink-alpha-a60: rgba(13, 0, 3, 0.6);
+  --cj-color-ink-alpha-a72: rgba(14, 2, 7, 0.72);
+  --cj-color-ink-alpha-glass: rgba(31, 24, 27, 0.56);
+  --cj-color-ink-alpha-glass-strong: rgba(15, 5, 9, 0.84);
+  --cj-color-brand-500-alpha-a34: rgba(222, 6, 140, 0.34);
+  --cj-color-brand-500-alpha-a35: rgba(222, 6, 140, 0.35);
+  --cj-color-brand-500-alpha-a45: rgba(222, 6, 140, 0.45);
+}

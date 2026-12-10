@@ -1,0 +1,77 @@
+.cj-button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--cj-theme-space-2);
+  border: 0;
+  border-radius: var(--cj-theme-border-radius-full);
+  font-family: var(--cj-theme-typography-body-md-font-family);
+  font-size: var(--cj-theme-typography-body-md-font-size);
+  line-height: var(--cj-theme-typography-body-md-line-height);
+  font-weight: var(--cj-font-weight-semibold);
+  cursor: pointer;
+  transition: background-color var(--cj-theme-animation-duration-quick) var(--cj-theme-animation-easing-out);
+}
+.cj-button--md { min-block-size: var(--cj-theme-target-default); padding-inline: var(--cj-theme-space-5); }
+.cj-button--sm {
+  min-block-size: var(--cj-theme-target-small);
+  padding-inline: var(--cj-theme-space-4);
+  font-family: var(--cj-theme-typography-label-md-font-family);
+  font-size: var(--cj-theme-typography-label-md-font-size);
+  line-height: var(--cj-theme-typography-label-md-line-height);
+}
+.cj-button--full { inline-size: 100%; }
+.cj-button__icon { display: inline-flex; }
+
+.cj-button--primary {
+  background: var(--cj-theme-color-background-brand);
+  color: var(--cj-theme-color-content-brand-knockout);
+}
+/* Hover e toque escurecem o roxo. O app usa 85% de opacidade no toque, mas o texto cairia para 4.2:1. */
+.cj-button--primary:hover:not([aria-disabled]),
+.cj-button--primary[data-cj-state='hover'],
+.cj-button--primary:active:not([aria-disabled]),
+.cj-button--primary[data-cj-state='pressed'] { background: var(--cj-theme-color-background-brand-hover); }
+
+/* Primário e secundário são sólidos: sem sombra nem brilho. */
+
+/* Secundário: a alternativa ao lado do primário, como “Ver lista completa” abaixo de “Votação rápida” */
+.cj-button--secondary {
+  background: var(--cj-theme-color-background-default-raised);
+  color: var(--cj-theme-color-content-default);
+}
+.cj-button--secondary:hover:not([aria-disabled]),
+.cj-button--secondary[data-cj-state='hover'],
+.cj-button--secondary:active:not([aria-disabled]),
+.cj-button--secondary[data-cj-state='pressed'] { background: var(--cj-theme-color-background-default-subtle); }
+
+.cj-button--glass { color: var(--cj-theme-color-content-default); }
+.cj-button--glass:hover:not([aria-disabled]),
+.cj-button--glass[data-cj-state='hover'],
+.cj-button--glass[data-cj-state='pressed'] { --cj-glass-bg: var(--cj-theme-color-background-default-raised); }
+
+.cj-button--ghost { background: transparent; color: var(--cj-theme-color-content-brand); }
+.cj-button--ghost:hover:not([aria-disabled]),
+.cj-button--ghost[data-cj-state='hover'],
+.cj-button--ghost[data-cj-state='pressed'] { background: var(--cj-theme-color-background-default-subtle); }
+
+/* Estados fixos para a documentação: data-cj-state mostra hover, toque e foco sem interação. */
+.cj-button[data-cj-state='pressed'] { transform: scale(0.98); }
+.cj-button[data-cj-state='focus'] {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+
+.cj-button[aria-disabled] {
+  cursor: not-allowed;
+  background: var(--cj-theme-color-background-default-subtle);
+  background-image: none;
+  color: var(--cj-theme-color-content-disabled);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+@media (forced-colors: active) {
+  .cj-button { border: 1px solid ButtonText; }
+  .cj-button[aria-disabled] { color: GrayText; border-color: GrayText; }
+}

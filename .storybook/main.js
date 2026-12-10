@@ -2,7 +2,7 @@ import remarkGfm from 'remark-gfm';
 
 /** @type { import('@storybook/react-vite').StorybookConfig } */
 export default {
-  stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|ts|tsx)'],
+  stories: ['../design-system/src/**/*.mdx', '../design-system/src/**/*.stories.@(js|jsx|ts|tsx)'],
   addons: [
     {
       name: '@storybook/addon-essentials',
@@ -15,7 +15,7 @@ export default {
     '@storybook/addon-a11y',
   ],
   framework: { name: '@storybook/react-vite', options: {} },
-  staticDirs: ['../public'],
+  staticDirs: ['../design-system/public'],
   docs: { defaultName: 'Documentação' },
   core: { disableTelemetry: true },
 };

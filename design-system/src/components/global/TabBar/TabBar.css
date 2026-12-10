@@ -1,0 +1,136 @@
+.cj-tabbar {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  align-items: flex-end;
+  block-size: 60px;
+}
+/* Camada invisível: um toque fora fecha o painel Criar */
+.cj-tabbar__dismiss { position: fixed; inset: 0; z-index: -1; }
+/* Véu do rodapé, como no app: degradê de transparente a tinta 60% que vai da borda da tela até um pouco acima da barra.
+   Escurece o que passa por baixo, para o vidro ler bem sobre capas claras. */
+.cj-tabbar__fade {
+  position: absolute;
+  z-index: -1;
+  inset-inline: calc(-1 * var(--cj-component-tab-bar-fade-bleed));
+  inset-block-end: calc(-1 * var(--cj-component-tab-bar-fade-bleed));
+  block-size: calc(100% + var(--cj-component-tab-bar-fade-bleed) + var(--cj-component-tab-bar-fade-reach));
+  background: linear-gradient(to bottom, transparent, var(--cj-component-tab-bar-fade-color));
+  pointer-events: none;
+}
+.cj-tabbar__slot { position: relative; flex: 1; block-size: 60px; }
+/* Vidro padrão (mesmo desfoque leve), só com o fundo mais escuro */
+.cj-tabbar__surface.cj-glass { --cj-glass-bg: var(--cj-component-tab-bar-background); }
+.cj-tabbar__surface {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  margin-inline: auto;
+  border-radius: 30px;
+  overflow: hidden;
+}
+.cj-tabbar__tabs { position: absolute; inset-block-end: -1px; inset-inline-start: 50%; translate: -50% 0; block-size: 60px; }
+.cj-tabbar__tabs ul { position: relative; display: flex; block-size: 100%; margin: 0; padding: 0; list-style: none; }
+.cj-tabbar__tabs li { flex: 1; min-inline-size: 0; }
+.cj-tabbar__indicator {
+  position: absolute;
+  inset-block: var(--cj-theme-space-1);
+  inset-inline-start: 0;
+  border-radius: var(--cj-theme-border-radius-full);
+  /* Cor do botão principal a 45%: sem brilho nem sombra */
+  background: var(--cj-component-tab-bar-indicator);
+}
+.cj-tabbar__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--cj-theme-space-1);
+  block-size: 60px;
+  border-radius: var(--cj-theme-border-radius-full);
+  color: var(--cj-component-tab-bar-item-text);
+  text-decoration: none;
+  transition: color var(--cj-theme-animation-duration-base) var(--cj-theme-animation-easing-out);
+}
+.cj-tabbar__icon { display: inline-flex; }
+.cj-tabbar__label {
+  max-inline-size: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--cj-theme-typography-meta-sm-font-family);
+  font-size: var(--cj-theme-typography-meta-sm-font-size);
+  line-height: var(--cj-theme-typography-meta-sm-line-height);
+  font-weight: var(--cj-theme-typography-meta-sm-font-weight);
+}
+.cj-tabbar__item:focus-visible { outline-offset: -4px; }
+
+.cj-tabbar__panel {
+  position: absolute;
+  inset-block-end: calc(60px + var(--cj-theme-space-3));
+  inset-inline-start: 0;
+  inline-size: calc(100% - 60px - 12px);
+  box-sizing: border-box;
+  padding: var(--cj-theme-space-2);
+  border-radius: 30px;
+  overflow: hidden;
+  transform-origin: 100% 100%;
+}
+.cj-tabbar__action {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: var(--cj-theme-space-3);
+  inline-size: 100%;
+  block-size: 64px;
+  padding-inline: var(--cj-theme-space-2);
+  border: 0;
+  border-radius: var(--cj-theme-border-radius-lg);
+  background: transparent;
+  color: var(--cj-theme-color-content-default);
+  text-align: start;
+  cursor: pointer;
+}
+.cj-tabbar__action:hover { background: var(--cj-theme-color-background-default-subtle); }
+.cj-tabbar__action:focus-visible { outline-offset: -2px; }
+.cj-tabbar__tile {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 14px;
+  background: var(--cj-theme-color-background-default-raised);
+}
+.cj-tabbar__texts { display: grid; gap: var(--cj-theme-space-1); min-inline-size: 0; }
+.cj-tabbar__action-title {
+  font: var(--cj-theme-typography-body-md-font-weight) var(--cj-theme-typography-body-md-font-size) / var(--cj-theme-typography-body-md-line-height) var(--cj-theme-typography-body-md-font-family);
+}
+.cj-tabbar__action-desc {
+  color: var(--cj-theme-color-content-default-subtle);
+  font: var(--cj-theme-typography-meta-md-font-weight) var(--cj-theme-typography-meta-md-font-size) / var(--cj-theme-typography-meta-md-line-height) var(--cj-theme-typography-meta-md-font-family);
+}
+
+.cj-tabbar__fab-slot { position: absolute; inset-block-end: 0; inset-inline-end: 0; }
+.cj-tabbar__fab {
+  appearance: none;
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 60px;
+  block-size: 60px;
+  border: 0;
+  border-radius: 30px;
+  overflow: hidden;
+  background: var(--cj-theme-color-background-brand);
+  color: var(--cj-theme-color-content-brand-knockout);
+  cursor: pointer;
+}
+.cj-tabbar__fab-flash { position: absolute; inset: 0; border-radius: inherit; background: rgba(255, 255, 255, 0.5); opacity: 0; }
+.cj-tabbar__fab-icon { position: relative; display: inline-flex; }
+@media (forced-colors: active) {
+  .cj-tabbar__item[aria-current='page'] { outline: 2px solid Highlight; }
+  .cj-tabbar__fab { border: 2px solid ButtonText; }
+}

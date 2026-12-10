@@ -1,0 +1,55 @@
+import { Meta, Canvas } from '@storybook/blocks';
+import * as ChoiceGroupStories from '../components/global/ChoiceGroup/ChoiceGroup.stories';
+import * as ChoiceButtonStories from '../components/global/ChoiceButton/ChoiceButton.stories';
+import * as ClubGameCardStories from '../components/specific/ClubGameCard/ClubGameCard.stories';
+import { Checklist } from '../docs/DocBlocks';
+
+<Meta title="Padrões/Escolha única" />
+
+# Escolha única
+
+A pessoa responde escolhendo uma entre poucas opções, e a resposta fica marcada: presença no encontro, status no jogo, voto num candidato.
+
+<Canvas of={ChoiceGroupStories.RSVP} />
+
+## Qual componente usar
+
+| Situação | Use |
+|---|---|
+| Responder agora, de 2 a 4 opções curtas | [ChoiceGroup](?path=/docs/componentes-gerais-choicegroup--documentação), ou [ChoiceButton](?path=/docs/componentes-gerais-choicebutton--documentação) num grupo próprio |
+| Trocar a seção que aparece na tela | [SegmentedTabs](?path=/docs/componentes-gerais-segmentedtabs--documentação) |
+| Filtrar uma lista, com vários filtros juntos | [FilterChip](?path=/docs/componentes-gerais-filterchip--documentação) |
+| Mais de 4 opções, ou opções longas | [Menu](?path=/docs/componentes-gerais-menu--documentação) com `selection="single"` |
+| Fazer algo sem deixar nada marcado | [Button](?path=/docs/componentes-gerais-button--documentação) |
+
+## Regras
+
+### A escolha vale na hora
+Marcar uma opção já salva a resposta. Não peça para confirmar.
+
+### Opção indisponível continua na tela
+Se uma opção existe mas não pode ser marcada agora, mostre-a indisponível e diga o motivo. Esconder a opção faz a pessoa achar que ela não existe.
+
+<Canvas of={ChoiceButtonStories.Disabled} />
+
+### Contagem só depois de escolher
+Em votações, mostre quantas pessoas escolheram cada opção só na opção marcada. Ver o placar antes puxa o voto.
+
+<Canvas of={ChoiceButtonStories.Votes} />
+
+### Cor só quando a escolha tem sentido
+O tom padrão serve para quase tudo. Use cores com sentido só quando a resposta é boa ou ruim, como nos votos: “Jogaria” em roxo, “Não jogaria” em vermelho, “Neutro” em cinza.
+
+### Escolha fechada vira leitura
+Quando o prazo acaba, as opções viram resultado: o mesmo visual, sem toque, com a resposta da pessoa marcada. É o progresso do clube no mês passado.
+
+<Canvas of={ClubGameCardStories.Month} />
+
+## Acessibilidade
+<Checklist items={[
+  'O grupo tem role="radiogroup" e nome. Cada opção é um radio.',
+  'Setas movem e marcam, pulando as indisponíveis. Só a opção marcada entra no Tab.',
+  'A opção marcada muda fundo, borda e texto, não só a cor.',
+  'A contagem é lida junto com a opção: “Jogaria, 3 pessoas”.',
+  'A opção indisponível é anunciada como indisponível, com o motivo.',
+]} />

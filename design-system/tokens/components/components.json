@@ -1,0 +1,280 @@
+{
+  "focus-ring": {
+    "color": {
+      "$type": "color",
+      "$value": "{color.content.brand}",
+      "$description": "Cor do anel de foco"
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "{border-width.2}",
+      "$description": "Espessura do anel de foco"
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": "{border-width.2}",
+      "$description": "Distância entre o anel de foco e o elemento"
+    }
+  },
+  "control": {
+    "color": {
+      "border": {
+        "$type": "color",
+        "$value": "{color.border.default-strong}",
+        "$description": "Contorno de campos de busca, chips de filtro e botões de ícone"
+      }
+    }
+  },
+  "icon-button": {
+    "count-size": {
+      "$type": "dimension",
+      "$value": "{size.16}",
+      "$description": "Altura e largura mínima do contador sobre botões de ícone"
+    },
+    "count-inset": {
+      "$type": "dimension",
+      "$value": "{space.1}",
+      "$description": "Distância do contador até o canto do botão"
+    }
+  },
+  "club-game-cover": {
+    "background": {
+      "top": {
+        "$type": "color",
+        "$value": "{color.background.card-strong}",
+        "$description": "Topo do degradê atrás da capa e do painel"
+      },
+      "bottom": {
+        "$type": "color",
+        "$value": "{color.background.card}",
+        "$description": "Base do degradê atrás da capa e do painel"
+      }
+    },
+    "mat": {
+      "$type": "color",
+      "$value": "{color.background.default-strong}",
+      "$description": "Moldura escura em volta do card pequeno"
+    },
+    "mat-border": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$description": "Contorno fino da moldura do card pequeno"
+    },
+    "frame": {
+      "$type": "color",
+      "$value": "{color.border.media}",
+      "$description": "Traço claro que contorna o recorte da capa"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Cor do losango quando a capa não define outra"
+    },
+    "panel": {
+      "$type": "color",
+      "$value": "{glass.background.strong}",
+      "$description": "Vidro do painel de informações do card completo"
+    },
+    "title": {
+      "$type": "color",
+      "$value": "{color.content.media}",
+      "$description": "Título sobre o painel e sobre a capa ausente"
+    },
+    "meta": {
+      "$type": "color",
+      "$value": "{color.content.media-subtle}",
+      "$description": "Ano e plataformas no painel"
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{box-shadow.lifted}",
+      "$description": "Sombra do card completo"
+    },
+    "title-size": {
+      "$type": "dimension",
+      "$value": "{font-size.18}",
+      "$description": "Tamanho do título no card completo"
+    },
+    "title-line-height": {
+      "$type": "dimension",
+      "$value": "{line-height.24}",
+      "$description": "Altura de linha do título no card completo"
+    }
+  },
+  "club-game-card": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background.media-placeholder}",
+      "$description": "Fundo do cartão enquanto a capa carrega ou quando não há capa"
+    },
+    "backdrop-blur": {
+      "$value": "{blur.media}",
+      "$description": "Desfoque da capa no fundo do cartão"
+    },
+    "scrim": {
+      "$type": "color",
+      "$value": "{color.background.media-scrim}",
+      "$description": "Primeiro véu sobre a capa desfocada"
+    },
+    "tint": {
+      "$type": "color",
+      "$value": "{color.background.overlay.scrim}",
+      "$description": "Segundo véu, roxo-escuro, que garante contraste do texto"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{border-radius.xl}",
+      "$description": "Cantos do cartão"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "Respiro interno do cartão"
+    },
+    "title-size": {
+      "$type": "dimension",
+      "$value": "{font-size.20}",
+      "$description": "Título do jogo do mês"
+    },
+    "title-line-height": {
+      "$type": "dimension",
+      "$value": "{line-height.24}",
+      "$description": "Altura de linha do título do jogo do mês"
+    },
+    "shelf-title-size": {
+      "$type": "dimension",
+      "$value": "{font-size.18}",
+      "$description": "Título na estante"
+    },
+    "shelf-title-line-height": {
+      "$type": "dimension",
+      "$value": "{line-height.22}",
+      "$description": "Altura de linha do título na estante"
+    },
+    "star": {
+      "$type": "color",
+      "$value": "{color.content.rating}",
+      "$description": "Estrela preenchida"
+    },
+    "star-empty": {
+      "$type": "color",
+      "$value": "{color.content.default-muted}",
+      "$description": "Estrela vazia"
+    }
+  },
+  "club-game-vote-card": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background.default-subtle}",
+      "$description": "Fundo do cartão de candidato"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{border-radius.lg}",
+      "$description": "Cantos do cartão de candidato"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.3}",
+      "$description": "Respiro interno do cartão de candidato"
+    }
+  },
+  "choice-button": {
+    "radius-pill": {
+      "$type": "dimension",
+      "$value": "{border-radius.full}",
+      "$description": "Cantos da opção em pílula (ChoiceGroup)"
+    },
+    "radius-rounded": {
+      "$type": "dimension",
+      "$value": "{border-radius.md}",
+      "$description": "Cantos da opção arredondada (votos)"
+    },
+    "raised-background": {
+      "$type": "color",
+      "$value": "{color.background.default-raised}",
+      "$description": "Opção sem seleção sobre superfície elevada"
+    },
+    "raised-border": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$description": "Contorno da opção sem seleção sobre superfície elevada"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.content.brand-knockout}",
+      "$description": "Texto da opção na página e da marcada no tom accent: o mesmo branco do botão principal"
+    }
+  },
+  "tab-bar": {
+    "background": {
+      "$type": "color",
+      "$value": "{glass.background.dim}",
+      "$description": "Fundo do vidro da barra: escurece o que passa por baixo sem perder o desfoque leve"
+    },
+    "indicator": {
+      "$type": "color",
+      "$value": "{color.background.brand-selected}",
+      "$description": "Fundo da aba atual: a cor do botão principal a 45%, sem brilho nem sombra"
+    },
+    "fade-color": {
+      "$type": "color",
+      "$value": "{color.background.overlay.scrim}",
+      "$description": "Fim do véu atrás da barra: escurece o conteúdo que passa por baixo"
+    },
+    "fade-bleed": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "Quanto o véu passa da barra para os lados e para baixo, até a borda da tela"
+    },
+    "fade-reach": {
+      "$type": "dimension",
+      "$value": "{space.8}",
+      "$description": "Quanto o véu sobe acima da barra"
+    },
+    "item-text": {
+      "$type": "color",
+      "$value": "{color.content.brand-knockout}",
+      "$description": "Ícone e texto de todas as abas: o mesmo branco do botão principal"
+    }
+  },
+  "tag": {
+    "genre-background": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Cor da tag de gênero quando o jogo não define outra"
+    },
+    "genre-text": {
+      "$type": "color",
+      "$value": "{color.content.media}",
+      "$description": "Texto da tag de gênero"
+    },
+    "genre-streak": {
+      "$type": "other",
+      "$value": "{glass.pill.streak}",
+      "$description": "Brilho diagonal da tag de gênero"
+    },
+    "genre-facets": {
+      "$type": "other",
+      "$value": "{glass.pill.facets}",
+      "$description": "Volume da tag de gênero"
+    },
+    "genre-rim": {
+      "$type": "other",
+      "$value": "{glass.pill.rim}",
+      "$description": "Reflexo na borda da tag de gênero"
+    },
+    "genre-highlight": {
+      "$type": "other",
+      "$value": "{glass.pill.highlight}",
+      "$description": "Luz no topo da tag de gênero"
+    }
+  },
+  "filter-chip": {
+    "border": {
+      "$value": "{color.border.control-subtle}",
+      "$type": "color",
+      "$description": "Contorno dos filtros sem seleção"
+    }
+  }
+}

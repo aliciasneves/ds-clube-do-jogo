@@ -1,0 +1,51 @@
+import { Meta, Canvas } from '@storybook/blocks';
+import * as ClubGameCardStories from '../components/specific/ClubGameCard/ClubGameCard.stories';
+import * as TagStories from '../components/global/Tag/Tag.stories';
+import { Checklist } from '../docs/DocBlocks';
+
+<Meta title="Padrões/Cor do jogo" />
+
+# Cor do jogo
+
+Cards de jogo usam a cor da capa no lugar do roxo da marca. Cada jogo fica reconhecível pela cor, e o sistema continua o mesmo.
+
+<Canvas of={ClubGameCardStories.GameColor} />
+
+## Como funciona
+Toda cor roxa dos tokens troca só a matiz: botão, status marcado, fundos, bordas e tags. A luminosidade de cada cor fica igual, então todo contraste continua o do roxo. O texto branco no botão fica entre 4.6:1 e 4.7:1 em qualquer jogo.
+
+Quando a cor não cabe na tela com o mesmo brilho, ela perde um pouco de saturação. Os amarelos, por exemplo, ficam mais oliva.
+
+## Onde aplicar
+- No card inteiro de um jogo, mesmo que o tema do clube esteja em outra cor. O Witcher de um mês passado continua vermelho num clube roxo.
+- Nas tags de gênero do jogo.
+
+<Canvas of={TagStories.GameColor} />
+
+## Onde não aplicar
+- Navegação, menus e telas: seguem o tema do app (roxo, vermelho ou rosa).
+- Jogo sem capa, ou com capa que não dá para ler: fica no roxo da marca.
+
+## Como aplicar
+Leia a matiz da capa e aplique as variáveis giradas na raiz do card. Todos os componentes dentro herdam a cor.
+
+```tsx
+import { useCoverHue, gameColorStyle } from '@clube-do-jogo/design-system';
+
+const coverHue = useCoverHue(game.hue == null ? game.cover : undefined);
+const hue = game.hue ?? coverHue;
+
+<article style={gameColorStyle(hue)}>…</article>
+```
+
+Passe `game.hue` quando o servidor já souber a cor. Sem ela, o card aparece roxo por um instante enquanto a capa carrega.
+
+## Tokens
+Mudam só os tokens roxos de uso e de componente: 56 hoje. `npm run tokens` gera a lista em `src/generated/tokens/game-color.json`. Um token novo que use roxo entra na lista sozinho.
+
+## Acessibilidade
+<Checklist items={[
+  'A luminosidade não muda, então os contrastes verificados no roxo valem para qualquer jogo.',
+  'A cor nunca é a única pista: o status marcado também muda fundo, borda e ícone.',
+  'Tags de gênero escurecem só o necessário para o texto branco passar de 4.5:1.',
+]} />

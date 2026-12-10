@@ -1,12 +1,15 @@
 <style>
+  /* Cores definidas por manager.js a partir dos tokens: seguem o modo e o tema */
   body {
     background:
-      radial-gradient(40rem 30rem at 0% 0%, rgba(146, 73, 247, 0.22), transparent 60%),
-      #0d0717 !important;
+      radial-gradient(40rem 30rem at 0% 0%, color-mix(in srgb, var(--sb-brand, #9249f7) var(--sb-glow, 22%), transparent), transparent 60%),
+      var(--sb-bg, #0d0717) !important;
   }
   .sidebar-container { background: transparent !important; }
+  .sidebar-item[data-selected='true'] a { color: var(--sb-text, #e5d5fd) !important; }
   .sidebar-item[data-selected='true'] {
-    background: rgba(172, 117, 249, 0.22) !important;
+    background: color-mix(in srgb, var(--sb-accent, #ac75f9) 22%, transparent) !important;
+    color: var(--sb-text, #e5d5fd) !important;
     border-radius: 10px;
     box-shadow: inset 1px 1px 0 rgba(255,255,255,0.25);
   }
@@ -18,12 +21,12 @@
   [data-nodetype] { border-radius: 10px !important; }
   .sidebar-item:hover,
   .sidebar-item:focus-within {
-    background: rgba(172, 117, 249, 0.12) !important;
-    color: #fff !important;
+    background: color-mix(in srgb, var(--sb-accent, #ac75f9) 12%, transparent) !important;
+    color: var(--sb-text, #fff) !important;
   }
   .sidebar-item a:focus-visible,
   .sidebar-item button:focus-visible {
-    outline: 2px solid #ac75f9 !important;
+    outline: 2px solid var(--sb-accent, #ac75f9) !important;
     outline-offset: -2px;
     background: transparent !important;
     box-shadow: none !important;

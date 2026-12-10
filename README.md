@@ -1,31 +1,71 @@
-# Clube do Jogo · Design System
+# Clube do Jogo
 
-Linguagem visual e biblioteca de componentes do Clube do Jogo: tokens em três camadas, componentes React acessíveis (WCAG 2.2 AA) e Storybook.
+Protótipo de um aplicativo para clubes de videogame e seu design system em React, documentado no Storybook.
+
+## Requisitos
+
+Node.js 24 e npm.
+
+## Instalação das dependências
+
+Execute na raiz do projeto:
 
 ```bash
 npm install
-npm run storybook        # gera tokens, checa contraste e abre em http://localhost:6006
-npm run tokens           # só o build de tokens (falha se algum par de contraste regredir)
-npm run build-storybook  # Storybook estático em storybook-static/
 ```
+
+## Executar o design system
+
+Na raiz do projeto:
+
+```bash
+npm run storybook
+```
+
+Abra [localhost:6006](http://localhost:6006) para consultar componentes, exemplos e documentação. Os tokens são gerados e o contraste é verificado antes de iniciar o Storybook.
+
+O sistema usa modo escuro, com os temas roxo, vermelho e rosa.
+
+## Executar o protótipo
+
+Em outro terminal, na raiz do projeto:
+
+```bash
+npx serve prototype
+```
+
+Abra o endereço exibido no terminal, normalmente [localhost:3000](http://localhost:3000). O protótipo já está compilado. O `npx` baixa o servidor estático [serve](https://github.com/vercel/serve) quando necessário.
+
+## Outros comandos
+
+Execute na raiz do projeto:
+
+| Comando | Função |
+| --- | --- |
+| `npm run tokens` | Gera os arquivos de tokens e verifica o contraste |
+| `npm run test:a11y` | Verifica o contraste dos tokens já gerados |
+| `npm run build-storybook` | Gera o Storybook estático em `storybook-static/` |
 
 ## Estrutura
-```
-tokens/
-  tier-1-definitions/core/        neutros, utilitários, escalas (compartilhado por qualquer tema)
-  tier-1-definitions/theme-roxo/  cores e fontes da marca
-  tier-2-usage/                   a API: color-background/content/border, typography, radius, motion…
-  tier-3-components/              só exceções: focus-ring, control-color-border
-scripts/build-tokens.mjs          Style Dictionary 4 → src/tokens/tokens.css, typography.css, tokens.json
-scripts/check-contrast.mjs        aritmética WCAG de cada par conteúdo/superfície
-src/components/                   14 componentes (TSX + CSS + stories com testes de teclado/ARIA)
-src/foundations/                  páginas de cor, contraste, tipografia, espaço, movimento
-src/pages/Explorar.stories.tsx    tela Explorar montada só com o sistema
-ds-token-architecture/            perfil, consolidação, escada, relatório e ordem de serviço
-```
 
-## Regras de uso
-- Componentes usam **apenas** `--cj-theme-*` e `--cj-component-*` para cor. Tier 1 (`--cj-color-*`) é matéria-prima.
-- Texto sobre fundo preenchido usa o par `*-knockout` correspondente.
-- Bordas que delimitam controles usam `--cj-component-control-color-border` (3.53:1); `border-default` é só decorativo.
-- Todo controle só com ícone exige nome acessível (`label` / `aria-label`).
+| Caminho | Conteúdo |
+| --- | --- |
+| `prototype/` | Protótipo compilado, imagens e fontes |
+| `package.json` e `package-lock.json` | Dependências e comandos do projeto |
+| `.storybook/` | Configuração do Storybook |
+| `design-system/` | Componentes React, tokens, assets e exemplos |
+| `design-system/tokens/` | Definições originais dos tokens |
+| `design-system/src/generated/tokens/` | Arquivos de tokens gerados automaticamente |
+| `design-system/src/components/` | Componentes gerais (`global/`) e do aplicativo (`specific/`) |
+| `design-system/src/pages/` | Exemplos de telas |
+| `registro-de-ia/` | Registro do uso de IA no projeto |
+
+## Convenções
+
+- Edite os tokens em `design-system/tokens/` e execute `npm run tokens` na raiz. Os arquivos em `design-system/src/generated/tokens/` são gerados automaticamente.
+- Use tokens semânticos de cor (`--cj-theme-*` e `--cj-component-*`) nos componentes.
+- Controles que exibem apenas ícones precisam de um nome acessível.
+
+## Documentação
+
+- [Registro de IA](registro-de-ia/registro-de-ia.md)

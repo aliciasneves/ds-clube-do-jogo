@@ -1,0 +1,90 @@
+/* ChoiceButton: uma opção de escolha única. A opção marcada muda fundo, borda e texto, não só a cor (WCAG 1.4.1). */
+.cj-choice-btn {
+  appearance: none;
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--cj-theme-space-2);
+  min-inline-size: 0;
+  min-block-size: var(--cj-theme-target-default);
+  padding-inline: var(--cj-theme-space-3);
+  border: var(--cj-theme-border-width-md) solid transparent;
+  white-space: nowrap;
+  font-family: var(--cj-theme-typography-label-md-font-family);
+  font-size: var(--cj-theme-typography-label-md-font-size);
+  line-height: var(--cj-theme-typography-label-md-line-height);
+  font-weight: var(--cj-theme-typography-label-md-font-weight);
+  cursor: pointer;
+  transition: background-color var(--cj-theme-animation-duration-quick) var(--cj-theme-animation-easing-out);
+}
+.cj-choice-btn__icon { display: inline-flex; }
+.cj-choice-btn__count { font-variant-numeric: tabular-nums; }
+
+/* Forma */
+.cj-choice-btn--pill { border-radius: var(--cj-component-choice-button-radius-pill); }
+.cj-choice-btn--rounded { border-radius: var(--cj-component-choice-button-radius-rounded); padding-inline: var(--cj-theme-space-2); }
+.cj-choice-btn--compact { gap: var(--cj-theme-space-1); padding-inline: var(--cj-theme-space-1); }
+.cj-choice-btn--compact .cj-choice-btn__icon svg { inline-size: var(--cj-theme-icon-sm); block-size: var(--cj-theme-icon-sm); }
+
+/* Superfície (opção sem seleção) */
+.cj-choice-btn--subtle { background: var(--cj-theme-color-background-default-subtle); color: var(--cj-component-choice-button-text); }
+.cj-choice-btn--subtle:not([aria-checked='true']):not([aria-disabled]):not(.cj-choice-btn--static):hover { background: var(--cj-theme-color-background-default-raised); }
+.cj-choice-btn--raised {
+  border-width: var(--cj-theme-border-width-hairline);
+  border-color: var(--cj-component-choice-button-raised-border);
+  background: var(--cj-component-choice-button-raised-background);
+  color: var(--cj-theme-color-content-default);
+}
+.cj-choice-btn--raised:not([aria-checked='true']):not([aria-disabled]):not(.cj-choice-btn--static):hover { background: var(--cj-theme-glass-background-selected); }
+/* Sobre capas: fundo escuro translúcido segura o contraste sobre qualquer imagem */
+.cj-choice-btn--card {
+  border-width: var(--cj-theme-border-width-hairline);
+  border-color: var(--cj-theme-color-border-card-control);
+  background: var(--cj-theme-color-background-card-control);
+  color: var(--cj-theme-color-content-default);
+}
+.cj-choice-btn--card:not([aria-checked='true']):not([aria-disabled]):not(.cj-choice-btn--static):hover { background: var(--cj-theme-color-background-default-raised); }
+
+/* Marcada: cor pelo tom */
+.cj-choice-btn--tone-accent:is([aria-checked='true'], .is-selected) {
+  border-width: var(--cj-theme-border-width-md);
+  border-color: var(--cj-theme-color-content-brand);
+  background: var(--cj-theme-color-background-default-selected);
+  color: var(--cj-component-choice-button-text);
+}
+.cj-choice-btn--tone-brand:is([aria-checked='true'], .is-selected) {
+  border-color: var(--cj-theme-color-border-brand-strong);
+  background: var(--cj-theme-color-background-brand-subtle);
+  color: var(--cj-theme-color-content-brand-strong);
+}
+.cj-choice-btn--tone-danger:is([aria-checked='true'], .is-selected) {
+  border-color: var(--cj-theme-color-border-utility-danger-strong);
+  background: var(--cj-theme-color-background-utility-danger-subtle);
+  color: var(--cj-theme-color-content-utility-danger-strong);
+}
+.cj-choice-btn--tone-neutral:is([aria-checked='true'], .is-selected) {
+  border-color: var(--cj-theme-color-border-neutral-strong);
+  background: var(--cj-theme-color-background-default-strong);
+  color: var(--cj-theme-color-content-default-strong);
+}
+
+/* Só leitura: resultado de uma escolha fechada. Mais baixa, porque não é alvo de toque. */
+.cj-choice-btn--static { min-block-size: var(--cj-theme-target-small); cursor: default; font-variant-numeric: tabular-nums; }
+
+/* Indisponível */
+.cj-choice-btn[aria-disabled] { opacity: 0.4; cursor: not-allowed; }
+
+/* Estados fixos para a documentação */
+.cj-choice-btn--subtle[data-cj-state='hover'] { background: var(--cj-theme-color-background-default-raised); }
+.cj-choice-btn--raised[data-cj-state='hover'] { background: var(--cj-theme-glass-background-selected); }
+.cj-choice-btn--card[data-cj-state='hover'] { background: var(--cj-theme-color-background-default-raised); }
+.cj-choice-btn[data-cj-state='focus'] {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+
+@media (forced-colors: active) {
+  .cj-choice-btn { border-color: ButtonText; }
+  .cj-choice-btn:is([aria-checked='true'], .is-selected) { border-color: Highlight; border-width: 3px; }
+}

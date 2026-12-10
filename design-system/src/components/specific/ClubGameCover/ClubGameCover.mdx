@@ -1,0 +1,77 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './ClubGameCover.stories';
+import { Checklist, DoDont, Stage } from '../../../docs/DocBlocks';
+import { ClubGameCover } from './ClubGameCover';
+
+<Meta of={Stories} />
+
+# ClubGameCover
+
+A capa de um jogo do clube: a imagem dentro da moldura recortada, com um losango no topo na cor dominante da capa. É a peça visual que o [ClubGameCard](?path=/docs/componentes-específicos-clubgamecard--documentação) e o [ClubGameVoteCard](?path=/docs/componentes-específicos-clubgamevotecard--documentação) usam no jogo do mês, na estante e na lista da votação. A variante completa é o card da votação rápida. Jogos do catálogo, sem ligação com o clube, usam o [DefaultGameCover](?path=/docs/componentes-específicos-defaultgamecover--documentação).
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Completo
+Card grande com painel de vidro na base: título, ano, até três gêneros e plataformas. É o card da votação rápida.
+
+<Canvas of={Stories.Full} />
+
+### Tamanhos
+A altura segue a largura. Use 88px em listas da estante, 96px na lista de votos e 128px no jogo do mês. Até 104px os cantos ficam menores.
+
+<Canvas of={Stories.Sizes} />
+
+### Sem capa
+Na capa, o título aparece no lugar da imagem. No completo, aparece o logo do clube.
+
+<Canvas of={Stories.NoCover} />
+
+## Liquid Glass
+O painel do card completo é vidro sobre a própria capa: a imagem desfocada e ampliada, coberta por tinta 84%, com dois fios de luz na borda e uma sombra suave sobre a arte. O texto fica legível com qualquer capa, e o card não depende do que está atrás dele. Veja [Vidro](?path=/docs/fundamentos-vidro--documentação).
+
+### Sobre conteúdo colorido
+<Stage height={420} scene="colorful">
+  <ClubGameCover variant="full" width={252} title="The Witcher 3: Wild Hunt" year={2015} cover="images/game-cover-witcher3.jpg" genres={['RPG', 'Ação', 'Mundo aberto']} platforms={['PC', 'PlayStation', 'Xbox', 'Nintendo Switch']} />
+  <ClubGameCover variant="full" width={252} title="Outer Wilds" year={2019} genres={['Aventura', 'Mistério']} platforms={['PC', 'PlayStation', 'Xbox']} />
+</Stage>
+
+### Sobre fundo escuro
+<Stage height={420} scene="dark">
+  <ClubGameCover variant="full" width={252} title="The Witcher 3: Wild Hunt" year={2015} cover="images/game-cover-witcher3.jpg" genres={['RPG', 'Ação', 'Mundo aberto']} platforms={['PC', 'PlayStation', 'Xbox', 'Nintendo Switch']} />
+  <ClubGameCover title="Grand Theft Auto VI" year={2026} cover="images/game-cover-gta6.jpg" width={128} />
+  <ClubGameCover title="Disco Elysium" year={2019} cover="images/game-cover-1.png" width={96} />
+</Stage>
+
+## Uso
+
+### Clube ou catálogo
+Os nomes dizem de onde vem o jogo. `Club…` é jogo do clube (estante, mês, votação). `Default…` é jogo do catálogo (Explorar, busca). Para o cartão completo, com texto e ações, use o ClubGameCard.
+
+### Cor do losango
+O losango e as pílulas pegam a cor mais forte da capa. Para capas sem cor forte, ou vindas de outro domínio sem permissão de leitura, o losango fica roxo. Passe `hue` para fixar uma cor.
+
+<DoDont
+  doo={<ClubGameCover title="The Witcher 3: Wild Hunt" year={2015} cover="images/game-cover-witcher3.jpg" width={96} />}
+  dont={<ClubGameCover title="The Witcher 3: Wild Hunt" year={2015} cover="images/game-cover-witcher3.jpg" width={96} hue={120} />}
+  doText="Deixe a cor vir da capa."
+  dontText="Escolha uma cor que não tem nada a ver com a capa."
+/>
+
+## Conteúdo
+- Título: nome oficial do jogo. No completo, títulos longos terminam em reticências.
+- Gêneros: até três, do mais marcante para o menos. Usam o [GenrePills](?path=/docs/componentes-específicos-genrepills--documentação).
+- Plataformas: na ordem em que o clube costuma jogar, separadas por “·”.
+
+## Acessibilidade
+<Checklist items={[
+  'A capa tem alt vazio. Na variante capa, o card todo é uma imagem com nome: “Título, ano”.',
+  'Com o nome do jogo ao lado, use decorative: o card some para leitores de tela e o nome não é lido duas vezes.',
+  'No completo, título, ano, gêneros e plataformas são texto. Os gêneros formam uma lista com o nome “Gêneros”.',
+  'As pílulas de gênero têm o mesmo brilho do app. Quando a cor da capa é clara demais, elas escurecem só o necessário para o texto branco passar de 4.5:1 (WCAG 1.4.3).',
+  'O card não é clicável sozinho. Coloque-o dentro do botão ou link da linha, como na estante.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

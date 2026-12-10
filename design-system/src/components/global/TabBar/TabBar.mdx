@@ -1,0 +1,81 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './TabBar.stories';
+import { Checklist, DoDont, Stage } from '../../../docs/DocBlocks';
+import { TabBar } from './TabBar';
+import { tabBarItems, createActions } from '../../../fixtures';
+
+<Meta of={Stories} />
+
+# TabBar
+
+Barra de navegação principal do app, em vidro transparente, flutuando sobre o conteúdo. Cada área tem ícone e nome; a atual fica com o ícone preenchido sobre uma pílula roxa translúcida. O botão Criar fica acima da barra, à direita.
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Painel Criar
+O botão Criar abre um painel de vidro denso ao lado dele, acima da barra. O painel cresce do canto do botão, de 96% a 100%, enquanto aparece. A tela não escurece. O **+** quica e gira para virar **×**. Toque fora, no **×** ou aperte Esc para fechar.
+
+<Canvas of={Stories.CreatePanel} />
+
+### Recolhida
+Ao rolar a página para baixo, a barra desce, encolhe e some, e o botão Criar desce para o lugar dela, liberando espaço para o conteúdo. Ela volta ao rolar para cima ou quando recebe foco.
+
+<Canvas of={Stories.Collapsed} />
+
+### Vidro escurecido
+A barra usa o vidro padrão, com o mesmo desfoque leve, mas com fundo mais escuro: 72% de tinta em vez de 56%. A aba atual é uma pílula na cor do botão principal a 45%, sem brilho nem sombra. O texto passa de 6.8:1 mesmo com uma capa branca atrás.
+
+### Véu do rodapé
+Atrás da barra há um degradê, de transparente a tinta 60%, que vai da borda da tela até 32px acima dela. Ele escurece o conteúdo que chega perto da barra. Só desligue (`fade={false}`) se a tela já tiver o seu.
+
+## Liquid Glass
+A barra usa o vidro regular escurecido; o painel Criar, o vidro denso. Nos palcos abaixo o véu está desligado, para mostrar só o vidro. Toque em **+** para abrir o painel. Veja [Vidro](?path=/docs/fundamentos-vidro--documentação).
+
+### Sobre conteúdo colorido
+<Stage height={340} scene="colorful" align="end">
+  <div style={{ width: 361 }}><TabBar items={tabBarItems} current="explore" createActions={createActions()} fade={false} /></div>
+</Stage>
+
+### Sobre fundo escuro
+<Stage height={340} scene="dark" align="end">
+  <div style={{ width: 361 }}><TabBar items={tabBarItems} current="club" createActions={createActions()} fade={false} /></div>
+</Stage>
+
+## Uso
+
+### Quando usar
+- Uma vez por tela, fixa no rodapé.
+- Para as 3 a 5 áreas principais do app. Mais do que isso vira menu.
+
+### Cada item é uma tela
+Os itens são links, não abas. Tocar troca de tela e o indicador desliza com mola até o novo item.
+
+<DoDont
+  doo={<span>Clube · Explorar · Diário · Perfil</span>}
+  dont={<span>Jogos · Listas · Pessoas · Posts</span>}
+  doText="Use para as áreas principais do app."
+  dontText="Use para seções de uma mesma tela. Para isso, use SegmentedTabs."
+/>
+
+### O botão Criar reúne o que a pessoa produz
+Publicar, resenhar e anotar ficam juntos num só lugar, sempre à mão.
+
+## Conteúdo
+- Nomeie cada área com um substantivo de uma palavra: “Clube”, “Explorar”.
+- Use os mesmos títulos das telas. O nome aparece embaixo do ícone e é o que o leitor de tela lê.
+
+## Acessibilidade
+<Checklist items={[
+  'Fica dentro de um <nav aria-label="Principal">: aparece na lista de regiões do leitor de tela.',
+  'A tela atual tem aria-current="page": o leitor diz “Explorar, página atual”.',
+  'Todas as abas usam o branco do botão principal. A tela atual se destaca pelo ícone preenchido e pela pílula, não pela cor do texto.',
+  'Criar expõe aria-expanded e vira “Fechar” quando o painel está aberto.',
+  'Com o painel aberto, o foco fica preso entre as ações e o botão Fechar. Esc fecha e devolve o foco.',
+  'Recolhida, a barra volta ao receber foco pelo teclado.',
+  'Com “reduzir movimento”, o painel abre com um esmaecimento simples, sem crescer nem deslizar.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

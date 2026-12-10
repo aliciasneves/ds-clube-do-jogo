@@ -1,0 +1,394 @@
+[
+  {
+    "name": "--cj-theme-color-background-default",
+    "value": "#060310",
+    "colors": [
+      "#060310"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-card",
+    "value": "#110821",
+    "colors": [
+      "#110821"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-brand",
+    "value": "#9249f7",
+    "colors": [
+      "#9249f7"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-overlay-scrim",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "colors": [
+      "rgba(6, 1, 14, 0.6)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-overlay-glass-strong",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "colors": [
+      "rgba(9, 6, 16, 0.84)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-default-subtle",
+    "value": "rgba(172, 117, 249, 0.08)",
+    "colors": [
+      "rgba(172, 117, 249, 0.08)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-default-raised",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "colors": [
+      "rgba(172, 117, 249, 0.14)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-default-selected",
+    "value": "rgba(172, 117, 249, 0.16)",
+    "colors": [
+      "rgba(172, 117, 249, 0.16)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-default-strong",
+    "value": "#0d0717",
+    "colors": [
+      "#0d0717"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-card-strong",
+    "value": "#1c1032",
+    "colors": [
+      "#1c1032"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-card-pill",
+    "value": "#27173f",
+    "colors": [
+      "#27173f"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-card-control",
+    "value": "rgba(6, 1, 14, 0.32)",
+    "colors": [
+      "rgba(6, 1, 14, 0.32)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-brand-subtle",
+    "value": "#360078",
+    "colors": [
+      "#360078"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-brand-hover",
+    "value": "#8518e5",
+    "colors": [
+      "#8518e5"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-background-brand-selected",
+    "value": "rgba(146, 73, 247, 0.45)",
+    "colors": [
+      "rgba(146, 73, 247, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-default",
+    "value": "#e5d5fd",
+    "colors": [
+      "#e5d5fd"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-disabled",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "colors": [
+      "rgba(229, 213, 253, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-brand",
+    "value": "#ac75f9",
+    "colors": [
+      "#ac75f9"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-default-subtle",
+    "value": "rgba(229, 213, 253, 0.62)",
+    "colors": [
+      "rgba(229, 213, 253, 0.62)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-default-muted",
+    "value": "rgba(229, 213, 253, 0.58)",
+    "colors": [
+      "rgba(229, 213, 253, 0.58)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-brand-strong",
+    "value": "#f7dbff",
+    "colors": [
+      "#f7dbff"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-brand-subtle",
+    "value": "#e2baff",
+    "colors": [
+      "#e2baff"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-content-default-knockout",
+    "value": "#060310",
+    "colors": [
+      "#060310"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-default",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "colors": [
+      "rgba(229, 213, 253, 0.12)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-neutral",
+    "value": "#2a2236",
+    "colors": [
+      "#2a2236"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-card-control",
+    "value": "rgba(229, 213, 253, 0.16)",
+    "colors": [
+      "rgba(229, 213, 253, 0.16)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-brand",
+    "value": "#600bb9",
+    "colors": [
+      "#600bb9"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-default-strong",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "colors": [
+      "rgba(229, 213, 253, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-neutral-strong",
+    "value": "#4a3f5c",
+    "colors": [
+      "#4a3f5c"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-brand-strong",
+    "value": "#8518e5",
+    "colors": [
+      "#8518e5"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-border-control-subtle",
+    "value": "rgba(229, 213, 253, 0.25)",
+    "colors": [
+      "rgba(229, 213, 253, 0.25)"
+    ]
+  },
+  {
+    "name": "--cj-theme-color-dataviz-gradient-start",
+    "value": "#3a1d6e",
+    "colors": [
+      "#3a1d6e"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-background-dim",
+    "value": "rgba(6, 3, 16, 0.72)",
+    "colors": [
+      "rgba(6, 3, 16, 0.72)"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-background-strong",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "colors": [
+      "rgba(9, 6, 16, 0.84)"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-background-solid",
+    "value": "#1c1032",
+    "colors": [
+      "#1c1032"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-background-selected",
+    "value": "rgba(146, 73, 247, 0.34)",
+    "colors": [
+      "rgba(146, 73, 247, 0.34)"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-border-strong",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "colors": [
+      "rgba(229, 213, 253, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-theme-glass-tint-brand",
+    "value": "rgba(146, 73, 247, 0.35)",
+    "colors": [
+      "rgba(146, 73, 247, 0.35)"
+    ]
+  },
+  {
+    "name": "--cj-component-focus-ring-color",
+    "value": "#ac75f9",
+    "colors": [
+      "#ac75f9"
+    ]
+  },
+  {
+    "name": "--cj-component-control-color-border",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "colors": [
+      "rgba(229, 213, 253, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-background-top",
+    "value": "#1c1032",
+    "colors": [
+      "#1c1032"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-background-bottom",
+    "value": "#110821",
+    "colors": [
+      "#110821"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-mat",
+    "value": "#0d0717",
+    "colors": [
+      "#0d0717"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-mat-border",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "colors": [
+      "rgba(229, 213, 253, 0.12)"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-accent",
+    "value": "#9249f7",
+    "colors": [
+      "#9249f7"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-cover-panel",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "colors": [
+      "rgba(9, 6, 16, 0.84)"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-card-tint",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "colors": [
+      "rgba(6, 1, 14, 0.6)"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-card-star-empty",
+    "value": "rgba(229, 213, 253, 0.58)",
+    "colors": [
+      "rgba(229, 213, 253, 0.58)"
+    ]
+  },
+  {
+    "name": "--cj-component-club-game-vote-card-background",
+    "value": "rgba(172, 117, 249, 0.08)",
+    "colors": [
+      "rgba(172, 117, 249, 0.08)"
+    ]
+  },
+  {
+    "name": "--cj-component-choice-button-raised-background",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "colors": [
+      "rgba(172, 117, 249, 0.14)"
+    ]
+  },
+  {
+    "name": "--cj-component-choice-button-raised-border",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "colors": [
+      "rgba(229, 213, 253, 0.12)"
+    ]
+  },
+  {
+    "name": "--cj-component-tab-bar-background",
+    "value": "rgba(6, 3, 16, 0.72)",
+    "colors": [
+      "rgba(6, 3, 16, 0.72)"
+    ]
+  },
+  {
+    "name": "--cj-component-tab-bar-indicator",
+    "value": "rgba(146, 73, 247, 0.45)",
+    "colors": [
+      "rgba(146, 73, 247, 0.45)"
+    ]
+  },
+  {
+    "name": "--cj-component-tab-bar-fade-color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "colors": [
+      "rgba(6, 1, 14, 0.6)"
+    ]
+  },
+  {
+    "name": "--cj-component-tag-genre-background",
+    "value": "#9249f7",
+    "colors": [
+      "#9249f7"
+    ]
+  },
+  {
+    "name": "--cj-component-filter-chip-border",
+    "value": "rgba(229, 213, 253, 0.25)",
+    "colors": [
+      "rgba(229, 213, 253, 0.25)"
+    ]
+  }
+]

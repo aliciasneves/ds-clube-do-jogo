@@ -1,0 +1,338 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root, [data-theme="roxo"] {
+  --cj-color-neutral-white: #ffffff; /* Branco puro. */
+  --cj-color-neutral-black: #000000; /* Preto puro. */
+  --cj-color-neutral-gray-700: #3a3640; /* Base da capa vazia */
+  --cj-color-neutral-gray-900: #151515; /* Base do fundo de cartões */
+  --cj-color-neutral-white-a59: rgba(255, 255, 255, 0.59); /* Branco com 59% de opacidade. */
+  --cj-color-neutral-white-a31: rgba(255, 255, 255, 0.31); /* Branco com 31% de opacidade. */
+  --cj-color-neutral-white-a16: rgba(255, 255, 255, 0.16); /* Branco com 16% de opacidade. */
+  --cj-color-neutral-white-a08: rgba(255, 255, 255, 0.08); /* Branco com 8% de opacidade. */
+  --cj-color-neutral-white-a04: rgba(255, 255, 255, 0.04); /* Branco com 4% de opacidade. */
+  --cj-color-neutral-black-a40: rgba(0, 0, 0, 0.4); /* Preto com 40% de opacidade. */
+  --cj-color-neutral-black-a15: rgba(0, 0, 0, 0.15); /* Preto com 15% de opacidade. */
+  --cj-color-green-300: #57e69c; /* Verde 300, da família de sucesso. */
+  --cj-color-green-400: #63d99b; /* Verde 400, da família de sucesso. */
+  --cj-color-green-600: #1e7950; /* Verde 600, da família de sucesso. */
+  --cj-color-green-800: #204d36; /* Verde 800, da família de sucesso. */
+  --cj-color-green-950: #062c1b; /* Verde 950, da família de sucesso. */
+  --cj-color-red-300: #ff8c9a; /* Vermelho 300, da família de erro. */
+  --cj-color-red-400: #fb5b5d; /* Vermelho 400, da família de erro. */
+  --cj-color-red-600: #99262e; /* Vermelho 600, da família de erro. */
+  --cj-color-red-800: #4f2026; /* Vermelho 800, da família de erro. */
+  --cj-color-red-950: #2b1216; /* Vermelho 950, da família de erro. */
+  --cj-color-amber-100: #fff4ab; /* Âmbar 100, da família de atenção e avaliação. */
+  --cj-color-amber-200: #fecf81; /* Âmbar 200, da família de atenção e avaliação. */
+  --cj-color-amber-400: #ffbb45; /* Âmbar 400, da família de atenção e avaliação. */
+  --cj-color-amber-500: #f4ad2d; /* Âmbar 500, da família de atenção e avaliação. */
+  --cj-color-amber-700: #a96a0f; /* Âmbar 700, da família de atenção e avaliação. */
+  --cj-color-amber-950: #633400; /* Âmbar 950, da família de atenção e avaliação. */
+  --cj-color-teal-700: #087686; /* Fundo de clube sem capa (5.32:1 com branco) */
+  --cj-color-brand-50: #e5d5fd; /* Marca 50. Muda com o tema. */
+  --cj-color-brand-100: #f7dbff; /* Marca 100. Muda com o tema. */
+  --cj-color-brand-200: #e2baff; /* Marca 200. Muda com o tema. */
+  --cj-color-brand-400: #ac75f9; /* Marca 400. Muda com o tema. */
+  --cj-color-brand-500: #9249f7; /* Marca 500. Muda com o tema. */
+  --cj-color-brand-600: #8518e5; /* Marca 600. Muda com o tema. */
+  --cj-color-brand-700: #600bb9; /* Marca 700. Muda com o tema. */
+  --cj-color-brand-800: #3a1d6e; /* Marca 800. Muda com o tema. */
+  --cj-color-brand-900: #360078; /* Marca 900. Muda com o tema. */
+  --cj-color-brand-925: #27173f; /* Marca 925. Muda com o tema. */
+  --cj-color-brand-950: #1c1032; /* Marca 950. Muda com o tema. */
+  --cj-color-brand-975: #110821; /* Marca 975. Muda com o tema. */
+  --cj-color-ink-500: #4a3f5c; /* Fundo escuro com o tom da marca, 500. Muda com o tema. */
+  --cj-color-ink-700: #2a2236; /* Fundo escuro com o tom da marca, 700. Muda com o tema. */
+  --cj-color-ink-900: #0d0717; /* Fundo escuro com o tom da marca, 900. Muda com o tema. */
+  --cj-color-ink-950: #060310; /* Fundo da página */
+  --cj-color-ink-990: #06010e; /* Fundo escuro com o tom da marca, 990. Muda com o tema. */
+  --cj-color-accent-500: #f51476; /* Destaque secundário, ao lado da marca */
+  --cj-color-accent-700: #9d0774; /* Fim do gradiente de gráficos */
+  --cj-color-brand-50-alpha-a12: rgba(229, 213, 253, 0.12); /* Marca 50 com 12% de opacidade. */
+  --cj-color-brand-50-alpha-a16: rgba(229, 213, 253, 0.16); /* Marca 50 com 16% de opacidade. */
+  --cj-color-brand-50-alpha-a25: rgba(229, 213, 253, 0.25); /* Contorno de filtros sem seleção */
+  --cj-color-brand-50-alpha-a45: rgba(229, 213, 253, 0.45); /* Marca 50 com 45% de opacidade. */
+  --cj-color-brand-50-alpha-a58: rgba(229, 213, 253, 0.58); /* Marca 50 com 58% de opacidade. */
+  --cj-color-brand-50-alpha-a62: rgba(229, 213, 253, 0.62); /* Marca 50 com 62% de opacidade. */
+  --cj-color-brand-400-alpha-a08: rgba(172, 117, 249, 0.08); /* Marca 400 com 8% de opacidade. */
+  --cj-color-brand-400-alpha-a14: rgba(172, 117, 249, 0.14); /* Marca 400 com 14% de opacidade. */
+  --cj-color-brand-400-alpha-a16: rgba(172, 117, 249, 0.16); /* Marca 400 com 16% de opacidade. */
+  --cj-color-ink-alpha-a32: rgba(6, 1, 14, 0.32); /* Fundo escuro com 32% de opacidade. */
+  --cj-color-ink-alpha-a60: rgba(6, 1, 14, 0.6); /* Fundo escuro com 60% de opacidade. */
+  --cj-color-ink-alpha-a72: rgba(6, 3, 16, 0.72); /* Fundo escuro com 72% de opacidade. */
+  --cj-color-ink-alpha-glass: rgba(26, 25, 32, 0.56); /* Vidro escuro translúcido, 56%. */
+  --cj-color-ink-alpha-glass-strong: rgba(9, 6, 16, 0.84); /* Vidro escuro quase opaco, 84%. */
+  --cj-color-brand-500-alpha-a34: rgba(146, 73, 247, 0.34); /* Marca 500 com 34% de opacidade. */
+  --cj-color-brand-500-alpha-a35: rgba(146, 73, 247, 0.35); /* Marca 500 com 35% de opacidade. */
+  --cj-color-brand-500-alpha-a45: rgba(146, 73, 247, 0.45); /* Marca 500 com 45% de opacidade. */
+  --cj-font-size-11: 0.6875rem; /* Tamanho de letra de 11px. */
+  --cj-font-size-12: 0.75rem; /* Tamanho de letra de 12px. */
+  --cj-font-size-13: 0.8125rem; /* Tamanho de letra de 13px. */
+  --cj-font-size-14: 0.875rem; /* Tamanho de letra de 14px. */
+  --cj-font-size-15: 0.9375rem; /* Tamanho de letra de 15px. */
+  --cj-font-size-16: 1rem; /* Tamanho de letra de 16px. */
+  --cj-font-size-18: 1.125rem; /* Tamanho de letra de 18px. */
+  --cj-font-size-20: 1.25rem; /* Tamanho de letra de 20px. */
+  --cj-font-size-22: 1.375rem; /* Tamanho de letra de 22px. */
+  --cj-font-size-24: 1.5rem; /* Tamanho de letra de 24px. */
+  --cj-line-height-14: 0.875rem; /* Altura de linha de 14px. */
+  --cj-line-height-16: 1rem; /* Altura de linha de 16px. */
+  --cj-line-height-18: 1.125rem; /* Altura de linha de 18px. */
+  --cj-line-height-20: 1.25rem; /* Altura de linha de 20px. */
+  --cj-line-height-22: 1.375rem; /* Altura de linha de 22px. */
+  --cj-line-height-24: 1.5rem; /* Altura de linha de 24px. */
+  --cj-line-height-28: 1.75rem; /* Altura de linha de 28px. */
+  --cj-font-weight-regular: 400; /* Peso regular (400). */
+  --cj-font-weight-medium: 500; /* Peso medium (500). */
+  --cj-font-weight-semibold: 600; /* Peso semibold (600). */
+  --cj-font-weight-bold: 700; /* Peso bold (700). */
+  --cj-spacing-0: 0; /* Espaço de 0px. */
+  --cj-spacing-4: 0.25rem; /* Espaço de 4px. */
+  --cj-spacing-8: 0.5rem; /* Espaço de 8px. */
+  --cj-spacing-12: 0.75rem; /* Espaço de 12px. */
+  --cj-spacing-16: 1rem; /* Espaço de 16px. */
+  --cj-spacing-20: 1.25rem; /* Espaço de 20px. */
+  --cj-spacing-24: 1.5rem; /* Espaço de 24px. */
+  --cj-spacing-32: 2rem; /* Espaço de 32px. */
+  --cj-spacing-40: 2.5rem; /* Espaço de 40px. */
+  --cj-spacing-48: 3rem; /* Espaço de 48px. */
+  --cj-spacing-64: 4rem; /* Espaço de 64px. */
+  --cj-radius-6: 0.375rem; /* Raio de 6px. */
+  --cj-radius-12: 0.75rem; /* Raio de 12px. */
+  --cj-radius-18: 1.125rem; /* Raio de 18px. */
+  --cj-radius-26: 1.625rem; /* Raio de 26px. */
+  --cj-radius-999: 62.4375rem; /* Raio total, para pílulas e círculos. */
+  --cj-border-width-1: 1px; /* Espessura de 1px. */
+  --cj-border-width-2: 2px; /* Espessura de 2px. */
+  --cj-border-width-1-5: 1.5px; /* Espessura de 1,5px. */
+  --cj-size-16: 1rem; /* Medida de 16px para ícones e áreas de toque. */
+  --cj-size-18: 1.125rem; /* Medida de 18px para ícones e áreas de toque. */
+  --cj-size-20: 1.25rem; /* Medida de 20px para ícones e áreas de toque. */
+  --cj-size-22: 1.375rem; /* Medida de 22px para ícones e áreas de toque. */
+  --cj-size-24: 1.5rem; /* Medida de 24px para ícones e áreas de toque. */
+  --cj-size-28: 1.75rem; /* Medida de 28px para ícones e áreas de toque. */
+  --cj-size-32: 2rem; /* Medida de 32px para ícones e áreas de toque. */
+  --cj-size-36: 2.25rem; /* Medida de 36px para ícones e áreas de toque. */
+  --cj-size-44: 2.75rem; /* Medida de 44px para ícones e áreas de toque. */
+  --cj-duration-67: 67ms; /* Duração de 67ms. */
+  --cj-duration-100: 100ms; /* Duração de 100ms. */
+  --cj-duration-200: 200ms; /* Duração de 200ms. */
+  --cj-duration-250: 250ms; /* Duração de 250ms. */
+  --cj-duration-300: 300ms; /* Duração de 300ms. */
+  --cj-easing-out: cubic-bezier(0.215, 0.61, 0.355, 1); /* Desacelera no fim. Entradas e respostas ao toque. */
+  --cj-easing-in: cubic-bezier(0.55, 0.055, 0.675, 0.19); /* Acelera no fim. Saídas. */
+  --cj-easing-in-out: cubic-bezier(0.645, 0.045, 0.355, 1); /* Acelera e desacelera. Mudanças de posição. */
+  --cj-font-family-sansation: 'Sansation', 'Instrument Sans', system-ui, sans-serif; /* Títulos grandes: capa e card de jogo. */
+  --cj-font-family-instrument-sans: 'Instrument Sans', 'Inter', system-ui, sans-serif; /* Títulos médios e pequenos. */
+  --cj-font-family-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; /* Texto, rótulos e metadados. */
+  --cj-font-family-geist-pixel: 'Geist Pixel Square', ui-monospace, monospace; /* Letras pixeladas da capa padrão de jogo. */
+  --cj-theme-glass-filter-regular: blur(3px) saturate(160%); /* Desfoque leve: o conteúdo atrás continua legível */
+  --cj-theme-glass-filter-strong: blur(18px) saturate(150%); /* Desfoque denso para painéis com texto */
+  --cj-theme-glass-filter-lens-regular: url(#cj-lens) blur(1.5px) saturate(160%); /* Lente que curva o fundo nas bordas. Só em navegadores que aplicam filtro SVG no backdrop-filter */
+  --cj-theme-glass-filter-lens-strong: url(#cj-lens) blur(16px) saturate(150%); /* Lente com desfoque denso para painéis */
+  --cj-theme-glass-rim: inset 1px 1px 0 -0.5px rgba(255,255,255,0.32), inset -1px -1px 0 -0.5px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.22); /* Brilho fino na borda superior esquerda e inferior direita, com sombra curta */
+  --cj-theme-glass-sheen: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 40%); /* Reflexo vertical discreto no topo da superfície */
+  --cj-theme-glass-pill-streak: linear-gradient(160deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.12) 50%, rgba(255,255,255,0) 70%); /* Faixa de luz diagonal das pílulas coloridas */
+  --cj-theme-glass-pill-facets: linear-gradient(118deg, rgba(0,0,0,0.12) 4%, rgba(255,255,255,0.1) 28%, rgba(0,0,0,0.08) 50%, rgba(255,255,255,0.1) 76%, rgba(0,0,0,0.12) 100%); /* Facetas claras e escuras que dão volume às pílulas coloridas */
+  --cj-theme-glass-pill-rim: linear-gradient(90deg, rgba(255,255,255,0.5), rgba(255,255,255,0.1) 35%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0.12)); /* Reflexo na borda das pílulas coloridas */
+  --cj-theme-glass-pill-highlight: inset 0 1px 0 rgba(255,255,255,0.16); /* Linha de luz no topo das pílulas coloridas */
+  --cj-theme-box-shadow-stack: -6px 0 16px rgba(0,0,0,0.45); /* Sombra de itens empilhados */
+  --cj-theme-box-shadow-lifted: 0 24px 48px rgba(0,0,0,0.45); /* Objeto solto sobre a tela, como o card de jogo da votação rápida */
+  --cj-theme-animation-scale-press: 1.12; /* Botão de ação flutuante: cresce ao tocar */
+  --cj-theme-animation-scale-card-press: 0.98; /* Cartões e botões: encolhem ao pressionar */
+  --cj-theme-animation-blur-morph: 8px; /* Desfoque do conteúdo durante a transformação do vidro */
+  --cj-theme-blur-media: blur(6px); /* Desfoque da capa usada como fundo de cartões */
+  --cj-component-focus-ring-width: var(--cj-border-width-2); /* Espessura do anel de foco */
+  --cj-component-focus-ring-offset: var(--cj-border-width-2); /* Distância entre o anel de foco e o elemento */
+  --cj-component-icon-button-count-size: var(--cj-size-16); /* Altura e largura mínima do contador sobre botões de ícone */
+  --cj-component-club-game-cover-shadow: var(--cj-theme-box-shadow-lifted); /* Sombra do card completo */
+  --cj-component-club-game-cover-title-size: var(--cj-font-size-18); /* Tamanho do título no card completo */
+  --cj-component-club-game-cover-title-line-height: var(--cj-line-height-24); /* Altura de linha do título no card completo */
+  --cj-component-club-game-card-backdrop-blur: var(--cj-theme-blur-media); /* Desfoque da capa no fundo do cartão */
+  --cj-component-club-game-card-title-size: var(--cj-font-size-20); /* Título do jogo do mês */
+  --cj-component-club-game-card-title-line-height: var(--cj-line-height-24); /* Altura de linha do título do jogo do mês */
+  --cj-component-club-game-card-shelf-title-size: var(--cj-font-size-18); /* Título na estante */
+  --cj-component-club-game-card-shelf-title-line-height: var(--cj-line-height-22); /* Altura de linha do título na estante */
+  --cj-component-tag-genre-streak: var(--cj-theme-glass-pill-streak); /* Brilho diagonal da tag de gênero */
+  --cj-component-tag-genre-facets: var(--cj-theme-glass-pill-facets); /* Volume da tag de gênero */
+  --cj-component-tag-genre-rim: var(--cj-theme-glass-pill-rim); /* Reflexo na borda da tag de gênero */
+  --cj-component-tag-genre-highlight: var(--cj-theme-glass-pill-highlight); /* Luz no topo da tag de gênero */
+  --cj-theme-color-background-default: var(--cj-color-ink-950); /* Fundo da página */
+  --cj-theme-color-background-card: var(--cj-color-brand-975); /* Cartões de conteúdo sobre a página */
+  --cj-theme-color-background-media: var(--cj-color-neutral-gray-900); /* Área atrás de capas e fotos enquanto carregam */
+  --cj-theme-color-background-brand: var(--cj-color-brand-500); /* Botão principal e botão Criar */
+  --cj-theme-color-background-overlay-scrim: var(--cj-color-ink-alpha-a60); /* Escurece a tela atrás de painéis abertos */
+  --cj-theme-color-background-overlay-glass: var(--cj-color-ink-alpha-glass); /* Vidro regular: controles flutuantes */
+  --cj-theme-color-background-overlay-glass-strong: var(--cj-color-ink-alpha-glass-strong); /* Vidro denso: menus e painéis */
+  --cj-theme-color-background-utility-success-subtle: var(--cj-color-green-950); /* Fundo de selo de concluído */
+  --cj-theme-color-background-utility-danger-subtle: var(--cj-color-red-950); /* Fundo de selo de erro ou interrompido */
+  --cj-theme-color-background-utility-attention-subtle: var(--cj-color-amber-950); /* Fundo de selo de algo em andamento */
+  --cj-theme-color-background-default-subtle: var(--cj-color-brand-400-alpha-a08); /* Campos, chips e linhas de lista */
+  --cj-theme-color-background-default-raised: var(--cj-color-brand-400-alpha-a14); /* Hover e toque em superfícies sutis; blocos dentro de painéis */
+  --cj-theme-color-background-default-selected: var(--cj-color-brand-400-alpha-a16); /* Item selecionado em abas, filtros e menus */
+  --cj-theme-color-background-default-strong: var(--cj-color-ink-900); /* Fundo de selo neutro */
+  --cj-theme-color-background-card-strong: var(--cj-color-brand-950); /* Cartões em destaque e painéis fixos */
+  --cj-theme-color-background-card-pill: var(--cj-color-brand-925); /* Pílulas e contadores dentro de cartões */
+  --cj-theme-color-background-card-control: var(--cj-color-ink-alpha-a32); /* Controles sem seleção sobre cartões com imagem de fundo */
+  --cj-theme-color-background-media-placeholder: var(--cj-color-neutral-gray-700); /* Capa vazia, sem imagem */
+  --cj-theme-color-background-media-scrim: var(--cj-color-neutral-black-a40); /* Véu sobre imagens para o texto ficar legível */
+  --cj-theme-color-background-media-scrim-subtle: var(--cj-color-neutral-black-a15); /* Véu leve sobre imagens sem texto */
+  --cj-theme-color-background-media-fallback: var(--cj-color-teal-700); /* Fundo de clube sem capa */
+  --cj-theme-color-background-brand-subtle: var(--cj-color-brand-900); /* Fundo de selos e tags de marca */
+  --cj-theme-color-background-brand-hover: var(--cj-color-brand-600); /* Hover do botão principal */
+  --cj-theme-color-background-brand-selected: var(--cj-color-brand-500-alpha-a45); /* Item ativo: o roxo do botão principal a 45%, como a aba atual da barra de navegação */
+  --cj-theme-color-content-default: var(--cj-color-brand-50); /* Texto e ícones principais */
+  --cj-theme-color-content-disabled: var(--cj-color-brand-50-alpha-a45); /* Texto e ícones de controles desabilitados */
+  --cj-theme-color-content-brand: var(--cj-color-brand-400); /* Links, ícones ativos e realces de marca */
+  --cj-theme-color-content-media: var(--cj-color-neutral-white); /* Texto sobre imagens, com véu */
+  --cj-theme-color-content-utility-success: var(--cj-color-green-400); /* Texto e ícone de concluído */
+  --cj-theme-color-content-utility-danger: var(--cj-color-red-400); /* Texto e ícone de erro ou interrompido */
+  --cj-theme-color-content-utility-attention: var(--cj-color-amber-200); /* Texto e ícone de algo em andamento */
+  --cj-theme-color-content-utility-success-strong: var(--cj-color-green-300); /* Texto de selo forte de concluído */
+  --cj-theme-color-content-utility-danger-strong: var(--cj-color-red-300); /* Texto de selo forte de erro */
+  --cj-theme-color-content-utility-attention-strong: var(--cj-color-amber-100); /* Texto de selo forte de andamento */
+  --cj-theme-color-content-default-subtle: var(--cj-color-brand-50-alpha-a62); /* Texto de apoio e ícones inativos */
+  --cj-theme-color-content-default-muted: var(--cj-color-brand-50-alpha-a58); /* Metadados: datas, anos e contagens */
+  --cj-theme-color-content-brand-strong: var(--cj-color-brand-100); /* Texto de selos e tags de marca */
+  --cj-theme-color-content-brand-subtle: var(--cj-color-brand-200); /* Ícones de selos de marca */
+  --cj-theme-color-content-brand-knockout: var(--cj-color-neutral-white); /* Texto e ícones sobre o roxo da marca */
+  --cj-theme-color-content-media-subtle: var(--cj-color-neutral-white-a59); /* Texto de apoio sobre imagens, com véu */
+  --cj-theme-color-content-default-strong: var(--cj-color-neutral-white); /* Títulos sobre imagens e selo neutro forte */
+  --cj-theme-color-content-default-knockout: var(--cj-color-ink-950); /* Texto sobre superfícies claras, como avatares em tons pastel */
+  --cj-theme-color-content-rating: var(--cj-color-amber-400); /* Estrelas preenchidas de uma nota */
+  --cj-theme-color-border-default: var(--cj-color-brand-50-alpha-a12); /* Divisores decorativos entre áreas */
+  --cj-theme-color-border-neutral: var(--cj-color-ink-700); /* Contorno de selo neutro */
+  --cj-theme-color-border-media: var(--cj-color-neutral-white-a31); /* Contorno de capas e fotos */
+  --cj-theme-color-border-card-control: var(--cj-color-brand-50-alpha-a16); /* Contorno de controles sobre cartões com imagem de fundo */
+  --cj-theme-color-border-brand: var(--cj-color-brand-700); /* Contorno de selos e tags de marca */
+  --cj-theme-color-border-glass: var(--cj-color-neutral-white-a04); /* Contorno de superfícies de vidro */
+  --cj-theme-color-border-utility-success: var(--cj-color-green-800); /* Contorno de selo de concluído */
+  --cj-theme-color-border-utility-danger: var(--cj-color-red-800); /* Contorno de selo de erro */
+  --cj-theme-color-border-utility-attention: var(--cj-color-amber-700); /* Contorno de selo de andamento */
+  --cj-theme-color-border-utility-success-strong: var(--cj-color-green-600); /* Contorno de selo forte de concluído */
+  --cj-theme-color-border-utility-danger-strong: var(--cj-color-red-600); /* Contorno de selo forte de erro */
+  --cj-theme-color-border-utility-attention-strong: var(--cj-color-amber-500); /* Contorno de selo forte de andamento */
+  --cj-theme-color-border-default-strong: var(--cj-color-brand-50-alpha-a45); /* Contorno de controles interativos */
+  --cj-theme-color-border-neutral-strong: var(--cj-color-ink-500); /* Contorno de selo neutro forte */
+  --cj-theme-color-border-brand-strong: var(--cj-color-brand-600); /* Contorno de selos de marca em destaque */
+  --cj-theme-color-border-control-subtle: var(--cj-color-brand-50-alpha-a25); /* Contorno decorativo de controles com texto, sem seleção: chips de filtro */
+  --cj-theme-color-dataviz-gradient-start: var(--cj-color-brand-800); /* Início do gradiente de gráficos e barras de progresso */
+  --cj-theme-color-dataviz-gradient-end: var(--cj-color-accent-700); /* Fim do gradiente de gráficos e barras de progresso */
+  --cj-theme-border-width-hairline: var(--cj-border-width-1); /* Contorno padrão, 1px. */
+  --cj-theme-border-width-md: var(--cj-border-width-1-5); /* Contorno de seleção, 1,5px. */
+  --cj-theme-glass-background-regular: var(--cj-color-ink-alpha-glass); /* Vidro padrão: controles flutuantes sobre o conteúdo */
+  --cj-theme-glass-background-dim: var(--cj-color-ink-alpha-a72); /* Vidro escurecido: o mesmo desfoque leve do padrão, com fundo mais escuro. Barra de navegação */
+  --cj-theme-glass-background-strong: var(--cj-color-ink-alpha-glass-strong); /* Vidro denso: menus e painéis */
+  --cj-theme-glass-background-solid: var(--cj-color-brand-950); /* Substituto opaco quando o usuário pede menos transparência */
+  --cj-theme-glass-background-selected: var(--cj-color-brand-500-alpha-a34); /* Item ativo sobre vidro em cartões, como o hover das opções */
+  --cj-theme-glass-border-regular: var(--cj-color-neutral-white-a04); /* Contorno quase invisível que separa o vidro do fundo */
+  --cj-theme-glass-border-strong: var(--cj-color-brand-50-alpha-a45); /* Borda em modo de alto contraste */
+  --cj-theme-glass-specular: var(--cj-color-neutral-white-a16); /* Brilho que acompanha o ponteiro */
+  --cj-theme-glass-tint-brand: var(--cj-color-brand-500-alpha-a35); /* Tinta roxa no topo de menus */
+  --cj-theme-border-radius-sm: var(--cj-radius-6); /* Cantos pequenos: abas segmentadas e selos da capa. */
+  --cj-theme-border-radius-md: var(--cj-radius-12); /* Cantos médios: campos, botões de ícone, menus e cards. */
+  --cj-theme-border-radius-lg: var(--cj-radius-18); /* Cantos grandes: botões de escolha, menus e barra de abas. */
+  --cj-theme-border-radius-xl: var(--cj-radius-26); /* Cantos extragrandes: card de jogo. */
+  --cj-theme-border-radius-full: var(--cj-radius-999); /* Pílulas e círculos: botões, tags, chips e avatares. */
+  --cj-theme-icon-sm: var(--cj-size-16); /* Ícone pequeno, 16px. */
+  --cj-theme-icon-md: var(--cj-size-20); /* Ícone médio, 20px. */
+  --cj-theme-icon-lg: var(--cj-size-22); /* Ícone grande, 22px. */
+  --cj-theme-icon-xl: var(--cj-size-24); /* Ícone extragrande, 24px. */
+  --cj-theme-target-small: var(--cj-size-32); /* Botão pequeno em cabeçalhos de painel, ao lado do título */
+  --cj-theme-target-compact: var(--cj-size-36); /* Alvo visível compacto (chips, tabs). Mínimo WCAG 2.5.8 é 24px */
+  --cj-theme-target-default: var(--cj-size-44); /* Alvo de toque padrão */
+  --cj-theme-box-shadow-glass: var(--cj-theme-glass-rim); /* Mesmo valor de glass.rim */
+  --cj-theme-animation-duration-instant: var(--cj-duration-67); /* Troca quase imediata, 67ms. */
+  --cj-theme-animation-duration-quick: var(--cj-duration-100); /* Resposta ao toque, 100ms. */
+  --cj-theme-animation-duration-base: var(--cj-duration-200); /* Movimento de indicador e abas, 200ms. */
+  --cj-theme-animation-duration-scrim: var(--cj-duration-250); /* Entrada e saída de fundos escuros, 250ms. */
+  --cj-theme-animation-duration-collapse: var(--cj-duration-300); /* Abrir e fechar áreas, 300ms. */
+  --cj-theme-animation-easing-out: var(--cj-easing-out); /* Curva padrão para entradas e respostas ao toque. */
+  --cj-theme-animation-easing-in: var(--cj-easing-in); /* Curva para saídas. */
+  --cj-theme-animation-easing-in-out: var(--cj-easing-in-out); /* Curva para mudanças de posição. */
+  --cj-theme-space-0: var(--cj-spacing-0); /* 0px · Sem espaço */
+  --cj-theme-space-1: var(--cj-spacing-4); /* 4px · Entre ícone e texto, entre pílulas e itens colados */
+  --cj-theme-space-2: var(--cj-spacing-8); /* 8px · Entre itens de um grupo e respiro interno de controles pequenos */
+  --cj-theme-space-3: var(--cj-spacing-12); /* 12px · Entre blocos relacionados e padding horizontal de controles */
+  --cj-theme-space-4: var(--cj-spacing-16); /* 16px · Padding de cartões e margem lateral da tela */
+  --cj-theme-space-5: var(--cj-spacing-20); /* 20px · Padding horizontal de botões grandes */
+  --cj-theme-space-6: var(--cj-spacing-24); /* 24px · Entre seções de uma tela */
+  --cj-theme-space-8: var(--cj-spacing-32); /* 32px · Respiro de áreas vazias e entre grupos grandes */
+  --cj-theme-space-10: var(--cj-spacing-40); /* 40px · Área reservada para ícone dentro de campos */
+  --cj-theme-space-12: var(--cj-spacing-48); /* 48px · Folga para elementos fixos, como a barra de navegação */
+  --cj-theme-space-16: var(--cj-spacing-64); /* 64px · Folga maior para elementos fixos */
+  --cj-theme-typography-title-lg-font-family: var(--cj-font-family-sansation); /* Fonte do título grande (card e capa de jogo). */
+  --cj-theme-typography-title-lg-font-size: var(--cj-font-size-22); /* Tamanho do título grande (card e capa de jogo). */
+  --cj-theme-typography-title-lg-line-height: var(--cj-line-height-28); /* Altura de linha do título grande (card e capa de jogo). */
+  --cj-theme-typography-title-lg-font-weight: var(--cj-font-weight-bold); /* Peso do título grande (card e capa de jogo). */
+  --cj-theme-typography-title-md-font-family: var(--cj-font-family-instrument-sans); /* Fonte do título médio. */
+  --cj-theme-typography-title-md-font-size: var(--cj-font-size-16); /* Tamanho do título médio. */
+  --cj-theme-typography-title-md-line-height: var(--cj-line-height-20); /* Altura de linha do título médio. */
+  --cj-theme-typography-title-md-font-weight: var(--cj-font-weight-bold); /* Peso do título médio. */
+  --cj-theme-typography-title-sm-font-family: var(--cj-font-family-instrument-sans); /* Fonte do título pequeno (card de votação). */
+  --cj-theme-typography-title-sm-font-size: var(--cj-font-size-16); /* Tamanho do título pequeno (card de votação). */
+  --cj-theme-typography-title-sm-line-height: var(--cj-line-height-20); /* Altura de linha do título pequeno (card de votação). */
+  --cj-theme-typography-title-sm-font-weight: var(--cj-font-weight-semibold); /* Peso do título pequeno (card de votação). */
+  --cj-theme-typography-body-md-font-family: var(--cj-font-family-inter); /* Fonte do texto padrão. */
+  --cj-theme-typography-body-md-font-size: var(--cj-font-size-15); /* Tamanho do texto padrão. */
+  --cj-theme-typography-body-md-line-height: var(--cj-line-height-20); /* Altura de linha do texto padrão. */
+  --cj-theme-typography-body-md-font-weight: var(--cj-font-weight-medium); /* Peso do texto padrão. */
+  --cj-theme-typography-body-sm-font-family: var(--cj-font-family-inter); /* Fonte do texto secundário. */
+  --cj-theme-typography-body-sm-font-size: var(--cj-font-size-13); /* Tamanho do texto secundário. */
+  --cj-theme-typography-body-sm-line-height: var(--cj-line-height-18); /* Altura de linha do texto secundário. */
+  --cj-theme-typography-body-sm-font-weight: var(--cj-font-weight-regular); /* Peso do texto secundário. */
+  --cj-theme-typography-label-md-font-family: var(--cj-font-family-inter); /* Fonte do rótulo de botões e selos. */
+  --cj-theme-typography-label-md-font-size: var(--cj-font-size-14); /* Tamanho do rótulo de botões e selos. */
+  --cj-theme-typography-label-md-line-height: var(--cj-line-height-18); /* Altura de linha do rótulo de botões e selos. */
+  --cj-theme-typography-label-md-font-weight: var(--cj-font-weight-semibold); /* Peso do rótulo de botões e selos. */
+  --cj-theme-typography-label-sm-font-family: var(--cj-font-family-inter); /* Fonte do rótulo de chips e grupos. */
+  --cj-theme-typography-label-sm-font-size: var(--cj-font-size-13); /* Tamanho do rótulo de chips e grupos. */
+  --cj-theme-typography-label-sm-line-height: var(--cj-line-height-16); /* Altura de linha do rótulo de chips e grupos. */
+  --cj-theme-typography-label-sm-font-weight: var(--cj-font-weight-medium); /* Peso do rótulo de chips e grupos. */
+  --cj-theme-typography-meta-md-font-family: var(--cj-font-family-inter); /* Fonte do metadado. */
+  --cj-theme-typography-meta-md-font-size: var(--cj-font-size-12); /* Tamanho do metadado. */
+  --cj-theme-typography-meta-md-line-height: var(--cj-line-height-16); /* Altura de linha do metadado. */
+  --cj-theme-typography-meta-md-font-weight: var(--cj-font-weight-regular); /* Peso do metadado. */
+  --cj-theme-typography-meta-sm-font-family: var(--cj-font-family-inter); /* Fonte do metadado pequeno e legenda. */
+  --cj-theme-typography-meta-sm-font-size: var(--cj-font-size-11); /* Tamanho do metadado pequeno e legenda. */
+  --cj-theme-typography-meta-sm-line-height: var(--cj-line-height-14); /* Altura de linha do metadado pequeno e legenda. */
+  --cj-theme-typography-meta-sm-font-weight: var(--cj-font-weight-medium); /* Peso do metadado pequeno e legenda. */
+  --cj-component-focus-ring-color: var(--cj-theme-color-content-brand); /* Cor do anel de foco */
+  --cj-component-control-color-border: var(--cj-theme-color-border-default-strong); /* Contorno de campos de busca, chips de filtro e botões de ícone */
+  --cj-component-icon-button-count-inset: var(--cj-theme-space-1); /* Distância do contador até o canto do botão */
+  --cj-component-club-game-cover-background-top: var(--cj-theme-color-background-card-strong); /* Topo do degradê atrás da capa e do painel */
+  --cj-component-club-game-cover-background-bottom: var(--cj-theme-color-background-card); /* Base do degradê atrás da capa e do painel */
+  --cj-component-club-game-cover-mat: var(--cj-theme-color-background-default-strong); /* Moldura escura em volta do card pequeno */
+  --cj-component-club-game-cover-mat-border: var(--cj-theme-color-border-default); /* Contorno fino da moldura do card pequeno */
+  --cj-component-club-game-cover-frame: var(--cj-theme-color-border-media); /* Traço claro que contorna o recorte da capa */
+  --cj-component-club-game-cover-accent: var(--cj-theme-color-background-brand); /* Cor do losango quando a capa não define outra */
+  --cj-component-club-game-cover-panel: var(--cj-theme-glass-background-strong); /* Vidro do painel de informações do card completo */
+  --cj-component-club-game-cover-title: var(--cj-theme-color-content-media); /* Título sobre o painel e sobre a capa ausente */
+  --cj-component-club-game-cover-meta: var(--cj-theme-color-content-media-subtle); /* Ano e plataformas no painel */
+  --cj-component-club-game-card-background: var(--cj-theme-color-background-media-placeholder); /* Fundo do cartão enquanto a capa carrega ou quando não há capa */
+  --cj-component-club-game-card-scrim: var(--cj-theme-color-background-media-scrim); /* Primeiro véu sobre a capa desfocada */
+  --cj-component-club-game-card-tint: var(--cj-theme-color-background-overlay-scrim); /* Segundo véu, roxo-escuro, que garante contraste do texto */
+  --cj-component-club-game-card-radius: var(--cj-theme-border-radius-xl); /* Cantos do cartão */
+  --cj-component-club-game-card-padding: var(--cj-theme-space-4); /* Respiro interno do cartão */
+  --cj-component-club-game-card-star: var(--cj-theme-color-content-rating); /* Estrela preenchida */
+  --cj-component-club-game-card-star-empty: var(--cj-theme-color-content-default-muted); /* Estrela vazia */
+  --cj-component-club-game-vote-card-background: var(--cj-theme-color-background-default-subtle); /* Fundo do cartão de candidato */
+  --cj-component-club-game-vote-card-radius: var(--cj-theme-border-radius-lg); /* Cantos do cartão de candidato */
+  --cj-component-club-game-vote-card-padding: var(--cj-theme-space-3); /* Respiro interno do cartão de candidato */
+  --cj-component-choice-button-radius-pill: var(--cj-theme-border-radius-full); /* Cantos da opção em pílula (ChoiceGroup) */
+  --cj-component-choice-button-radius-rounded: var(--cj-theme-border-radius-md); /* Cantos da opção arredondada (votos) */
+  --cj-component-choice-button-raised-background: var(--cj-theme-color-background-default-raised); /* Opção sem seleção sobre superfície elevada */
+  --cj-component-choice-button-raised-border: var(--cj-theme-color-border-default); /* Contorno da opção sem seleção sobre superfície elevada */
+  --cj-component-choice-button-text: var(--cj-theme-color-content-brand-knockout); /* Texto da opção na página e da marcada no tom accent: o mesmo branco do botão principal */
+  --cj-component-tab-bar-background: var(--cj-theme-glass-background-dim); /* Fundo do vidro da barra: escurece o que passa por baixo sem perder o desfoque leve */
+  --cj-component-tab-bar-indicator: var(--cj-theme-color-background-brand-selected); /* Fundo da aba atual: a cor do botão principal a 45%, sem brilho nem sombra */
+  --cj-component-tab-bar-fade-color: var(--cj-theme-color-background-overlay-scrim); /* Fim do véu atrás da barra: escurece o conteúdo que passa por baixo */
+  --cj-component-tab-bar-fade-bleed: var(--cj-theme-space-4); /* Quanto o véu passa da barra para os lados e para baixo, até a borda da tela */
+  --cj-component-tab-bar-fade-reach: var(--cj-theme-space-8); /* Quanto o véu sobe acima da barra */
+  --cj-component-tab-bar-item-text: var(--cj-theme-color-content-brand-knockout); /* Ícone e texto de todas as abas: o mesmo branco do botão principal */
+  --cj-component-tag-genre-background: var(--cj-theme-color-background-brand); /* Cor da tag de gênero quando o jogo não define outra */
+  --cj-component-tag-genre-text: var(--cj-theme-color-content-media); /* Texto da tag de gênero */
+  --cj-component-filter-chip-border: var(--cj-theme-color-border-control-subtle); /* Contorno dos filtros sem seleção */
+}

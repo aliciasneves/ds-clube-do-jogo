@@ -1,0 +1,839 @@
+[
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 14.85,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.92,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.27,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 13.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 5.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default-raised",
+    "ratio": 5.08,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-selected",
+    "ratio": 12.47,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 5.84,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.48,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 6.03,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 4.65,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand-hover",
+    "ratio": 6.44,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default-strong",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 19.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand-subtle",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 8.89,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-brand-strong",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 11.58,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 14.41,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-utility-success",
+    "bg": "cj-theme-color-background-utility-success-subtle",
+    "ratio": 8.62,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-utility-danger",
+    "bg": "cj-theme-color-background-utility-danger-subtle",
+    "ratio": 5.63,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-utility-attention",
+    "bg": "cj-theme-color-background-utility-attention-subtle",
+    "ratio": 7.15,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 19.49,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-media-subtle",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 7.06,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-fallback",
+    "ratio": 5.32,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-overlay-glass",
+    "ratio": 13.78,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.53,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 3.59,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-border-control-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 1.91,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.48,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 6.17,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 1.48,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-theme-color-background-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 4.39,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "roxo",
+    "fg": "cj-component-control-color-border",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.53,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 14.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.92,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.28,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 13.73,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 5.77,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default-raised",
+    "ratio": 5.02,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-selected",
+    "ratio": 12.38,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 5.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.46,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 5.99,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 4.66,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand-hover",
+    "ratio": 6.46,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default-strong",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 19.81,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand-subtle",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 8.87,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-brand-strong",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 11.56,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 14.39,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-utility-success",
+    "bg": "cj-theme-color-background-utility-success-subtle",
+    "ratio": 8.62,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-utility-danger",
+    "bg": "cj-theme-color-background-utility-danger-subtle",
+    "ratio": 5.63,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-utility-attention",
+    "bg": "cj-theme-color-background-utility-attention-subtle",
+    "ratio": 7.15,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 19.49,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-media-subtle",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 7.06,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-fallback",
+    "ratio": 5.32,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-overlay-glass",
+    "ratio": 13.72,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.54,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 3.57,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-border-control-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 1.9,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.46,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 6.16,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 1.48,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-theme-color-background-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 4.38,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "vermelho",
+    "fg": "cj-component-control-color-border",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.54,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 14.78,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.91,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 5.27,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 13.72,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 5.78,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-muted",
+    "bg": "cj-theme-color-background-default-raised",
+    "ratio": 5.03,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-selected",
+    "ratio": 12.37,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-subtle",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 5.82,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.46,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 5.99,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 4.66,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand-knockout",
+    "bg": "cj-theme-color-background-brand-hover",
+    "ratio": 6.45,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default-strong",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 19.79,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand-subtle",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 8.89,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-brand-strong",
+    "bg": "cj-theme-color-background-brand-subtle",
+    "ratio": 11.61,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-default-strong",
+    "ratio": 14.35,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-utility-success",
+    "bg": "cj-theme-color-background-utility-success-subtle",
+    "ratio": 8.62,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-utility-danger",
+    "bg": "cj-theme-color-background-utility-danger-subtle",
+    "ratio": 5.63,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-utility-attention",
+    "bg": "cj-theme-color-background-utility-attention-subtle",
+    "ratio": 7.15,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 19.49,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-media-subtle",
+    "bg": "cj-theme-color-background-media-scrim",
+    "ratio": 7.06,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-media",
+    "bg": "cj-theme-color-background-media-fallback",
+    "ratio": 5.32,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-content-default",
+    "bg": "cj-theme-color-background-overlay-glass",
+    "ratio": 13.71,
+    "min": 4.5,
+    "criterion": "1.4.3",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.54,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-border-default-strong",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 3.57,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-border-control-subtle",
+    "bg": "cj-theme-color-background-default-subtle",
+    "ratio": 1.91,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 6.46,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-card",
+    "ratio": 6.16,
+    "min": 3,
+    "criterion": "2.4.13",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-component-focus-ring-color",
+    "bg": "cj-theme-color-background-brand",
+    "ratio": 1.48,
+    "min": 1,
+    "criterion": "info",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-theme-color-background-brand",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 4.38,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  },
+  {
+    "theme": "rosa",
+    "fg": "cj-component-control-color-border",
+    "bg": "cj-theme-color-background-default",
+    "ratio": 3.54,
+    "min": 3,
+    "criterion": "1.4.11",
+    "pass": true
+  }
+]

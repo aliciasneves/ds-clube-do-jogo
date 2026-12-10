@@ -8,7 +8,14 @@
     "skipLibCheck": true,
     "noEmit": true,
     "resolveJsonModule": true,
-    "lib": ["ES2020", "DOM", "DOM.Iterable"]
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ]
   },
-  "include": ["src", ".storybook"]
+  "include": [
+    "design-system/src",
+    ".storybook"
+  ]
 }

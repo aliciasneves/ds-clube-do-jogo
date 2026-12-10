@@ -1,0 +1,41 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './GenrePills.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# GenrePills
+
+Os gêneros de um jogo numa linha só, na cor do jogo. Cada gênero é uma [Tag](?path=/docs/componentes-gerais-tag--documentação) `genre`.
+
+<Canvas of={Stories.Fit} />
+
+## Exemplos
+
+### Limite fixo
+Com `limit` numérico, mostra no máximo esse total e não resume o resto. É o caso da votação rápida, que mostra até três.
+
+<Canvas of={Stories.Limit} />
+
+### Sem cor do jogo
+Sem `hue`, as tags ficam roxas. Acontece quando o jogo não tem capa ou a cor da capa não pôde ser lida.
+
+<Canvas of={Stories.NoColor} />
+
+## Uso
+- Use nos cards de jogo: ClubGameCard, ClubGameCover e ClubGameVoteCard.
+- Passe a mesma `hue` do card, para as tags combinarem com o resto.
+
+## Conteúdo
+- Do gênero mais marcante para o menos.
+- Inicial maiúscula: “Ação”, “Mundo aberto”.
+
+## Acessibilidade
+<Checklist items={[
+  'Lista com o nome “Gêneros”: o leitor diz quantos são.',
+  'O “+N” é lido por extenso: “e mais Fantasia”. O texto completo também aparece ao passar o mouse.',
+  'Texto branco acima de 4.5:1 em qualquer cor de jogo.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

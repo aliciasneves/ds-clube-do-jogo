@@ -1,0 +1,78 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './IconButton.stories';
+import { IconButton } from './IconButton';
+import { DoDont, Checklist, Stage } from '../../../docs/DocBlocks';
+import { IconBell, IconDots, IconHeart, IconUpload } from '../../../icons';
+
+<Meta of={Stories} />
+
+# IconButton
+
+Botão redondo de 44px só com ícone. Use para ações conhecidas que cabem num símbolo: notificações, compartilhar, mais opções.
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Aparência
+`glass` flutua sobre imagens. `subtle` fica sobre o fundo da página, ao lado de campos. `plain` não tem fundo e serve para ações dentro de cartões.
+
+<Canvas of={Stories.Appearance} />
+
+### Com contador
+O número aparece no canto e também entra no nome lido pelo leitor de tela.
+
+<Canvas of={Stories.WithCount} />
+
+### Liga e desliga
+Para ações que alternam um estado, como salvar. Troque o ícone por sua versão preenchida quando ligado.
+
+<Canvas of={Stories.Toggle} />
+
+### Dentro de menus
+As ações rápidas do [Menu](?path=/docs/componentes-gerais-menu--documentação) usam a aparência `plain`. Lá o botão estica para dividir a fileira e ganha cantos de 16px, como os itens do menu.
+
+## Liquid Glass
+A variante `glass` usa o vidro regular, com o mesmo efeito do [Button](?path=/docs/componentes-gerais-button--documentação) `glass`. No hover, o fundo vira `default-raised`. Veja [Vidro](?path=/docs/fundamentos-vidro--documentação).
+
+### Sobre conteúdo colorido
+<Stage height={200} scene="colorful">
+  <IconButton label="Notificações" icon={<IconBell size={22} stroke={2} />} />
+  <IconButton label="Compartilhar" icon={<IconUpload size={22} stroke={2} />} />
+  <IconButton label="Mais opções" icon={<IconDots size={20} stroke={2} />} />
+  <IconButton label="Notificações" count={3} icon={<IconBell size={22} stroke={2} />} />
+</Stage>
+
+### Sobre fundo escuro
+<Stage height={200} scene="dark">
+  <IconButton label="Compartilhar" icon={<IconUpload size={22} stroke={2} />} />
+  <IconButton label="Mais opções" icon={<IconDots size={20} stroke={2} />} />
+  <IconButton label="Notificações" count={3} icon={<IconBell size={22} stroke={2} />} />
+</Stage>
+
+## Uso
+
+### Use só ícones que todo mundo reconhece
+Sino, lixeira, compartilhar e três pontos dispensam texto. Para ações menos óbvias, use um `Button` com rótulo.
+
+<DoDont
+  doo={<IconButton variant="subtle" label="Mais opções" icon={<IconDots size={20} stroke={2} />} />}
+  dont={<IconButton variant="subtle" label="Recomendar ao clube" icon={<IconHeart size={20} stroke={2} />} />}
+  doText="Use ícones universais."
+  dontText="Use um ícone ambíguo para uma ação específica."
+/>
+
+## Conteúdo
+- O `label` é o nome do botão. Escreva a ação, não o ícone: “Compartilhar”, não “Seta”.
+- Use o mesmo `label` em todas as telas para a mesma ação.
+
+## Acessibilidade
+<Checklist items={[
+  'label é obrigatório: sem ele, o botão não tem nome (WCAG 4.1.2).',
+  'Área de toque de 44×44px (WCAG 2.5.8).',
+  'O contador entra no nome: “Notificações, 3 não lidas”.',
+  'Botões que ligam e desligam expõem aria-pressed.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

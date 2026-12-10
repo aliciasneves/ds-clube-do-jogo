@@ -1,0 +1,57 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './Badge.stories';
+import { Checklist, DoDont } from '../../../docs/DocBlocks';
+import { Badge } from './Badge';
+import { IconCheckbox } from '../../../icons';
+
+<Meta of={Stories} />
+
+# Badge
+
+Selo curto que marca um estado: admin, votação aberta, finalizei.
+
+<Canvas of={Stories.Neutral} />
+
+## Exemplos
+
+### Tons
+Cada tom tem um significado. Use sempre o mesmo tom para o mesmo estado.
+
+<Canvas of={Stories.Matrix} />
+
+### Só ícone
+Para espaços apertados. O selo continua tendo nome para o leitor de tela.
+
+<Canvas of={Stories.IconOnly} />
+
+## Uso
+
+| Tom | Use para |
+|---|---|
+| `neutral` | Papéis: admin, organizador |
+| `brand` | Algo que pede a ação da pessoa: falta seu voto |
+| `attention` | Algo em andamento: votação aberta |
+| `success` | Concluído: finalizei |
+| `danger` | Interrompido: largado |
+
+### Selos informam, não agem
+<DoDont
+  doo={<Badge tone="attention" label="Votação aberta" icon={<IconCheckbox size={18} stroke={2} />} />}
+  dont={<Badge tone="brand" label="Votar agora" />}
+  doText="Descreva um estado."
+  dontText="Use um selo como botão. Para ações, use Button."
+/>
+
+## Conteúdo
+- Uma ou duas palavras.
+- Descreva o estado, não a ação.
+
+## Acessibilidade
+<Checklist items={[
+  'O texto tem contraste mínimo de 4.5:1 em todos os tons.',
+  'O tom vem sempre com texto ou ícone com nome: a cor nunca é a única pista.',
+  'Selo só com ícone usa role="img" com nome.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

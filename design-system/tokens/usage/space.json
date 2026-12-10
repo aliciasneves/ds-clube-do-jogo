@@ -1,0 +1,50 @@
+{
+  "space": {
+    "$type": "dimension",
+    "$description": "Escala de espaçamento: space-N = N × 4px. Use só estes passos em padding, margin, gap e inset.",
+    "0": {
+      "$value": "{spacing.0}",
+      "$description": "0px · Sem espaço"
+    },
+    "1": {
+      "$value": "{spacing.4}",
+      "$description": "4px · Entre ícone e texto, entre pílulas e itens colados"
+    },
+    "2": {
+      "$value": "{spacing.8}",
+      "$description": "8px · Entre itens de um grupo e respiro interno de controles pequenos"
+    },
+    "3": {
+      "$value": "{spacing.12}",
+      "$description": "12px · Entre blocos relacionados e padding horizontal de controles"
+    },
+    "4": {
+      "$value": "{spacing.16}",
+      "$description": "16px · Padding de cartões e margem lateral da tela"
+    },
+    "5": {
+      "$value": "{spacing.20}",
+      "$description": "20px · Padding horizontal de botões grandes"
+    },
+    "6": {
+      "$value": "{spacing.24}",
+      "$description": "24px · Entre seções de uma tela"
+    },
+    "8": {
+      "$value": "{spacing.32}",
+      "$description": "32px · Respiro de áreas vazias e entre grupos grandes"
+    },
+    "10": {
+      "$value": "{spacing.40}",
+      "$description": "40px · Área reservada para ícone dentro de campos"
+    },
+    "12": {
+      "$value": "{spacing.48}",
+      "$description": "48px · Folga para elementos fixos, como a barra de navegação"
+    },
+    "16": {
+      "$value": "{spacing.64}",
+      "$description": "64px · Folga maior para elementos fixos"
+    }
+  }
+}

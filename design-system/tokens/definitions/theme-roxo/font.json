@@ -1,0 +1,21 @@
+{
+  "font-family": {
+    "$type": "fontFamily",
+    "sansation": {
+      "$value": "'Sansation', 'Instrument Sans', system-ui, sans-serif",
+      "$description": "Títulos grandes: capa e card de jogo."
+    },
+    "instrument-sans": {
+      "$value": "'Instrument Sans', 'Inter', system-ui, sans-serif",
+      "$description": "Títulos médios e pequenos."
+    },
+    "inter": {
+      "$value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "$description": "Texto, rótulos e metadados."
+    },
+    "geist-pixel": {
+      "$value": "'Geist Pixel Square', ui-monospace, monospace",
+      "$description": "Letras pixeladas da capa padrão de jogo."
+    }
+  }
+}

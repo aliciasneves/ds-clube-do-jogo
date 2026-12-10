@@ -1,0 +1,77 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './ClubGameCard.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# ClubGameCard
+
+Mostra um jogo do clube com o contexto do clube: o mês, o progresso de quem joga e a nota. O fundo é a própria capa, desfocada e escurecida. A capa usa o [ClubGameCover](?path=/docs/componentes-específicos-clubgamecover--documentação). Jogos do catálogo usam o [DefaultGameCover](?path=/docs/componentes-específicos-defaultgamecover--documentação).
+
+<Canvas of={Stories.Current} />
+
+## Variantes
+
+### Jogo do mês
+`current`. Fica no topo da aba Agora enquanto o mês está em andamento. Mostra o prazo, o botão Publicar e o seu status. O número de cada status já conta você.
+
+### Sem gêneros
+As pílulas só aparecem quando o jogo tem gêneros cadastrados. Quando não cabem na linha, as que sobram viram uma pílula “+N”.
+
+<Canvas of={Stories.NoGenres} />
+
+### Mês passado
+`month`. Aparece quando alguém filtra as publicações por um mês que já terminou. Sem Publicar, e o progresso do clube é só para leitura. O status em que você ficou aparece marcado, com o mesmo destaque da escolha no jogo do mês: fundo, borda na cor do jogo e ícone cheio. As pílulas são [ChoiceButton](?path=/docs/componentes-gerais-choicebutton--documentação) só leitura.
+
+<Canvas of={Stories.Month} />
+
+Quem não marcou status no mês vê as três contagens sem destaque.
+
+<Canvas of={Stories.MonthNone} />
+
+### Estante
+`shelf`. Uma linha por jogo já jogado, com a nota do clube e quantos membros finalizaram.
+
+<Canvas of={Stories.Shelf} />
+<Canvas of={Stories.ShelfList} />
+
+### Mosaico
+`tile`. A estante em grade: só capa e texto, sem fundo. Sempre duas colunas; o mosaico ocupa a largura da coluna. O título fica numa linha e é truncado com “…” quando não cabe, para os mosaicos da mesma fileira ficarem alinhados.
+
+<Canvas of={Stories.Tile} />
+
+### Candidato da votação
+Tem votos e outra superfície, por isso é um componente à parte: [ClubGameVoteCard](?path=/docs/componentes-específicos-clubgamevotecard--documentação).
+
+## Uso
+
+### Cor do jogo
+Cada cartão usa a cor da capa do próprio jogo, mesmo que o tema do clube esteja em outra cor. O esquema é o mesmo do sistema: toda cor roxa dos tokens (botão, sombra do botão, status marcado, fundos e bordas) troca só o matiz. O Witcher de um mês passado continua vermelho num clube cujo jogo ativo é roxo.
+
+A troca mantém a luminância, então os contrastes ficam iguais aos do roxo. Veja como funciona e como aplicar em [Cor do jogo](?path=/docs/padrões-cor-do-jogo--documentação).
+
+<Canvas of={Stories.GameColor} />
+
+### Uma ação principal
+No jogo do mês, Publicar é o único botão de destaque. O status fica abaixo, como escolha rápida.
+
+### Datas
+No jogo do mês, use o mês abreviado com o prazo: “Nov/2026 · faltam 6 dias”. Na estante e em meses passados, use o mês por extenso: “Novembro 2026”.
+
+## Conteúdo
+- Título: nome oficial do jogo. Em até duas linhas nos cartões; numa linha só, truncado, no mosaico.
+- Nota: de 0 a 5, em meios, escrita com vírgula: “4,5”.
+- Finalizaram: “4/15 finalizaram”, quem finalizou sobre o total de membros.
+
+## Acessibilidade
+<Checklist items={[
+  'No jogo do mês, o título é o link do cartão e a área clicável cobre tudo. Publicar e o status ficam por cima, cada um com seu próprio foco.',
+  'O status é um grupo de opções com nome: “Seu status no jogo”. Cada opção diz o total: “Parei, 2 pararam”.',
+  'Na estante, o cartão é um link só. O nome dele é o próprio texto do cartão, na ordem em que aparece: “Novembro 2026, Grand Theft Auto VI, Nota do clube: 4,5, 4/15 finalizaram” (WCAG 2.5.3).',
+  'As estrelas e o ícone de pessoas são decorativos: a nota e o total vêm escritos ao lado.',
+  'O progresso de meses passados é uma lista com nome, e cada item é lido por extenso. O seu status inclui você: “8 finalizaram, incluindo você”.',
+  'A capa no fundo fica sob dois véus escuros: o texto branco mantém contraste com qualquer capa (WCAG 1.4.3).',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

@@ -1,0 +1,10 @@
+.cj-choice__legend {
+  margin: 0 0 var(--cj-theme-space-2);
+  color: var(--cj-theme-color-content-default-subtle);
+  font-family: var(--cj-theme-typography-label-sm-font-family);
+  font-size: var(--cj-theme-typography-label-sm-font-size);
+  line-height: var(--cj-theme-typography-label-sm-line-height);
+  font-weight: var(--cj-theme-typography-label-sm-font-weight);
+}
+.cj-choice__group { display: flex; gap: var(--cj-theme-space-2); }
+/* As opções são ChoiceButton; o grupo só cuida da pergunta e do espaço entre elas. */

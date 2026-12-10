@@ -1,0 +1,68 @@
+.cj-stage {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  inline-size: 100%;
+  padding: var(--cj-theme-space-8) var(--cj-theme-space-6);
+  border-radius: 26px;
+  isolation: isolate;
+  border: 1px solid var(--cj-theme-glass-border-regular);
+}
+.cj-stage--center { place-items: center; }
+.cj-stage--end { align-items: end; }
+.cj-stage__bg { position: absolute; inset: calc(-1 * var(--cj-theme-space-5)); inline-size: calc(100% + 40px); block-size: calc(100% + 40px); object-fit: cover; z-index: -2; filter: saturate(1.15); }
+.cj-stage:not(.cj-stage--plain)::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(6,3,16,0.15), rgba(6,3,16,0.55)); }
+/* Sem imagem: fundo da página. Dentro de um exemplo ou Faça/Não faça, sem moldura própria. */
+.cj-stage--plain { background: rgba(255, 255, 255, 0.02); overflow: visible; }
+.sbdocs-preview .cj-stage--plain,
+.cj-dodont__demo .cj-stage--plain { border: 0; border-radius: 0; padding: 0; background: none; }
+/* Palcos sem imagem, iguais aos do Figma: formas da paleta ou títulos atrás do vidro. */
+.cj-stage--colorful,
+.cj-stage--dark { background: var(--cj-theme-color-background-default-subtle); }
+.cj-stage--colorful::before,
+.cj-stage--dark::before { content: none; }
+.cj-stage__scene { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.cj-stage__blob { position: absolute; border-radius: 50%; }
+.cj-stage__blob--1 { inline-size: 220px; block-size: 220px; inset-inline-start: 4%; inset-block-start: 12%; background: var(--cj-color-brand-500); }
+.cj-stage__blob--2 { inline-size: 200px; block-size: 200px; inset-inline-start: 29%; inset-block-start: 40%; background: var(--cj-color-accent-500); }
+.cj-stage__blob--3 { inline-size: 180px; block-size: 180px; inset-inline-start: 54%; inset-block-start: -14%; background: var(--cj-color-amber-400); }
+.cj-stage__blob--4 { inline-size: 240px; block-size: 240px; inset-inline-start: 73%; inset-block-start: 40%; background: var(--cj-color-green-400); }
+.cj-stage__blob--5 { inline-size: 140px; block-size: 140px; inset-inline-start: 45%; inset-block-start: 66%; background: var(--cj-color-brand-200); }
+.cj-stage__titles { display: flex; flex-direction: column; gap: 10px; padding: var(--cj-theme-space-5) var(--cj-theme-space-6); color: var(--cj-theme-color-content-default-muted); font: 700 28px/34px var(--cj-font-family-instrument-sans); white-space: nowrap; }
+.cj-stage__content { inline-size: 100%; display: flex; flex-wrap: wrap; gap: var(--cj-theme-space-3); justify-content: center; align-items: center; }
+
+.cj-dodont { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); column-gap: var(--cj-theme-space-4); row-gap: var(--cj-theme-space-3); margin-block: var(--cj-theme-space-4) var(--cj-theme-space-8); }
+/* As duas colunas dividem as mesmas linhas: exemplos com a mesma altura e legendas alinhadas no topo. */
+.cj-dodont__item { margin: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: var(--cj-theme-space-3); }
+.cj-dodont__demo {
+  display: grid; place-items: center; min-block-size: 140px; padding: var(--cj-theme-space-6); border-radius: 18px;
+  background: var(--cj-theme-color-background-default-subtle);
+}
+.cj-dodont figcaption { display: flex; gap: var(--cj-theme-space-2); align-items: flex-start; color: var(--cj-theme-color-content-default-subtle); font: 400 14px/20px var(--cj-font-family-inter); }
+.cj-dodont figcaption strong { color: var(--cj-theme-color-content-default); }
+.cj-dodont__item--do figcaption > svg { color: var(--cj-theme-color-content-utility-success); flex: none; margin-top: 1px; }
+.cj-dodont__item--dont figcaption > svg { color: var(--cj-theme-color-content-utility-danger); flex: none; margin-top: 1px; }
+
+.cj-anatomy { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--cj-theme-space-6); align-items: center; margin-block: var(--cj-theme-space-4) var(--cj-theme-space-8); }
+@media (max-width: 720px) { .cj-anatomy { grid-template-columns: 1fr; } }
+.cj-anatomy__demo { position: relative; display: grid; place-items: center; padding: var(--cj-theme-space-10) var(--cj-theme-space-6); border-radius: 18px; background: var(--cj-theme-color-background-default-subtle); }
+.cj-anatomy__list { margin: 0; padding-inline-start: 0; list-style: none; counter-reset: part; display: grid; gap: var(--cj-theme-space-3); color: var(--cj-theme-color-content-default-subtle); font: 400 14px/20px var(--cj-font-family-inter); }
+.cj-anatomy__list li { counter-increment: part; display: grid; grid-template-columns: 22px 1fr; gap: var(--cj-theme-space-3); align-items: start; }
+.cj-anatomy__list li > span { padding-block-start: 1px; }
+.cj-anatomy__list li::before { content: counter(part); display: grid; place-items: center; inline-size: 22px; block-size: 22px; border-radius: 50%; background: var(--cj-theme-color-background-brand); color: var(--cj-theme-color-content-brand-knockout); font: 600 12px/1 var(--cj-font-family-inter); }
+.cj-anatomy__list strong { color: var(--cj-theme-color-content-default); }
+.cj-pin { position: absolute; display: grid; place-items: center; inline-size: 22px; block-size: 22px; border-radius: 50%; background: var(--cj-theme-color-background-brand); color: var(--cj-theme-color-content-brand-knockout); font: 600 12px/1 var(--cj-font-family-inter); box-shadow: 0 0 0 3px var(--cj-theme-color-background-default); z-index: 2; }
+
+.cj-checklist { list-style: none; padding: 0; margin: var(--cj-theme-space-2) 0 var(--cj-theme-space-6); display: grid; gap: var(--cj-theme-space-2); }
+.cj-checklist li { display: grid; grid-template-columns: 20px 1fr; gap: var(--cj-theme-space-2); align-items: start; }
+.cj-checklist svg { color: var(--cj-theme-color-content-brand); margin-top: var(--cj-theme-space-1); }
+
+/* Cartão de exemplo para controles com surface="card" */
+.cj-choice-demo-card {
+  display: grid;
+  gap: var(--cj-theme-space-4);
+  inline-size: min(100%, 22rem);
+  padding: var(--cj-theme-space-4);
+  border-radius: var(--cj-theme-border-radius-xl);
+  background: var(--cj-theme-color-background-card-strong);
+}

@@ -1,0 +1,70 @@
+/*
+ * Material Liquid Glass.
+ * Use a classe .cj-glass em qualquer superfície que flutua sobre o conteúdo.
+ */
+.cj-glass {
+  --cj-glass-bg: var(--cj-theme-glass-background-regular);
+  --cj-glass-filter: var(--cj-theme-glass-filter-regular);
+  position: relative;
+  isolation: isolate;
+  background-color: var(--cj-glass-bg);
+  background-image: var(--cj-theme-glass-sheen);
+  border: 1px solid var(--cj-theme-glass-border-regular);
+  box-shadow: var(--cj-theme-glass-rim);
+  -webkit-backdrop-filter: var(--cj-glass-filter);
+  backdrop-filter: var(--cj-glass-filter);
+}
+.cj-glass--strong {
+  --cj-glass-bg: var(--cj-theme-glass-background-strong);
+  --cj-glass-filter: var(--cj-theme-glass-filter-strong);
+}
+
+/* Lente: no Chromium o fundo também se curva nas bordas (ver glass/lens.ts) */
+:root[data-cj-lens] .cj-glass { --cj-glass-filter: var(--cj-theme-glass-filter-lens-regular); }
+:root[data-cj-lens] .cj-glass--strong { --cj-glass-filter: var(--cj-theme-glass-filter-lens-strong); }
+
+/* Brilho especular que segue o ponteiro */
+.cj-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    140px circle at var(--cj-mx, 30%) var(--cj-my, -20%),
+    var(--cj-theme-glass-specular),
+    transparent 70%
+  );
+  opacity: var(--cj-spec, 0.6);
+  transition: opacity var(--cj-theme-animation-duration-base) var(--cj-theme-animation-easing-out);
+}
+
+/* Sem suporte a backdrop-filter: superfície opaca para manter a leitura */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .cj-glass { background-color: var(--cj-theme-glass-background-solid); }
+}
+
+/* Acessibilidade: o usuário pediu menos transparência */
+@media (prefers-reduced-transparency: reduce) {
+  .cj-glass {
+    background-color: var(--cj-theme-glass-background-solid);
+    background-image: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .cj-glass::after { display: none; }
+}
+
+/* Acessibilidade: o usuário pediu mais contraste */
+@media (prefers-contrast: more) {
+  .cj-glass {
+    background-color: var(--cj-theme-glass-background-solid);
+    border-color: var(--cj-theme-glass-border-strong);
+  }
+}
+
+@media (forced-colors: active) {
+  .cj-glass { border-color: CanvasText; background: Canvas; }
+  .cj-glass::after { display: none; }
+}

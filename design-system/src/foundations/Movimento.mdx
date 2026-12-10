@@ -1,0 +1,62 @@
+import { Meta } from '@storybook/blocks';
+import { Checklist } from '../docs/DocBlocks';
+import { PressDemo, IndicatorDemo, AppearDemo, MotionTokens } from './MotionDemos';
+
+<Meta title="Fundamentos/Movimento" />
+
+# Movimento
+
+O movimento mostra de onde as coisas vêm e para onde vão. Tudo que o dedo empurra responde com mola. Tudo que aparece entra rápido e sai mais rápido ainda.
+
+## Princípios
+
+### Rápido
+Durações entre 67 e 300ms. Nenhuma animação faz a pessoa esperar.
+
+### Com mola
+Toques, indicadores e painéis usam física de mola. Eles continuam o gesto em vez de seguir uma curva fixa.
+
+### Com origem
+Menus e painéis nascem do botão que os abriu e voltam para ele ao fechar.
+
+## Padrões
+
+### Toque
+Botões e cartões encolhem para 98% em 100ms e voltam com mola.
+
+<PressDemo />
+
+### Indicador
+O realce da aba ativa desliza com mola até a nova posição.
+
+<IndicatorDemo />
+
+### Aparecer
+Menus crescem de 97% para 100% enquanto descem 4px, em 200ms. Somem em 100ms.
+
+<AppearDemo />
+
+### Abrir painel
+O botão Criar abre um painel de vidro acima da barra de navegação. O painel aparece crescendo do canto do botão, de 96% a 100%, em 200ms, e fecha em 100ms. O **+** gira 45° para virar **×**. Veja em Componentes › TabBar.
+
+### Recolher
+Ao rolar para baixo, a barra de navegação desce e some em 300ms, e o botão Criar desce para o lugar dela.
+
+## Molas
+
+| Nome | Rigidez | Amortecimento | Uso |
+|---|---|---|---|
+| `indicator` | 400 | 30 | Indicador de aba |
+| `button` | 228 | 14.4 | Retorno do toque, com quique |
+
+Importe de `src/motion/motion.ts` para usar os mesmos valores.
+
+## Acessibilidade
+<Checklist items={[
+  'Com “reduzir movimento”, molas e deslocamentos viram esmaecimentos curtos.',
+  'Nada pisca mais de três vezes por segundo.',
+  'Nenhuma informação depende só da animação.',
+]} />
+
+## Tokens
+<MotionTokens />

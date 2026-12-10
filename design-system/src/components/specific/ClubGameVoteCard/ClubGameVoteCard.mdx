@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './ClubGameVoteCard.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# ClubGameVoteCard
+
+Um jogo candidato numa votação do clube. Mostra a capa, os dados do jogo, quem já votou e os três votos: Não jogaria, Neutro e Jogaria. Os votos são [ChoiceButton](?path=/docs/componentes-gerais-choicebutton--documentação) com os tons `danger`, `neutral` e `brand`. A capa usa o [ClubGameCover](?path=/docs/componentes-específicos-clubgamecover--documentação). Os outros cartões de jogo do clube estão no [ClubGameCard](?path=/docs/componentes-específicos-clubgamecard--documentação).
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Votado
+A opção marcada ganha a cor do voto e mostra quantas pessoas votaram nela. As outras contagens ficam escondidas, para não puxar o voto.
+
+<Canvas of={Stories.Voted} />
+
+### Limite de Jogaria
+Cada pessoa tem um número de “Jogaria” por votação. Quando acaba, a opção fica apagada nos jogos que ainda não têm esse voto. Para trocar, a pessoa desmarca outro jogo.
+
+<Canvas of={Stories.YesBlocked} />
+
+### Sem capa, sem votos
+Gêneros e plataformas só aparecem quando existem. Sem nenhum voto, Ver votos dá lugar a “Nenhum voto ainda”, em texto mais apagado e sem ação: não há lista para abrir.
+
+<Canvas of={Stories.Minimal} />
+
+## Uso
+
+### Uma votação, uma lista
+Empilhe os candidatos com 12px entre eles (`space-3`). A ordem é a da votação: não reordene enquanto a pessoa vota.
+
+### Ver votos
+Abre a lista de quem votou em quê. Só aparece depois do primeiro voto. A pilha mostra até três pessoas, primeiro quem jogaria.
+
+## Conteúdo
+- Votos: “Não jogaria”, “Neutro” e “Jogaria”, sempre nessa ordem, do não para o sim.
+- Plataformas: separadas por “·”, numa linha.
+
+## Acessibilidade
+<Checklist items={[
+  'Os três votos formam um grupo de opções com o nome do jogo. Setas mudam o voto; Tab entra e sai do grupo.',
+  'A opção marcada diz o total: “Jogaria, 3 pessoas”.',
+  'Jogaria bloqueado continua alcançável pelo leitor de tela e explica o motivo: “Desmarque um jogo para trocar o voto”.',
+  'Ver votos inclui o jogo no nome, em texto oculto depois do visível: “Ver votos de The Witcher 3: Wild Hunt” (WCAG 2.5.3). A pilha de avatares é decorativa.',
+  'Votos e Ver votos têm 44px e 32px de altura (WCAG 2.5.8).',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

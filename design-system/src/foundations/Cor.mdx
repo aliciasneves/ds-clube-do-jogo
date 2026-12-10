@@ -1,0 +1,106 @@
+import { Meta } from '@storybook/blocks';
+import { Swatches, ContrastTable, Palette, byPrefix } from './TokenTable';
+import { DoDont, Checklist } from '../docs/DocBlocks';
+import { Button } from '../components/global/Button/Button';
+
+<Meta title="Fundamentos/Cor" />
+
+# Cor
+
+O app é escuro e tem três temas: roxo, a cor da marca, vermelho e rosa. Cada cor tem uma função: texto, fundo, borda, marca ou estado. Use sempre a cor pela função, nunca pelo tom: assim ela muda sozinha com o tema.
+
+## Texto
+
+`content-default` para textos principais, `default-subtle` para apoio e `default-muted` para metadados. `default-strong` (branco) só em títulos sobre imagens.
+
+<Swatches list={byPrefix('cj-theme-color-content-default').concat(byPrefix('cj-theme-color-content-disabled'))} />
+
+## Fundos
+
+O fundo da página é quase preto. Camadas acima dele ficam um pouco mais claras: `default-subtle` para campos e chips, `default-raised` para hover, `card` para cartões.
+
+<Swatches list={byPrefix('cj-theme-color-background-default').concat(byPrefix('cj-theme-color-background-card'), byPrefix('cj-theme-color-background-overlay'))} />
+
+## Marca
+
+O roxo marca a ação principal, a seleção e os links. Texto sobre roxo usa `brand-knockout`.
+
+<Swatches list={byPrefix('cj-theme-color-background-brand').concat(byPrefix('cj-theme-color-content-brand'))} />
+
+## Estados
+
+Verde para concluído, vermelho para erro ou interrupção, âmbar para algo em andamento. O fundo `subtle` sempre vem com o texto do mesmo estado.
+
+<Swatches list={byPrefix('cj-theme-color-background-utility').concat(byPrefix('cj-theme-color-content-utility'))} />
+
+## Sobre imagens
+
+Texto sobre capas e fotos fica sobre um véu escuro (`media-scrim`), que garante contraste com qualquer imagem.
+
+<Swatches list={byPrefix('cj-theme-color-background-media').concat(byPrefix('cj-theme-color-content-media'))} />
+
+## Bordas e foco
+
+`border-default` separa áreas e é decorativo. Campos e botões de ícone usam `control-color-border`, com contraste de 3:1. Chips de filtro sem seleção usam `border-control-subtle`, decorativo: o texto já identifica o filtro. O anel de foco tem 2px, em roxo claro, a 2px do elemento.
+
+<Swatches list={byPrefix('cj-theme-color-border').concat(byPrefix('cj-component'))} />
+
+## Temas
+O app é escuro e tem três temas. Troque o tema na barra do Storybook.
+
+| Tema | Origem |
+|---|---|
+| `roxo` (padrão) | GTA VI |
+| `vermelho` | The Witcher 3 |
+| `rosa` | Matiz escolhida |
+
+```html
+<html data-theme="vermelho">
+```
+
+O tema troca só as definições: a paleta da marca inteira gira de matiz, em OKLCH, mantendo a luminância. Por isso todos os contrastes do roxo valem para os outros temas. O build gera os temas em `src/generated/tokens/themes.css`; para criar outro, adicione um nome e uma matiz em `scripts/build-themes.mjs`.
+
+As definições do tema se chamam pela função, não pelo tom: `brand` (a cor da marca) e `accent` (o destaque dos gráficos). No tema vermelho, `brand-500` é vermelho.
+
+## Cor do jogo
+Cards de jogo trocam o roxo pela cor da capa, girando só a matiz. Veja o padrão em [Cor do jogo](?path=/docs/padrões-cor-do-jogo--documentação).
+
+## Uso
+
+### Uma cor de marca por área
+O roxo chama atenção. Se tudo é roxo, nada se destaca.
+
+<DoDont
+  doo={<div style={{ display: 'flex', gap: 'var(--cj-theme-space-2)' }}><Button>Publicar</Button><Button variant="ghost">Cancelar</Button></div>}
+  dont={<div style={{ display: 'flex', gap: 'var(--cj-theme-space-2)' }}><Button>Publicar</Button><Button>Rascunho</Button><Button>Cancelar</Button></div>}
+  doText="Reserve o roxo para a ação principal."
+  dontText="Pinte todas as ações de roxo."
+/>
+
+### Cor nunca vem sozinha
+Todo estado tem texto ou ícone além da cor: “Finalizei” com ✓, “Largado” com ×.
+
+## Acessibilidade
+<Checklist items={[
+  'Texto tem contraste de 4.5:1 ou mais com o fundo em que aparece.',
+  'Bordas que são a única pista de um controle, e o anel de foco, têm 3:1 ou mais.',
+  'O build reprova qualquer par que fique abaixo do mínimo.',
+]} />
+
+### Pares verificados
+<ContrastTable />
+
+## Paleta
+
+Cores de origem dos tokens acima. Não use direto em componentes.
+
+<Palette families={[
+  { title: 'Marca', prefix: ['cj-color-brand-'] },
+  { title: 'Tinta', prefix: ['cj-color-ink-'] },
+  { title: 'Destaque', prefix: ['cj-color-accent-'] },
+  { title: 'Neutros', prefix: ['cj-color-neutral'] },
+  { title: 'Verde', prefix: ['cj-color-green'] },
+  { title: 'Vermelho', prefix: ['cj-color-red'] },
+  { title: 'Âmbar', prefix: ['cj-color-amber'] },
+  { title: 'Azul-petróleo', prefix: ['cj-color-teal'] },
+]} />

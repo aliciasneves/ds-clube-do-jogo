@@ -1,0 +1,69 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './FilterChip.stories';
+import { Checklist, Anatomy, Pin } from '../../../docs/DocBlocks';
+import { FilterChip } from './FilterChip';
+import { platformOptions } from '../../../fixtures';
+
+<Meta of={Stories} />
+
+# FilterChip
+
+Chip que abre um menu de vidro com as opções de um filtro. Depois da escolha, mostra o valor e fica realçado.
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Com valor
+O chip troca o nome do filtro pelo valor escolhido e ganha fundo e borda mais grossa.
+
+<Canvas of={Stories.WithValue} />
+
+### Só ícone
+Para alternar a visualização da lista. O ícone mostra a opção atual.
+
+<Canvas of={Stories.IconOnly} />
+
+### Barra de filtros
+Agrupe os chips numa linha, do filtro mais usado para o menos usado.
+
+<Canvas of={Stories.FilterBar} />
+
+## Uso
+
+### Anatomia
+<Anatomy parts={[
+  { name: 'Rótulo', text: 'Nome do filtro ou o valor escolhido.' },
+  { name: 'Seta', text: 'Indica que o chip abre um menu.' },
+  { name: 'Menu', text: 'Vidro denso ancorado no chip. Nasce dele com um leve crescimento.' },
+]}>
+  <div style={{ position: 'relative' }}>
+    <Pin n={1} style={{ left: -10, top: -10 }} />
+    <Pin n={2} style={{ right: -10, top: -10 }} />
+    <FilterChip label="Plataforma" options={platformOptions} value="pc" onChange={() => {}} />
+  </div>
+</Anatomy>
+
+### Quando usar
+- Para refinar uma lista que já está na tela: jogos, listas, pessoas.
+- Cada chip filtra por um critério. Para várias escolhas ao mesmo tempo, use `ChoiceGroup`.
+
+### Comportamento
+- O menu abre a 12px do chip e fecha ao tocar fora, ao escolher ou com Esc.
+- A primeira opção, “Todas”, remove o filtro.
+
+## Conteúdo
+- Nomeie o filtro com um substantivo: “Plataforma”, “Gênero”, “Ano”.
+- Escreva as opções como aparecem na loja: “Nintendo Switch”, não “Switch”.
+
+## Acessibilidade
+<Checklist items={[
+  'Segue o padrão WAI-ARIA Menu Button: aria-haspopup, aria-expanded e aria-controls.',
+  'Enter, Espaço ou ↓ abrem o menu. ↑ ↓ Home End navegam. Esc fecha e devolve o foco ao chip.',
+  'Opções são menuitemradio com aria-checked: o leitor anuncia qual está marcada.',
+  'Com valor, o nome lido é “Plataforma: PC”. O estado não depende só de cor.',
+  'A borda dos filtros sem seleção é decorativa (1.9:1). O texto ou o ícone identifica o filtro, então o WCAG 1.4.11 não exige contraste na borda.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

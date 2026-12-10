@@ -1,0 +1,107 @@
+{
+  "glass": {
+    "background": {
+      "regular": {
+        "$type": "color",
+        "$value": "{color.ink-alpha.glass}",
+        "$description": "Vidro padrão: controles flutuantes sobre o conteúdo"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "{color.ink-alpha.a72}",
+        "$description": "Vidro escurecido: o mesmo desfoque leve do padrão, com fundo mais escuro. Barra de navegação"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.ink-alpha.glass-strong}",
+        "$description": "Vidro denso: menus e painéis"
+      },
+      "solid": {
+        "$type": "color",
+        "$value": "{color.brand.950}",
+        "$description": "Substituto opaco quando o usuário pede menos transparência"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.brand-500-alpha.a34}",
+        "$description": "Item ativo sobre vidro em cartões, como o hover das opções"
+      }
+    },
+    "border": {
+      "regular": {
+        "$type": "color",
+        "$value": "{color.neutral.white-a04}",
+        "$description": "Contorno quase invisível que separa o vidro do fundo"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.brand-50-alpha.a45}",
+        "$description": "Borda em modo de alto contraste"
+      }
+    },
+    "filter": {
+      "regular": {
+        "$type": "other",
+        "$value": "blur(3px) saturate(160%)",
+        "$description": "Desfoque leve: o conteúdo atrás continua legível"
+      },
+      "strong": {
+        "$type": "other",
+        "$value": "blur(18px) saturate(150%)",
+        "$description": "Desfoque denso para painéis com texto"
+      },
+      "lens": {
+        "regular": {
+          "$type": "other",
+          "$value": "url(#cj-lens) blur(1.5px) saturate(160%)",
+          "$description": "Lente que curva o fundo nas bordas. Só em navegadores que aplicam filtro SVG no backdrop-filter"
+        },
+        "strong": {
+          "$type": "other",
+          "$value": "url(#cj-lens) blur(16px) saturate(150%)",
+          "$description": "Lente com desfoque denso para painéis"
+        }
+      }
+    },
+    "rim": {
+      "$type": "shadow",
+      "$value": "inset 1px 1px 0 -0.5px rgba(255,255,255,0.32), inset -1px -1px 0 -0.5px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.22)",
+      "$description": "Brilho fino na borda superior esquerda e inferior direita, com sombra curta"
+    },
+    "sheen": {
+      "$type": "other",
+      "$value": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 40%)",
+      "$description": "Reflexo vertical discreto no topo da superfície"
+    },
+    "specular": {
+      "$type": "color",
+      "$value": "{color.neutral.white-a16}",
+      "$description": "Brilho que acompanha o ponteiro"
+    },
+    "tint": {
+      "brand": {
+        "$type": "color",
+        "$value": "{color.brand-500-alpha.a35}",
+        "$description": "Tinta roxa no topo de menus"
+      }
+    },
+    "pill": {
+      "streak": {
+        "$value": "linear-gradient(160deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.12) 50%, rgba(255,255,255,0) 70%)",
+        "$description": "Faixa de luz diagonal das pílulas coloridas"
+      },
+      "facets": {
+        "$value": "linear-gradient(118deg, rgba(0,0,0,0.12) 4%, rgba(255,255,255,0.1) 28%, rgba(0,0,0,0.08) 50%, rgba(255,255,255,0.1) 76%, rgba(0,0,0,0.12) 100%)",
+        "$description": "Facetas claras e escuras que dão volume às pílulas coloridas"
+      },
+      "rim": {
+        "$value": "linear-gradient(90deg, rgba(255,255,255,0.5), rgba(255,255,255,0.1) 35%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0.12))",
+        "$description": "Reflexo na borda das pílulas coloridas"
+      },
+      "highlight": {
+        "$value": "inset 0 1px 0 rgba(255,255,255,0.16)",
+        "$description": "Linha de luz no topo das pílulas coloridas"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+/* Lista de gêneros: as tags ficam numa linha; o que não cabe vira “+N”. */
+.cj-genre-pills { position: relative; inline-size: 100%; min-inline-size: 0; }
+.cj-genre-pills__list { display: flex; gap: var(--cj-theme-space-1); margin: 0; padding: 0; list-style: none; overflow: hidden; }
+.cj-genre-pills__list > li { flex: none; display: flex; }
+.cj-genre-pills__measure { position: absolute; inset-block-start: 0; inset-inline-start: 0; display: flex; gap: var(--cj-theme-space-1); visibility: hidden; pointer-events: none; white-space: nowrap; }

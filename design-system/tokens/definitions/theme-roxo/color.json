@@ -1,0 +1,198 @@
+{
+  "color": {
+    "brand": {
+      "50": {
+        "$value": "#e5d5fd",
+        "$type": "color",
+        "$description": "Marca 50. Muda com o tema."
+      },
+      "100": {
+        "$value": "#f7dbff",
+        "$type": "color",
+        "$description": "Marca 100. Muda com o tema."
+      },
+      "200": {
+        "$value": "#e2baff",
+        "$type": "color",
+        "$description": "Marca 200. Muda com o tema."
+      },
+      "400": {
+        "$value": "#ac75f9",
+        "$type": "color",
+        "$description": "Marca 400. Muda com o tema."
+      },
+      "500": {
+        "$value": "#9249f7",
+        "$type": "color",
+        "$description": "Marca 500. Muda com o tema."
+      },
+      "600": {
+        "$value": "#8518e5",
+        "$type": "color",
+        "$description": "Marca 600. Muda com o tema."
+      },
+      "700": {
+        "$value": "#600bb9",
+        "$type": "color",
+        "$description": "Marca 700. Muda com o tema."
+      },
+      "800": {
+        "$value": "#3a1d6e",
+        "$type": "color",
+        "$description": "Marca 800. Muda com o tema."
+      },
+      "900": {
+        "$value": "#360078",
+        "$type": "color",
+        "$description": "Marca 900. Muda com o tema."
+      },
+      "925": {
+        "$value": "#27173f",
+        "$type": "color",
+        "$description": "Marca 925. Muda com o tema."
+      },
+      "950": {
+        "$value": "#1c1032",
+        "$type": "color",
+        "$description": "Marca 950. Muda com o tema."
+      },
+      "975": {
+        "$value": "#110821",
+        "$type": "color",
+        "$description": "Marca 975. Muda com o tema."
+      }
+    },
+    "ink": {
+      "500": {
+        "$value": "#4a3f5c",
+        "$type": "color",
+        "$description": "Fundo escuro com o tom da marca, 500. Muda com o tema."
+      },
+      "700": {
+        "$value": "#2a2236",
+        "$type": "color",
+        "$description": "Fundo escuro com o tom da marca, 700. Muda com o tema."
+      },
+      "900": {
+        "$value": "#0d0717",
+        "$type": "color",
+        "$description": "Fundo escuro com o tom da marca, 900. Muda com o tema."
+      },
+      "950": {
+        "$value": "#060310",
+        "$description": "Fundo da página",
+        "$type": "color"
+      },
+      "990": {
+        "$value": "#06010e",
+        "$type": "color",
+        "$description": "Fundo escuro com o tom da marca, 990. Muda com o tema."
+      }
+    },
+    "accent": {
+      "500": {
+        "$value": "#f51476",
+        "$type": "color",
+        "$description": "Destaque secundário, ao lado da marca"
+      },
+      "700": {
+        "$value": "#9d0774",
+        "$type": "color",
+        "$description": "Fim do gradiente de gráficos"
+      }
+    },
+    "brand-50-alpha": {
+      "a12": {
+        "$value": "rgba(229, 213, 253, 0.12)",
+        "$type": "color",
+        "$description": "Marca 50 com 12% de opacidade."
+      },
+      "a16": {
+        "$value": "rgba(229, 213, 253, 0.16)",
+        "$type": "color",
+        "$description": "Marca 50 com 16% de opacidade."
+      },
+      "a25": {
+        "$value": "rgba(229, 213, 253, 0.25)",
+        "$type": "color",
+        "$description": "Contorno de filtros sem seleção"
+      },
+      "a45": {
+        "$value": "rgba(229, 213, 253, 0.45)",
+        "$type": "color",
+        "$description": "Marca 50 com 45% de opacidade."
+      },
+      "a58": {
+        "$value": "rgba(229, 213, 253, 0.58)",
+        "$type": "color",
+        "$description": "Marca 50 com 58% de opacidade."
+      },
+      "a62": {
+        "$value": "rgba(229, 213, 253, 0.62)",
+        "$type": "color",
+        "$description": "Marca 50 com 62% de opacidade."
+      }
+    },
+    "brand-400-alpha": {
+      "a08": {
+        "$value": "rgba(172, 117, 249, 0.08)",
+        "$type": "color",
+        "$description": "Marca 400 com 8% de opacidade."
+      },
+      "a14": {
+        "$value": "rgba(172, 117, 249, 0.14)",
+        "$type": "color",
+        "$description": "Marca 400 com 14% de opacidade."
+      },
+      "a16": {
+        "$value": "rgba(172, 117, 249, 0.16)",
+        "$type": "color",
+        "$description": "Marca 400 com 16% de opacidade."
+      }
+    },
+    "ink-alpha": {
+      "a32": {
+        "$value": "rgba(6, 1, 14, 0.32)",
+        "$type": "color",
+        "$description": "Fundo escuro com 32% de opacidade."
+      },
+      "a60": {
+        "$value": "rgba(6, 1, 14, 0.6)",
+        "$type": "color",
+        "$description": "Fundo escuro com 60% de opacidade."
+      },
+      "a72": {
+        "$value": "rgba(6, 3, 16, 0.72)",
+        "$type": "color",
+        "$description": "Fundo escuro com 72% de opacidade."
+      },
+      "glass": {
+        "$value": "rgba(26, 25, 32, 0.56)",
+        "$type": "color",
+        "$description": "Vidro escuro translúcido, 56%."
+      },
+      "glass-strong": {
+        "$value": "rgba(9, 6, 16, 0.84)",
+        "$type": "color",
+        "$description": "Vidro escuro quase opaco, 84%."
+      }
+    },
+    "brand-500-alpha": {
+      "a34": {
+        "$value": "rgba(146, 73, 247, 0.34)",
+        "$type": "color",
+        "$description": "Marca 500 com 34% de opacidade."
+      },
+      "a35": {
+        "$value": "rgba(146, 73, 247, 0.35)",
+        "$type": "color",
+        "$description": "Marca 500 com 35% de opacidade."
+      },
+      "a45": {
+        "$value": "rgba(146, 73, 247, 0.45)",
+        "$type": "color",
+        "$description": "Marca 500 com 45% de opacidade."
+      }
+    }
+  }
+}

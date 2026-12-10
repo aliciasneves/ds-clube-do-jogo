@@ -1,0 +1,4231 @@
+[
+  {
+    "name": "cj-component-focus-ring-color",
+    "path": [
+      "focus-ring",
+      "color"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ac75f9",
+    "ref": "{color.content.brand}",
+    "description": "Cor do anel de foco"
+  },
+  {
+    "name": "cj-component-focus-ring-width",
+    "path": [
+      "focus-ring",
+      "width"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "2px",
+    "ref": "{border-width.2}",
+    "description": "Espessura do anel de foco"
+  },
+  {
+    "name": "cj-component-focus-ring-offset",
+    "path": [
+      "focus-ring",
+      "offset"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "2px",
+    "ref": "{border-width.2}",
+    "description": "Distância entre o anel de foco e o elemento"
+  },
+  {
+    "name": "cj-component-control-color-border",
+    "path": [
+      "control",
+      "color",
+      "border"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "ref": "{color.border.default-strong}",
+    "description": "Contorno de campos de busca, chips de filtro e botões de ícone"
+  },
+  {
+    "name": "cj-component-icon-button-count-size",
+    "path": [
+      "icon-button",
+      "count-size"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{size.16}",
+    "description": "Altura e largura mínima do contador sobre botões de ícone"
+  },
+  {
+    "name": "cj-component-icon-button-count-inset",
+    "path": [
+      "icon-button",
+      "count-inset"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "0.25rem",
+    "ref": "{space.1}",
+    "description": "Distância do contador até o canto do botão"
+  },
+  {
+    "name": "cj-component-club-game-cover-background-top",
+    "path": [
+      "club-game-cover",
+      "background",
+      "top"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#1c1032",
+    "ref": "{color.background.card-strong}",
+    "description": "Topo do degradê atrás da capa e do painel"
+  },
+  {
+    "name": "cj-component-club-game-cover-background-bottom",
+    "path": [
+      "club-game-cover",
+      "background",
+      "bottom"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#110821",
+    "ref": "{color.background.card}",
+    "description": "Base do degradê atrás da capa e do painel"
+  },
+  {
+    "name": "cj-component-club-game-cover-mat",
+    "path": [
+      "club-game-cover",
+      "mat"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#0d0717",
+    "ref": "{color.background.default-strong}",
+    "description": "Moldura escura em volta do card pequeno"
+  },
+  {
+    "name": "cj-component-club-game-cover-mat-border",
+    "path": [
+      "club-game-cover",
+      "mat-border"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "ref": "{color.border.default}",
+    "description": "Contorno fino da moldura do card pequeno"
+  },
+  {
+    "name": "cj-component-club-game-cover-frame",
+    "path": [
+      "club-game-cover",
+      "frame"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.31)",
+    "ref": "{color.border.media}",
+    "description": "Traço claro que contorna o recorte da capa"
+  },
+  {
+    "name": "cj-component-club-game-cover-accent",
+    "path": [
+      "club-game-cover",
+      "accent"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#9249f7",
+    "ref": "{color.background.brand}",
+    "description": "Cor do losango quando a capa não define outra"
+  },
+  {
+    "name": "cj-component-club-game-cover-panel",
+    "path": [
+      "club-game-cover",
+      "panel"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "ref": "{glass.background.strong}",
+    "description": "Vidro do painel de informações do card completo"
+  },
+  {
+    "name": "cj-component-club-game-cover-title",
+    "path": [
+      "club-game-cover",
+      "title"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.content.media}",
+    "description": "Título sobre o painel e sobre a capa ausente"
+  },
+  {
+    "name": "cj-component-club-game-cover-meta",
+    "path": [
+      "club-game-cover",
+      "meta"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.59)",
+    "ref": "{color.content.media-subtle}",
+    "description": "Ano e plataformas no painel"
+  },
+  {
+    "name": "cj-component-club-game-cover-shadow",
+    "path": [
+      "club-game-cover",
+      "shadow"
+    ],
+    "tier": "component",
+    "type": "shadow",
+    "value": "0 24px 48px rgba(0,0,0,0.45)",
+    "ref": "{box-shadow.lifted}",
+    "description": "Sombra do card completo"
+  },
+  {
+    "name": "cj-component-club-game-cover-title-size",
+    "path": [
+      "club-game-cover",
+      "title-size"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{font-size.18}",
+    "description": "Tamanho do título no card completo"
+  },
+  {
+    "name": "cj-component-club-game-cover-title-line-height",
+    "path": [
+      "club-game-cover",
+      "title-line-height"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": "{line-height.24}",
+    "description": "Altura de linha do título no card completo"
+  },
+  {
+    "name": "cj-component-club-game-card-background",
+    "path": [
+      "club-game-card",
+      "background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#3a3640",
+    "ref": "{color.background.media-placeholder}",
+    "description": "Fundo do cartão enquanto a capa carrega ou quando não há capa"
+  },
+  {
+    "name": "cj-component-club-game-card-backdrop-blur",
+    "path": [
+      "club-game-card",
+      "backdrop-blur"
+    ],
+    "tier": "component",
+    "value": "blur(6px)",
+    "ref": "{blur.media}",
+    "description": "Desfoque da capa no fundo do cartão"
+  },
+  {
+    "name": "cj-component-club-game-card-scrim",
+    "path": [
+      "club-game-card",
+      "scrim"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(0, 0, 0, 0.4)",
+    "ref": "{color.background.media-scrim}",
+    "description": "Primeiro véu sobre a capa desfocada"
+  },
+  {
+    "name": "cj-component-club-game-card-tint",
+    "path": [
+      "club-game-card",
+      "tint"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "ref": "{color.background.overlay.scrim}",
+    "description": "Segundo véu, roxo-escuro, que garante contraste do texto"
+  },
+  {
+    "name": "cj-component-club-game-card-radius",
+    "path": [
+      "club-game-card",
+      "radius"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.625rem",
+    "ref": "{border-radius.xl}",
+    "description": "Cantos do cartão"
+  },
+  {
+    "name": "cj-component-club-game-card-padding",
+    "path": [
+      "club-game-card",
+      "padding"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{space.4}",
+    "description": "Respiro interno do cartão"
+  },
+  {
+    "name": "cj-component-club-game-card-title-size",
+    "path": [
+      "club-game-card",
+      "title-size"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{font-size.20}",
+    "description": "Título do jogo do mês"
+  },
+  {
+    "name": "cj-component-club-game-card-title-line-height",
+    "path": [
+      "club-game-card",
+      "title-line-height"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": "{line-height.24}",
+    "description": "Altura de linha do título do jogo do mês"
+  },
+  {
+    "name": "cj-component-club-game-card-shelf-title-size",
+    "path": [
+      "club-game-card",
+      "shelf-title-size"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{font-size.18}",
+    "description": "Título na estante"
+  },
+  {
+    "name": "cj-component-club-game-card-shelf-title-line-height",
+    "path": [
+      "club-game-card",
+      "shelf-title-line-height"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": "{line-height.22}",
+    "description": "Altura de linha do título na estante"
+  },
+  {
+    "name": "cj-component-club-game-card-star",
+    "path": [
+      "club-game-card",
+      "star"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ffbb45",
+    "ref": "{color.content.rating}",
+    "description": "Estrela preenchida"
+  },
+  {
+    "name": "cj-component-club-game-card-star-empty",
+    "path": [
+      "club-game-card",
+      "star-empty"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.58)",
+    "ref": "{color.content.default-muted}",
+    "description": "Estrela vazia"
+  },
+  {
+    "name": "cj-component-club-game-vote-card-background",
+    "path": [
+      "club-game-vote-card",
+      "background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.08)",
+    "ref": "{color.background.default-subtle}",
+    "description": "Fundo do cartão de candidato"
+  },
+  {
+    "name": "cj-component-club-game-vote-card-radius",
+    "path": [
+      "club-game-vote-card",
+      "radius"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{border-radius.lg}",
+    "description": "Cantos do cartão de candidato"
+  },
+  {
+    "name": "cj-component-club-game-vote-card-padding",
+    "path": [
+      "club-game-vote-card",
+      "padding"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": "{space.3}",
+    "description": "Respiro interno do cartão de candidato"
+  },
+  {
+    "name": "cj-component-choice-button-radius-pill",
+    "path": [
+      "choice-button",
+      "radius-pill"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "62.4375rem",
+    "ref": "{border-radius.full}",
+    "description": "Cantos da opção em pílula (ChoiceGroup)"
+  },
+  {
+    "name": "cj-component-choice-button-radius-rounded",
+    "path": [
+      "choice-button",
+      "radius-rounded"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": "{border-radius.md}",
+    "description": "Cantos da opção arredondada (votos)"
+  },
+  {
+    "name": "cj-component-choice-button-raised-background",
+    "path": [
+      "choice-button",
+      "raised-background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "ref": "{color.background.default-raised}",
+    "description": "Opção sem seleção sobre superfície elevada"
+  },
+  {
+    "name": "cj-component-choice-button-raised-border",
+    "path": [
+      "choice-button",
+      "raised-border"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "ref": "{color.border.default}",
+    "description": "Contorno da opção sem seleção sobre superfície elevada"
+  },
+  {
+    "name": "cj-component-choice-button-text",
+    "path": [
+      "choice-button",
+      "text"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.content.brand-knockout}",
+    "description": "Texto da opção na página e da marcada no tom accent: o mesmo branco do botão principal"
+  },
+  {
+    "name": "cj-component-tab-bar-background",
+    "path": [
+      "tab-bar",
+      "background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(6, 3, 16, 0.72)",
+    "ref": "{glass.background.dim}",
+    "description": "Fundo do vidro da barra: escurece o que passa por baixo sem perder o desfoque leve"
+  },
+  {
+    "name": "cj-component-tab-bar-indicator",
+    "path": [
+      "tab-bar",
+      "indicator"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.45)",
+    "ref": "{color.background.brand-selected}",
+    "description": "Fundo da aba atual: a cor do botão principal a 45%, sem brilho nem sombra"
+  },
+  {
+    "name": "cj-component-tab-bar-fade-color",
+    "path": [
+      "tab-bar",
+      "fade-color"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "ref": "{color.background.overlay.scrim}",
+    "description": "Fim do véu atrás da barra: escurece o conteúdo que passa por baixo"
+  },
+  {
+    "name": "cj-component-tab-bar-fade-bleed",
+    "path": [
+      "tab-bar",
+      "fade-bleed"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{space.4}",
+    "description": "Quanto o véu passa da barra para os lados e para baixo, até a borda da tela"
+  },
+  {
+    "name": "cj-component-tab-bar-fade-reach",
+    "path": [
+      "tab-bar",
+      "fade-reach"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "2rem",
+    "ref": "{space.8}",
+    "description": "Quanto o véu sobe acima da barra"
+  },
+  {
+    "name": "cj-component-tab-bar-item-text",
+    "path": [
+      "tab-bar",
+      "item-text"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.content.brand-knockout}",
+    "description": "Ícone e texto de todas as abas: o mesmo branco do botão principal"
+  },
+  {
+    "name": "cj-component-tag-genre-background",
+    "path": [
+      "tag",
+      "genre-background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#9249f7",
+    "ref": "{color.background.brand}",
+    "description": "Cor da tag de gênero quando o jogo não define outra"
+  },
+  {
+    "name": "cj-component-tag-genre-text",
+    "path": [
+      "tag",
+      "genre-text"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.content.media}",
+    "description": "Texto da tag de gênero"
+  },
+  {
+    "name": "cj-component-tag-genre-streak",
+    "path": [
+      "tag",
+      "genre-streak"
+    ],
+    "tier": "component",
+    "type": "other",
+    "value": "linear-gradient(160deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.12) 50%, rgba(255,255,255,0) 70%)",
+    "ref": "{glass.pill.streak}",
+    "description": "Brilho diagonal da tag de gênero"
+  },
+  {
+    "name": "cj-component-tag-genre-facets",
+    "path": [
+      "tag",
+      "genre-facets"
+    ],
+    "tier": "component",
+    "type": "other",
+    "value": "linear-gradient(118deg, rgba(0,0,0,0.12) 4%, rgba(255,255,255,0.1) 28%, rgba(0,0,0,0.08) 50%, rgba(255,255,255,0.1) 76%, rgba(0,0,0,0.12) 100%)",
+    "ref": "{glass.pill.facets}",
+    "description": "Volume da tag de gênero"
+  },
+  {
+    "name": "cj-component-tag-genre-rim",
+    "path": [
+      "tag",
+      "genre-rim"
+    ],
+    "tier": "component",
+    "type": "other",
+    "value": "linear-gradient(90deg, rgba(255,255,255,0.5), rgba(255,255,255,0.1) 35%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0.12))",
+    "ref": "{glass.pill.rim}",
+    "description": "Reflexo na borda da tag de gênero"
+  },
+  {
+    "name": "cj-component-tag-genre-highlight",
+    "path": [
+      "tag",
+      "genre-highlight"
+    ],
+    "tier": "component",
+    "type": "other",
+    "value": "inset 0 1px 0 rgba(255,255,255,0.16)",
+    "ref": "{glass.pill.highlight}",
+    "description": "Luz no topo da tag de gênero"
+  },
+  {
+    "name": "cj-component-filter-chip-border",
+    "path": [
+      "filter-chip",
+      "border"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.25)",
+    "ref": "{color.border.control-subtle}",
+    "description": "Contorno dos filtros sem seleção"
+  },
+  {
+    "name": "cj-color-neutral-white",
+    "path": [
+      "color",
+      "neutral",
+      "white"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": null,
+    "description": "Branco puro."
+  },
+  {
+    "name": "cj-color-neutral-black",
+    "path": [
+      "color",
+      "neutral",
+      "black"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#000000",
+    "ref": null,
+    "description": "Preto puro."
+  },
+  {
+    "name": "cj-color-neutral-gray-700",
+    "path": [
+      "color",
+      "neutral",
+      "gray-700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#3a3640",
+    "ref": null,
+    "description": "Base da capa vazia"
+  },
+  {
+    "name": "cj-color-neutral-gray-900",
+    "path": [
+      "color",
+      "neutral",
+      "gray-900"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#151515",
+    "ref": null,
+    "description": "Base do fundo de cartões"
+  },
+  {
+    "name": "cj-color-neutral-white-a59",
+    "path": [
+      "color",
+      "neutral",
+      "white-a59"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.59)",
+    "ref": null,
+    "description": "Branco com 59% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-white-a31",
+    "path": [
+      "color",
+      "neutral",
+      "white-a31"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.31)",
+    "ref": null,
+    "description": "Branco com 31% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-white-a16",
+    "path": [
+      "color",
+      "neutral",
+      "white-a16"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.16)",
+    "ref": null,
+    "description": "Branco com 16% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-white-a08",
+    "path": [
+      "color",
+      "neutral",
+      "white-a08"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.08)",
+    "ref": null,
+    "description": "Branco com 8% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-white-a04",
+    "path": [
+      "color",
+      "neutral",
+      "white-a04"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.04)",
+    "ref": null,
+    "description": "Branco com 4% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-black-a40",
+    "path": [
+      "color",
+      "neutral",
+      "black-a40"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(0, 0, 0, 0.4)",
+    "ref": null,
+    "description": "Preto com 40% de opacidade."
+  },
+  {
+    "name": "cj-color-neutral-black-a15",
+    "path": [
+      "color",
+      "neutral",
+      "black-a15"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(0, 0, 0, 0.15)",
+    "ref": null,
+    "description": "Preto com 15% de opacidade."
+  },
+  {
+    "name": "cj-color-green-300",
+    "path": [
+      "color",
+      "green",
+      "300"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#57e69c",
+    "ref": null,
+    "description": "Verde 300, da família de sucesso."
+  },
+  {
+    "name": "cj-color-green-400",
+    "path": [
+      "color",
+      "green",
+      "400"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#63d99b",
+    "ref": null,
+    "description": "Verde 400, da família de sucesso."
+  },
+  {
+    "name": "cj-color-green-600",
+    "path": [
+      "color",
+      "green",
+      "600"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#1e7950",
+    "ref": null,
+    "description": "Verde 600, da família de sucesso."
+  },
+  {
+    "name": "cj-color-green-800",
+    "path": [
+      "color",
+      "green",
+      "800"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#204d36",
+    "ref": null,
+    "description": "Verde 800, da família de sucesso."
+  },
+  {
+    "name": "cj-color-green-950",
+    "path": [
+      "color",
+      "green",
+      "950"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#062c1b",
+    "ref": null,
+    "description": "Verde 950, da família de sucesso."
+  },
+  {
+    "name": "cj-color-red-300",
+    "path": [
+      "color",
+      "red",
+      "300"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#ff8c9a",
+    "ref": null,
+    "description": "Vermelho 300, da família de erro."
+  },
+  {
+    "name": "cj-color-red-400",
+    "path": [
+      "color",
+      "red",
+      "400"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#fb5b5d",
+    "ref": null,
+    "description": "Vermelho 400, da família de erro."
+  },
+  {
+    "name": "cj-color-red-600",
+    "path": [
+      "color",
+      "red",
+      "600"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#99262e",
+    "ref": null,
+    "description": "Vermelho 600, da família de erro."
+  },
+  {
+    "name": "cj-color-red-800",
+    "path": [
+      "color",
+      "red",
+      "800"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#4f2026",
+    "ref": null,
+    "description": "Vermelho 800, da família de erro."
+  },
+  {
+    "name": "cj-color-red-950",
+    "path": [
+      "color",
+      "red",
+      "950"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#2b1216",
+    "ref": null,
+    "description": "Vermelho 950, da família de erro."
+  },
+  {
+    "name": "cj-color-amber-100",
+    "path": [
+      "color",
+      "amber",
+      "100"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#fff4ab",
+    "ref": null,
+    "description": "Âmbar 100, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-amber-200",
+    "path": [
+      "color",
+      "amber",
+      "200"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#fecf81",
+    "ref": null,
+    "description": "Âmbar 200, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-amber-400",
+    "path": [
+      "color",
+      "amber",
+      "400"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#ffbb45",
+    "ref": null,
+    "description": "Âmbar 400, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-amber-500",
+    "path": [
+      "color",
+      "amber",
+      "500"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#f4ad2d",
+    "ref": null,
+    "description": "Âmbar 500, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-amber-700",
+    "path": [
+      "color",
+      "amber",
+      "700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#a96a0f",
+    "ref": null,
+    "description": "Âmbar 700, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-amber-950",
+    "path": [
+      "color",
+      "amber",
+      "950"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#633400",
+    "ref": null,
+    "description": "Âmbar 950, da família de atenção e avaliação."
+  },
+  {
+    "name": "cj-color-teal-700",
+    "path": [
+      "color",
+      "teal",
+      "700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#087686",
+    "ref": null,
+    "description": "Fundo de clube sem capa (5.32:1 com branco)"
+  },
+  {
+    "name": "cj-color-brand-50",
+    "path": [
+      "color",
+      "brand",
+      "50"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#e5d5fd",
+    "ref": null,
+    "description": "Marca 50. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-100",
+    "path": [
+      "color",
+      "brand",
+      "100"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#f7dbff",
+    "ref": null,
+    "description": "Marca 100. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-200",
+    "path": [
+      "color",
+      "brand",
+      "200"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#e2baff",
+    "ref": null,
+    "description": "Marca 200. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-400",
+    "path": [
+      "color",
+      "brand",
+      "400"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#ac75f9",
+    "ref": null,
+    "description": "Marca 400. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-500",
+    "path": [
+      "color",
+      "brand",
+      "500"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#9249f7",
+    "ref": null,
+    "description": "Marca 500. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-600",
+    "path": [
+      "color",
+      "brand",
+      "600"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#8518e5",
+    "ref": null,
+    "description": "Marca 600. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-700",
+    "path": [
+      "color",
+      "brand",
+      "700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#600bb9",
+    "ref": null,
+    "description": "Marca 700. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-800",
+    "path": [
+      "color",
+      "brand",
+      "800"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#3a1d6e",
+    "ref": null,
+    "description": "Marca 800. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-900",
+    "path": [
+      "color",
+      "brand",
+      "900"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#360078",
+    "ref": null,
+    "description": "Marca 900. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-925",
+    "path": [
+      "color",
+      "brand",
+      "925"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#27173f",
+    "ref": null,
+    "description": "Marca 925. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-950",
+    "path": [
+      "color",
+      "brand",
+      "950"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#1c1032",
+    "ref": null,
+    "description": "Marca 950. Muda com o tema."
+  },
+  {
+    "name": "cj-color-brand-975",
+    "path": [
+      "color",
+      "brand",
+      "975"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#110821",
+    "ref": null,
+    "description": "Marca 975. Muda com o tema."
+  },
+  {
+    "name": "cj-color-ink-500",
+    "path": [
+      "color",
+      "ink",
+      "500"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#4a3f5c",
+    "ref": null,
+    "description": "Fundo escuro com o tom da marca, 500. Muda com o tema."
+  },
+  {
+    "name": "cj-color-ink-700",
+    "path": [
+      "color",
+      "ink",
+      "700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#2a2236",
+    "ref": null,
+    "description": "Fundo escuro com o tom da marca, 700. Muda com o tema."
+  },
+  {
+    "name": "cj-color-ink-900",
+    "path": [
+      "color",
+      "ink",
+      "900"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#0d0717",
+    "ref": null,
+    "description": "Fundo escuro com o tom da marca, 900. Muda com o tema."
+  },
+  {
+    "name": "cj-color-ink-950",
+    "path": [
+      "color",
+      "ink",
+      "950"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#060310",
+    "ref": null,
+    "description": "Fundo da página"
+  },
+  {
+    "name": "cj-color-ink-990",
+    "path": [
+      "color",
+      "ink",
+      "990"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#06010e",
+    "ref": null,
+    "description": "Fundo escuro com o tom da marca, 990. Muda com o tema."
+  },
+  {
+    "name": "cj-color-accent-500",
+    "path": [
+      "color",
+      "accent",
+      "500"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#f51476",
+    "ref": null,
+    "description": "Destaque secundário, ao lado da marca"
+  },
+  {
+    "name": "cj-color-accent-700",
+    "path": [
+      "color",
+      "accent",
+      "700"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "#9d0774",
+    "ref": null,
+    "description": "Fim do gradiente de gráficos"
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a12",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a12"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "ref": null,
+    "description": "Marca 50 com 12% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a16",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a16"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.16)",
+    "ref": null,
+    "description": "Marca 50 com 16% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a25",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a25"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.25)",
+    "ref": null,
+    "description": "Contorno de filtros sem seleção"
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a45",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a45"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "ref": null,
+    "description": "Marca 50 com 45% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a58",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a58"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.58)",
+    "ref": null,
+    "description": "Marca 50 com 58% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-50-alpha-a62",
+    "path": [
+      "color",
+      "brand-50-alpha",
+      "a62"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.62)",
+    "ref": null,
+    "description": "Marca 50 com 62% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-400-alpha-a08",
+    "path": [
+      "color",
+      "brand-400-alpha",
+      "a08"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.08)",
+    "ref": null,
+    "description": "Marca 400 com 8% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-400-alpha-a14",
+    "path": [
+      "color",
+      "brand-400-alpha",
+      "a14"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "ref": null,
+    "description": "Marca 400 com 14% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-400-alpha-a16",
+    "path": [
+      "color",
+      "brand-400-alpha",
+      "a16"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.16)",
+    "ref": null,
+    "description": "Marca 400 com 16% de opacidade."
+  },
+  {
+    "name": "cj-color-ink-alpha-a32",
+    "path": [
+      "color",
+      "ink-alpha",
+      "a32"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.32)",
+    "ref": null,
+    "description": "Fundo escuro com 32% de opacidade."
+  },
+  {
+    "name": "cj-color-ink-alpha-a60",
+    "path": [
+      "color",
+      "ink-alpha",
+      "a60"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "ref": null,
+    "description": "Fundo escuro com 60% de opacidade."
+  },
+  {
+    "name": "cj-color-ink-alpha-a72",
+    "path": [
+      "color",
+      "ink-alpha",
+      "a72"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(6, 3, 16, 0.72)",
+    "ref": null,
+    "description": "Fundo escuro com 72% de opacidade."
+  },
+  {
+    "name": "cj-color-ink-alpha-glass",
+    "path": [
+      "color",
+      "ink-alpha",
+      "glass"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(26, 25, 32, 0.56)",
+    "ref": null,
+    "description": "Vidro escuro translúcido, 56%."
+  },
+  {
+    "name": "cj-color-ink-alpha-glass-strong",
+    "path": [
+      "color",
+      "ink-alpha",
+      "glass-strong"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "ref": null,
+    "description": "Vidro escuro quase opaco, 84%."
+  },
+  {
+    "name": "cj-color-brand-500-alpha-a34",
+    "path": [
+      "color",
+      "brand-500-alpha",
+      "a34"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.34)",
+    "ref": null,
+    "description": "Marca 500 com 34% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-500-alpha-a35",
+    "path": [
+      "color",
+      "brand-500-alpha",
+      "a35"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.35)",
+    "ref": null,
+    "description": "Marca 500 com 35% de opacidade."
+  },
+  {
+    "name": "cj-color-brand-500-alpha-a45",
+    "path": [
+      "color",
+      "brand-500-alpha",
+      "a45"
+    ],
+    "tier": "definition",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.45)",
+    "ref": null,
+    "description": "Marca 500 com 45% de opacidade."
+  },
+  {
+    "name": "cj-theme-color-background-default",
+    "path": [
+      "color",
+      "background",
+      "default"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#060310",
+    "ref": "{color.ink.950}",
+    "description": "Fundo da página"
+  },
+  {
+    "name": "cj-theme-color-background-card",
+    "path": [
+      "color",
+      "background",
+      "card"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#110821",
+    "ref": "{color.brand.975}",
+    "description": "Cartões de conteúdo sobre a página"
+  },
+  {
+    "name": "cj-theme-color-background-media",
+    "path": [
+      "color",
+      "background",
+      "media"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#151515",
+    "ref": "{color.neutral.gray-900}",
+    "description": "Área atrás de capas e fotos enquanto carregam"
+  },
+  {
+    "name": "cj-theme-color-background-brand",
+    "path": [
+      "color",
+      "background",
+      "brand"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#9249f7",
+    "ref": "{color.brand.500}",
+    "description": "Botão principal e botão Criar"
+  },
+  {
+    "name": "cj-theme-color-background-overlay-scrim",
+    "path": [
+      "color",
+      "background",
+      "overlay",
+      "scrim"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "ref": "{color.ink-alpha.a60}",
+    "description": "Escurece a tela atrás de painéis abertos"
+  },
+  {
+    "name": "cj-theme-color-background-overlay-glass",
+    "path": [
+      "color",
+      "background",
+      "overlay",
+      "glass"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(26, 25, 32, 0.56)",
+    "ref": "{color.ink-alpha.glass}",
+    "description": "Vidro regular: controles flutuantes"
+  },
+  {
+    "name": "cj-theme-color-background-overlay-glass-strong",
+    "path": [
+      "color",
+      "background",
+      "overlay",
+      "glass-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "ref": "{color.ink-alpha.glass-strong}",
+    "description": "Vidro denso: menus e painéis"
+  },
+  {
+    "name": "cj-theme-color-background-utility-success-subtle",
+    "path": [
+      "color",
+      "background",
+      "utility",
+      "success",
+      "subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#062c1b",
+    "ref": "{color.green.950}",
+    "description": "Fundo de selo de concluído"
+  },
+  {
+    "name": "cj-theme-color-background-utility-danger-subtle",
+    "path": [
+      "color",
+      "background",
+      "utility",
+      "danger",
+      "subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#2b1216",
+    "ref": "{color.red.950}",
+    "description": "Fundo de selo de erro ou interrompido"
+  },
+  {
+    "name": "cj-theme-color-background-utility-attention-subtle",
+    "path": [
+      "color",
+      "background",
+      "utility",
+      "attention",
+      "subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#633400",
+    "ref": "{color.amber.950}",
+    "description": "Fundo de selo de algo em andamento"
+  },
+  {
+    "name": "cj-theme-color-background-default-subtle",
+    "path": [
+      "color",
+      "background",
+      "default-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.08)",
+    "ref": "{color.brand-400-alpha.a08}",
+    "description": "Campos, chips e linhas de lista"
+  },
+  {
+    "name": "cj-theme-color-background-default-raised",
+    "path": [
+      "color",
+      "background",
+      "default-raised"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "ref": "{color.brand-400-alpha.a14}",
+    "description": "Hover e toque em superfícies sutis; blocos dentro de painéis"
+  },
+  {
+    "name": "cj-theme-color-background-default-selected",
+    "path": [
+      "color",
+      "background",
+      "default-selected"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.16)",
+    "ref": "{color.brand-400-alpha.a16}",
+    "description": "Item selecionado em abas, filtros e menus"
+  },
+  {
+    "name": "cj-theme-color-background-default-strong",
+    "path": [
+      "color",
+      "background",
+      "default-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#0d0717",
+    "ref": "{color.ink.900}",
+    "description": "Fundo de selo neutro"
+  },
+  {
+    "name": "cj-theme-color-background-card-strong",
+    "path": [
+      "color",
+      "background",
+      "card-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#1c1032",
+    "ref": "{color.brand.950}",
+    "description": "Cartões em destaque e painéis fixos"
+  },
+  {
+    "name": "cj-theme-color-background-card-pill",
+    "path": [
+      "color",
+      "background",
+      "card-pill"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#27173f",
+    "ref": "{color.brand.925}",
+    "description": "Pílulas e contadores dentro de cartões"
+  },
+  {
+    "name": "cj-theme-color-background-card-control",
+    "path": [
+      "color",
+      "background",
+      "card-control"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.32)",
+    "ref": "{color.ink-alpha.a32}",
+    "description": "Controles sem seleção sobre cartões com imagem de fundo"
+  },
+  {
+    "name": "cj-theme-color-background-media-placeholder",
+    "path": [
+      "color",
+      "background",
+      "media-placeholder"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#3a3640",
+    "ref": "{color.neutral.gray-700}",
+    "description": "Capa vazia, sem imagem"
+  },
+  {
+    "name": "cj-theme-color-background-media-scrim",
+    "path": [
+      "color",
+      "background",
+      "media-scrim"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(0, 0, 0, 0.4)",
+    "ref": "{color.neutral.black-a40}",
+    "description": "Véu sobre imagens para o texto ficar legível"
+  },
+  {
+    "name": "cj-theme-color-background-media-scrim-subtle",
+    "path": [
+      "color",
+      "background",
+      "media-scrim-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(0, 0, 0, 0.15)",
+    "ref": "{color.neutral.black-a15}",
+    "description": "Véu leve sobre imagens sem texto"
+  },
+  {
+    "name": "cj-theme-color-background-media-fallback",
+    "path": [
+      "color",
+      "background",
+      "media-fallback"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#087686",
+    "ref": "{color.teal.700}",
+    "description": "Fundo de clube sem capa"
+  },
+  {
+    "name": "cj-theme-color-background-brand-subtle",
+    "path": [
+      "color",
+      "background",
+      "brand-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#360078",
+    "ref": "{color.brand.900}",
+    "description": "Fundo de selos e tags de marca"
+  },
+  {
+    "name": "cj-theme-color-background-brand-hover",
+    "path": [
+      "color",
+      "background",
+      "brand-hover"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#8518e5",
+    "ref": "{color.brand.600}",
+    "description": "Hover do botão principal"
+  },
+  {
+    "name": "cj-theme-color-background-brand-selected",
+    "path": [
+      "color",
+      "background",
+      "brand-selected"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.45)",
+    "ref": "{color.brand-500-alpha.a45}",
+    "description": "Item ativo: o roxo do botão principal a 45%, como a aba atual da barra de navegação"
+  },
+  {
+    "name": "cj-theme-color-content-default",
+    "path": [
+      "color",
+      "content",
+      "default"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#e5d5fd",
+    "ref": "{color.brand.50}",
+    "description": "Texto e ícones principais"
+  },
+  {
+    "name": "cj-theme-color-content-disabled",
+    "path": [
+      "color",
+      "content",
+      "disabled"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "ref": "{color.brand-50-alpha.a45}",
+    "description": "Texto e ícones de controles desabilitados"
+  },
+  {
+    "name": "cj-theme-color-content-brand",
+    "path": [
+      "color",
+      "content",
+      "brand"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ac75f9",
+    "ref": "{color.brand.400}",
+    "description": "Links, ícones ativos e realces de marca"
+  },
+  {
+    "name": "cj-theme-color-content-media",
+    "path": [
+      "color",
+      "content",
+      "media"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.neutral.white}",
+    "description": "Texto sobre imagens, com véu"
+  },
+  {
+    "name": "cj-theme-color-content-utility-success",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "success"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#63d99b",
+    "ref": "{color.green.400}",
+    "description": "Texto e ícone de concluído"
+  },
+  {
+    "name": "cj-theme-color-content-utility-danger",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "danger"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#fb5b5d",
+    "ref": "{color.red.400}",
+    "description": "Texto e ícone de erro ou interrompido"
+  },
+  {
+    "name": "cj-theme-color-content-utility-attention",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "attention"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#fecf81",
+    "ref": "{color.amber.200}",
+    "description": "Texto e ícone de algo em andamento"
+  },
+  {
+    "name": "cj-theme-color-content-utility-success-strong",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "success-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#57e69c",
+    "ref": "{color.green.300}",
+    "description": "Texto de selo forte de concluído"
+  },
+  {
+    "name": "cj-theme-color-content-utility-danger-strong",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "danger-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ff8c9a",
+    "ref": "{color.red.300}",
+    "description": "Texto de selo forte de erro"
+  },
+  {
+    "name": "cj-theme-color-content-utility-attention-strong",
+    "path": [
+      "color",
+      "content",
+      "utility",
+      "attention-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#fff4ab",
+    "ref": "{color.amber.100}",
+    "description": "Texto de selo forte de andamento"
+  },
+  {
+    "name": "cj-theme-color-content-default-subtle",
+    "path": [
+      "color",
+      "content",
+      "default-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.62)",
+    "ref": "{color.brand-50-alpha.a62}",
+    "description": "Texto de apoio e ícones inativos"
+  },
+  {
+    "name": "cj-theme-color-content-default-muted",
+    "path": [
+      "color",
+      "content",
+      "default-muted"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.58)",
+    "ref": "{color.brand-50-alpha.a58}",
+    "description": "Metadados: datas, anos e contagens"
+  },
+  {
+    "name": "cj-theme-color-content-brand-strong",
+    "path": [
+      "color",
+      "content",
+      "brand-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#f7dbff",
+    "ref": "{color.brand.100}",
+    "description": "Texto de selos e tags de marca"
+  },
+  {
+    "name": "cj-theme-color-content-brand-subtle",
+    "path": [
+      "color",
+      "content",
+      "brand-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#e2baff",
+    "ref": "{color.brand.200}",
+    "description": "Ícones de selos de marca"
+  },
+  {
+    "name": "cj-theme-color-content-brand-knockout",
+    "path": [
+      "color",
+      "content",
+      "brand-knockout"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.neutral.white}",
+    "description": "Texto e ícones sobre o roxo da marca"
+  },
+  {
+    "name": "cj-theme-color-content-media-subtle",
+    "path": [
+      "color",
+      "content",
+      "media-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.59)",
+    "ref": "{color.neutral.white-a59}",
+    "description": "Texto de apoio sobre imagens, com véu"
+  },
+  {
+    "name": "cj-theme-color-content-default-strong",
+    "path": [
+      "color",
+      "content",
+      "default-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ffffff",
+    "ref": "{color.neutral.white}",
+    "description": "Títulos sobre imagens e selo neutro forte"
+  },
+  {
+    "name": "cj-theme-color-content-default-knockout",
+    "path": [
+      "color",
+      "content",
+      "default-knockout"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#060310",
+    "ref": "{color.ink.950}",
+    "description": "Texto sobre superfícies claras, como avatares em tons pastel"
+  },
+  {
+    "name": "cj-theme-color-content-rating",
+    "path": [
+      "color",
+      "content",
+      "rating"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#ffbb45",
+    "ref": "{color.amber.400}",
+    "description": "Estrelas preenchidas de uma nota"
+  },
+  {
+    "name": "cj-theme-color-border-default",
+    "path": [
+      "color",
+      "border",
+      "default"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "ref": "{color.brand-50-alpha.a12}",
+    "description": "Divisores decorativos entre áreas"
+  },
+  {
+    "name": "cj-theme-color-border-neutral",
+    "path": [
+      "color",
+      "border",
+      "neutral"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#2a2236",
+    "ref": "{color.ink.700}",
+    "description": "Contorno de selo neutro"
+  },
+  {
+    "name": "cj-theme-color-border-media",
+    "path": [
+      "color",
+      "border",
+      "media"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.31)",
+    "ref": "{color.neutral.white-a31}",
+    "description": "Contorno de capas e fotos"
+  },
+  {
+    "name": "cj-theme-color-border-card-control",
+    "path": [
+      "color",
+      "border",
+      "card-control"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.16)",
+    "ref": "{color.brand-50-alpha.a16}",
+    "description": "Contorno de controles sobre cartões com imagem de fundo"
+  },
+  {
+    "name": "cj-theme-color-border-brand",
+    "path": [
+      "color",
+      "border",
+      "brand"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#600bb9",
+    "ref": "{color.brand.700}",
+    "description": "Contorno de selos e tags de marca"
+  },
+  {
+    "name": "cj-theme-color-border-glass",
+    "path": [
+      "color",
+      "border",
+      "glass"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.04)",
+    "ref": "{color.neutral.white-a04}",
+    "description": "Contorno de superfícies de vidro"
+  },
+  {
+    "name": "cj-theme-color-border-utility-success",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "success"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#204d36",
+    "ref": "{color.green.800}",
+    "description": "Contorno de selo de concluído"
+  },
+  {
+    "name": "cj-theme-color-border-utility-danger",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "danger"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#4f2026",
+    "ref": "{color.red.800}",
+    "description": "Contorno de selo de erro"
+  },
+  {
+    "name": "cj-theme-color-border-utility-attention",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "attention"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#a96a0f",
+    "ref": "{color.amber.700}",
+    "description": "Contorno de selo de andamento"
+  },
+  {
+    "name": "cj-theme-color-border-utility-success-strong",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "success-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#1e7950",
+    "ref": "{color.green.600}",
+    "description": "Contorno de selo forte de concluído"
+  },
+  {
+    "name": "cj-theme-color-border-utility-danger-strong",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "danger-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#99262e",
+    "ref": "{color.red.600}",
+    "description": "Contorno de selo forte de erro"
+  },
+  {
+    "name": "cj-theme-color-border-utility-attention-strong",
+    "path": [
+      "color",
+      "border",
+      "utility",
+      "attention-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#f4ad2d",
+    "ref": "{color.amber.500}",
+    "description": "Contorno de selo forte de andamento"
+  },
+  {
+    "name": "cj-theme-color-border-default-strong",
+    "path": [
+      "color",
+      "border",
+      "default-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "ref": "{color.brand-50-alpha.a45}",
+    "description": "Contorno de controles interativos"
+  },
+  {
+    "name": "cj-theme-color-border-neutral-strong",
+    "path": [
+      "color",
+      "border",
+      "neutral-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#4a3f5c",
+    "ref": "{color.ink.500}",
+    "description": "Contorno de selo neutro forte"
+  },
+  {
+    "name": "cj-theme-color-border-brand-strong",
+    "path": [
+      "color",
+      "border",
+      "brand-strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#8518e5",
+    "ref": "{color.brand.600}",
+    "description": "Contorno de selos de marca em destaque"
+  },
+  {
+    "name": "cj-theme-color-border-control-subtle",
+    "path": [
+      "color",
+      "border",
+      "control-subtle"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.25)",
+    "ref": "{color.brand-50-alpha.a25}",
+    "description": "Contorno decorativo de controles com texto, sem seleção: chips de filtro"
+  },
+  {
+    "name": "cj-theme-color-dataviz-gradient-start",
+    "path": [
+      "color",
+      "dataviz",
+      "gradient-start"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#3a1d6e",
+    "ref": "{color.brand.800}",
+    "description": "Início do gradiente de gráficos e barras de progresso"
+  },
+  {
+    "name": "cj-theme-color-dataviz-gradient-end",
+    "path": [
+      "color",
+      "dataviz",
+      "gradient-end"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#9d0774",
+    "ref": "{color.accent.700}",
+    "description": "Fim do gradiente de gráficos e barras de progresso"
+  },
+  {
+    "name": "cj-font-size-11",
+    "path": [
+      "font-size",
+      "11"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.6875rem",
+    "ref": null,
+    "description": "Tamanho de letra de 11px."
+  },
+  {
+    "name": "cj-font-size-12",
+    "path": [
+      "font-size",
+      "12"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": null,
+    "description": "Tamanho de letra de 12px."
+  },
+  {
+    "name": "cj-font-size-13",
+    "path": [
+      "font-size",
+      "13"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.8125rem",
+    "ref": null,
+    "description": "Tamanho de letra de 13px."
+  },
+  {
+    "name": "cj-font-size-14",
+    "path": [
+      "font-size",
+      "14"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.875rem",
+    "ref": null,
+    "description": "Tamanho de letra de 14px."
+  },
+  {
+    "name": "cj-font-size-15",
+    "path": [
+      "font-size",
+      "15"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.9375rem",
+    "ref": null,
+    "description": "Tamanho de letra de 15px."
+  },
+  {
+    "name": "cj-font-size-16",
+    "path": [
+      "font-size",
+      "16"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": null,
+    "description": "Tamanho de letra de 16px."
+  },
+  {
+    "name": "cj-font-size-18",
+    "path": [
+      "font-size",
+      "18"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": null,
+    "description": "Tamanho de letra de 18px."
+  },
+  {
+    "name": "cj-font-size-20",
+    "path": [
+      "font-size",
+      "20"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": null,
+    "description": "Tamanho de letra de 20px."
+  },
+  {
+    "name": "cj-font-size-22",
+    "path": [
+      "font-size",
+      "22"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": null,
+    "description": "Tamanho de letra de 22px."
+  },
+  {
+    "name": "cj-font-size-24",
+    "path": [
+      "font-size",
+      "24"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": null,
+    "description": "Tamanho de letra de 24px."
+  },
+  {
+    "name": "cj-line-height-14",
+    "path": [
+      "line-height",
+      "14"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.875rem",
+    "ref": null,
+    "description": "Altura de linha de 14px."
+  },
+  {
+    "name": "cj-line-height-16",
+    "path": [
+      "line-height",
+      "16"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": null,
+    "description": "Altura de linha de 16px."
+  },
+  {
+    "name": "cj-line-height-18",
+    "path": [
+      "line-height",
+      "18"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": null,
+    "description": "Altura de linha de 18px."
+  },
+  {
+    "name": "cj-line-height-20",
+    "path": [
+      "line-height",
+      "20"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": null,
+    "description": "Altura de linha de 20px."
+  },
+  {
+    "name": "cj-line-height-22",
+    "path": [
+      "line-height",
+      "22"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": null,
+    "description": "Altura de linha de 22px."
+  },
+  {
+    "name": "cj-line-height-24",
+    "path": [
+      "line-height",
+      "24"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": null,
+    "description": "Altura de linha de 24px."
+  },
+  {
+    "name": "cj-line-height-28",
+    "path": [
+      "line-height",
+      "28"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.75rem",
+    "ref": null,
+    "description": "Altura de linha de 28px."
+  },
+  {
+    "name": "cj-font-weight-regular",
+    "path": [
+      "font-weight",
+      "regular"
+    ],
+    "tier": "definition",
+    "type": "fontWeight",
+    "value": 400,
+    "ref": null,
+    "description": "Peso regular (400)."
+  },
+  {
+    "name": "cj-font-weight-medium",
+    "path": [
+      "font-weight",
+      "medium"
+    ],
+    "tier": "definition",
+    "type": "fontWeight",
+    "value": 500,
+    "ref": null,
+    "description": "Peso medium (500)."
+  },
+  {
+    "name": "cj-font-weight-semibold",
+    "path": [
+      "font-weight",
+      "semibold"
+    ],
+    "tier": "definition",
+    "type": "fontWeight",
+    "value": 600,
+    "ref": null,
+    "description": "Peso semibold (600)."
+  },
+  {
+    "name": "cj-font-weight-bold",
+    "path": [
+      "font-weight",
+      "bold"
+    ],
+    "tier": "definition",
+    "type": "fontWeight",
+    "value": 700,
+    "ref": null,
+    "description": "Peso bold (700)."
+  },
+  {
+    "name": "cj-spacing-0",
+    "path": [
+      "spacing",
+      "0"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0",
+    "ref": null,
+    "description": "Espaço de 0px."
+  },
+  {
+    "name": "cj-spacing-4",
+    "path": [
+      "spacing",
+      "4"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.25rem",
+    "ref": null,
+    "description": "Espaço de 4px."
+  },
+  {
+    "name": "cj-spacing-8",
+    "path": [
+      "spacing",
+      "8"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.5rem",
+    "ref": null,
+    "description": "Espaço de 8px."
+  },
+  {
+    "name": "cj-spacing-12",
+    "path": [
+      "spacing",
+      "12"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": null,
+    "description": "Espaço de 12px."
+  },
+  {
+    "name": "cj-spacing-16",
+    "path": [
+      "spacing",
+      "16"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": null,
+    "description": "Espaço de 16px."
+  },
+  {
+    "name": "cj-spacing-20",
+    "path": [
+      "spacing",
+      "20"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": null,
+    "description": "Espaço de 20px."
+  },
+  {
+    "name": "cj-spacing-24",
+    "path": [
+      "spacing",
+      "24"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": null,
+    "description": "Espaço de 24px."
+  },
+  {
+    "name": "cj-spacing-32",
+    "path": [
+      "spacing",
+      "32"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2rem",
+    "ref": null,
+    "description": "Espaço de 32px."
+  },
+  {
+    "name": "cj-spacing-40",
+    "path": [
+      "spacing",
+      "40"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2.5rem",
+    "ref": null,
+    "description": "Espaço de 40px."
+  },
+  {
+    "name": "cj-spacing-48",
+    "path": [
+      "spacing",
+      "48"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "3rem",
+    "ref": null,
+    "description": "Espaço de 48px."
+  },
+  {
+    "name": "cj-spacing-64",
+    "path": [
+      "spacing",
+      "64"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "4rem",
+    "ref": null,
+    "description": "Espaço de 64px."
+  },
+  {
+    "name": "cj-radius-6",
+    "path": [
+      "radius",
+      "6"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.375rem",
+    "ref": null,
+    "description": "Raio de 6px."
+  },
+  {
+    "name": "cj-radius-12",
+    "path": [
+      "radius",
+      "12"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": null,
+    "description": "Raio de 12px."
+  },
+  {
+    "name": "cj-radius-18",
+    "path": [
+      "radius",
+      "18"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": null,
+    "description": "Raio de 18px."
+  },
+  {
+    "name": "cj-radius-26",
+    "path": [
+      "radius",
+      "26"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.625rem",
+    "ref": null,
+    "description": "Raio de 26px."
+  },
+  {
+    "name": "cj-radius-999",
+    "path": [
+      "radius",
+      "999"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "62.4375rem",
+    "ref": null,
+    "description": "Raio total, para pílulas e círculos."
+  },
+  {
+    "name": "cj-border-width-1",
+    "path": [
+      "border-width",
+      "1"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1px",
+    "ref": null,
+    "description": "Espessura de 1px."
+  },
+  {
+    "name": "cj-border-width-2",
+    "path": [
+      "border-width",
+      "2"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2px",
+    "ref": null,
+    "description": "Espessura de 2px."
+  },
+  {
+    "name": "cj-border-width-1-5",
+    "path": [
+      "border-width",
+      "1-5"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.5px",
+    "ref": null,
+    "description": "Espessura de 1,5px."
+  },
+  {
+    "name": "cj-theme-border-width-hairline",
+    "path": [
+      "border-width",
+      "hairline"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1px",
+    "ref": "{border-width.1}",
+    "description": "Contorno padrão, 1px."
+  },
+  {
+    "name": "cj-theme-border-width-md",
+    "path": [
+      "border-width",
+      "md"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.5px",
+    "ref": "{border-width.1-5}",
+    "description": "Contorno de seleção, 1,5px."
+  },
+  {
+    "name": "cj-size-16",
+    "path": [
+      "size",
+      "16"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": null,
+    "description": "Medida de 16px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-18",
+    "path": [
+      "size",
+      "18"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": null,
+    "description": "Medida de 18px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-20",
+    "path": [
+      "size",
+      "20"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": null,
+    "description": "Medida de 20px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-22",
+    "path": [
+      "size",
+      "22"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": null,
+    "description": "Medida de 22px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-24",
+    "path": [
+      "size",
+      "24"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": null,
+    "description": "Medida de 24px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-28",
+    "path": [
+      "size",
+      "28"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "1.75rem",
+    "ref": null,
+    "description": "Medida de 28px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-32",
+    "path": [
+      "size",
+      "32"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2rem",
+    "ref": null,
+    "description": "Medida de 32px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-36",
+    "path": [
+      "size",
+      "36"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2.25rem",
+    "ref": null,
+    "description": "Medida de 36px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-size-44",
+    "path": [
+      "size",
+      "44"
+    ],
+    "tier": "definition",
+    "type": "dimension",
+    "value": "2.75rem",
+    "ref": null,
+    "description": "Medida de 44px para ícones e áreas de toque."
+  },
+  {
+    "name": "cj-duration-67",
+    "path": [
+      "duration",
+      "67"
+    ],
+    "tier": "definition",
+    "type": "duration",
+    "value": "67ms",
+    "ref": null,
+    "description": "Duração de 67ms."
+  },
+  {
+    "name": "cj-duration-100",
+    "path": [
+      "duration",
+      "100"
+    ],
+    "tier": "definition",
+    "type": "duration",
+    "value": "100ms",
+    "ref": null,
+    "description": "Duração de 100ms."
+  },
+  {
+    "name": "cj-duration-200",
+    "path": [
+      "duration",
+      "200"
+    ],
+    "tier": "definition",
+    "type": "duration",
+    "value": "200ms",
+    "ref": null,
+    "description": "Duração de 200ms."
+  },
+  {
+    "name": "cj-duration-250",
+    "path": [
+      "duration",
+      "250"
+    ],
+    "tier": "definition",
+    "type": "duration",
+    "value": "250ms",
+    "ref": null,
+    "description": "Duração de 250ms."
+  },
+  {
+    "name": "cj-duration-300",
+    "path": [
+      "duration",
+      "300"
+    ],
+    "tier": "definition",
+    "type": "duration",
+    "value": "300ms",
+    "ref": null,
+    "description": "Duração de 300ms."
+  },
+  {
+    "name": "cj-easing-out",
+    "path": [
+      "easing",
+      "out"
+    ],
+    "tier": "definition",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+    "ref": null,
+    "description": "Desacelera no fim. Entradas e respostas ao toque."
+  },
+  {
+    "name": "cj-easing-in",
+    "path": [
+      "easing",
+      "in"
+    ],
+    "tier": "definition",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+    "ref": null,
+    "description": "Acelera no fim. Saídas."
+  },
+  {
+    "name": "cj-easing-in-out",
+    "path": [
+      "easing",
+      "in-out"
+    ],
+    "tier": "definition",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+    "ref": null,
+    "description": "Acelera e desacelera. Mudanças de posição."
+  },
+  {
+    "name": "cj-font-family-sansation",
+    "path": [
+      "font-family",
+      "sansation"
+    ],
+    "tier": "definition",
+    "type": "fontFamily",
+    "value": "'Sansation', 'Instrument Sans', system-ui, sans-serif",
+    "ref": null,
+    "description": "Títulos grandes: capa e card de jogo."
+  },
+  {
+    "name": "cj-font-family-instrument-sans",
+    "path": [
+      "font-family",
+      "instrument-sans"
+    ],
+    "tier": "definition",
+    "type": "fontFamily",
+    "value": "'Instrument Sans', 'Inter', system-ui, sans-serif",
+    "ref": null,
+    "description": "Títulos médios e pequenos."
+  },
+  {
+    "name": "cj-font-family-inter",
+    "path": [
+      "font-family",
+      "inter"
+    ],
+    "tier": "definition",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": null,
+    "description": "Texto, rótulos e metadados."
+  },
+  {
+    "name": "cj-font-family-geist-pixel",
+    "path": [
+      "font-family",
+      "geist-pixel"
+    ],
+    "tier": "definition",
+    "type": "fontFamily",
+    "value": "'Geist Pixel Square', ui-monospace, monospace",
+    "ref": null,
+    "description": "Letras pixeladas da capa padrão de jogo."
+  },
+  {
+    "name": "cj-theme-glass-background-regular",
+    "path": [
+      "glass",
+      "background",
+      "regular"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(26, 25, 32, 0.56)",
+    "ref": "{color.ink-alpha.glass}",
+    "description": "Vidro padrão: controles flutuantes sobre o conteúdo"
+  },
+  {
+    "name": "cj-theme-glass-background-dim",
+    "path": [
+      "glass",
+      "background",
+      "dim"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(6, 3, 16, 0.72)",
+    "ref": "{color.ink-alpha.a72}",
+    "description": "Vidro escurecido: o mesmo desfoque leve do padrão, com fundo mais escuro. Barra de navegação"
+  },
+  {
+    "name": "cj-theme-glass-background-strong",
+    "path": [
+      "glass",
+      "background",
+      "strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(9, 6, 16, 0.84)",
+    "ref": "{color.ink-alpha.glass-strong}",
+    "description": "Vidro denso: menus e painéis"
+  },
+  {
+    "name": "cj-theme-glass-background-solid",
+    "path": [
+      "glass",
+      "background",
+      "solid"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "#1c1032",
+    "ref": "{color.brand.950}",
+    "description": "Substituto opaco quando o usuário pede menos transparência"
+  },
+  {
+    "name": "cj-theme-glass-background-selected",
+    "path": [
+      "glass",
+      "background",
+      "selected"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.34)",
+    "ref": "{color.brand-500-alpha.a34}",
+    "description": "Item ativo sobre vidro em cartões, como o hover das opções"
+  },
+  {
+    "name": "cj-theme-glass-border-regular",
+    "path": [
+      "glass",
+      "border",
+      "regular"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.04)",
+    "ref": "{color.neutral.white-a04}",
+    "description": "Contorno quase invisível que separa o vidro do fundo"
+  },
+  {
+    "name": "cj-theme-glass-border-strong",
+    "path": [
+      "glass",
+      "border",
+      "strong"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.45)",
+    "ref": "{color.brand-50-alpha.a45}",
+    "description": "Borda em modo de alto contraste"
+  },
+  {
+    "name": "cj-theme-glass-filter-regular",
+    "path": [
+      "glass",
+      "filter",
+      "regular"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "blur(3px) saturate(160%)",
+    "ref": null,
+    "description": "Desfoque leve: o conteúdo atrás continua legível"
+  },
+  {
+    "name": "cj-theme-glass-filter-strong",
+    "path": [
+      "glass",
+      "filter",
+      "strong"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "blur(18px) saturate(150%)",
+    "ref": null,
+    "description": "Desfoque denso para painéis com texto"
+  },
+  {
+    "name": "cj-theme-glass-filter-lens-regular",
+    "path": [
+      "glass",
+      "filter",
+      "lens",
+      "regular"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "url(#cj-lens) blur(1.5px) saturate(160%)",
+    "ref": null,
+    "description": "Lente que curva o fundo nas bordas. Só em navegadores que aplicam filtro SVG no backdrop-filter"
+  },
+  {
+    "name": "cj-theme-glass-filter-lens-strong",
+    "path": [
+      "glass",
+      "filter",
+      "lens",
+      "strong"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "url(#cj-lens) blur(16px) saturate(150%)",
+    "ref": null,
+    "description": "Lente com desfoque denso para painéis"
+  },
+  {
+    "name": "cj-theme-glass-rim",
+    "path": [
+      "glass",
+      "rim"
+    ],
+    "tier": "theme",
+    "type": "shadow",
+    "value": "inset 1px 1px 0 -0.5px rgba(255,255,255,0.32), inset -1px -1px 0 -0.5px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.22)",
+    "ref": null,
+    "description": "Brilho fino na borda superior esquerda e inferior direita, com sombra curta"
+  },
+  {
+    "name": "cj-theme-glass-sheen",
+    "path": [
+      "glass",
+      "sheen"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 40%)",
+    "ref": null,
+    "description": "Reflexo vertical discreto no topo da superfície"
+  },
+  {
+    "name": "cj-theme-glass-specular",
+    "path": [
+      "glass",
+      "specular"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(255, 255, 255, 0.16)",
+    "ref": "{color.neutral.white-a16}",
+    "description": "Brilho que acompanha o ponteiro"
+  },
+  {
+    "name": "cj-theme-glass-tint-brand",
+    "path": [
+      "glass",
+      "tint",
+      "brand"
+    ],
+    "tier": "theme",
+    "type": "color",
+    "value": "rgba(146, 73, 247, 0.35)",
+    "ref": "{color.brand-500-alpha.a35}",
+    "description": "Tinta roxa no topo de menus"
+  },
+  {
+    "name": "cj-theme-glass-pill-streak",
+    "path": [
+      "glass",
+      "pill",
+      "streak"
+    ],
+    "tier": "theme",
+    "value": "linear-gradient(160deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.12) 50%, rgba(255,255,255,0) 70%)",
+    "ref": null,
+    "description": "Faixa de luz diagonal das pílulas coloridas"
+  },
+  {
+    "name": "cj-theme-glass-pill-facets",
+    "path": [
+      "glass",
+      "pill",
+      "facets"
+    ],
+    "tier": "theme",
+    "value": "linear-gradient(118deg, rgba(0,0,0,0.12) 4%, rgba(255,255,255,0.1) 28%, rgba(0,0,0,0.08) 50%, rgba(255,255,255,0.1) 76%, rgba(0,0,0,0.12) 100%)",
+    "ref": null,
+    "description": "Facetas claras e escuras que dão volume às pílulas coloridas"
+  },
+  {
+    "name": "cj-theme-glass-pill-rim",
+    "path": [
+      "glass",
+      "pill",
+      "rim"
+    ],
+    "tier": "theme",
+    "value": "linear-gradient(90deg, rgba(255,255,255,0.5), rgba(255,255,255,0.1) 35%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0.12))",
+    "ref": null,
+    "description": "Reflexo na borda das pílulas coloridas"
+  },
+  {
+    "name": "cj-theme-glass-pill-highlight",
+    "path": [
+      "glass",
+      "pill",
+      "highlight"
+    ],
+    "tier": "theme",
+    "value": "inset 0 1px 0 rgba(255,255,255,0.16)",
+    "ref": null,
+    "description": "Linha de luz no topo das pílulas coloridas"
+  },
+  {
+    "name": "cj-theme-border-radius-sm",
+    "path": [
+      "border-radius",
+      "sm"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.375rem",
+    "ref": "{radius.6}",
+    "description": "Cantos pequenos: abas segmentadas e selos da capa."
+  },
+  {
+    "name": "cj-theme-border-radius-md",
+    "path": [
+      "border-radius",
+      "md"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": "{radius.12}",
+    "description": "Cantos médios: campos, botões de ícone, menus e cards."
+  },
+  {
+    "name": "cj-theme-border-radius-lg",
+    "path": [
+      "border-radius",
+      "lg"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{radius.18}",
+    "description": "Cantos grandes: botões de escolha, menus e barra de abas."
+  },
+  {
+    "name": "cj-theme-border-radius-xl",
+    "path": [
+      "border-radius",
+      "xl"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.625rem",
+    "ref": "{radius.26}",
+    "description": "Cantos extragrandes: card de jogo."
+  },
+  {
+    "name": "cj-theme-border-radius-full",
+    "path": [
+      "border-radius",
+      "full"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "62.4375rem",
+    "ref": "{radius.999}",
+    "description": "Pílulas e círculos: botões, tags, chips e avatares."
+  },
+  {
+    "name": "cj-theme-icon-sm",
+    "path": [
+      "icon",
+      "sm"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{size.16}",
+    "description": "Ícone pequeno, 16px."
+  },
+  {
+    "name": "cj-theme-icon-md",
+    "path": [
+      "icon",
+      "md"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{size.20}",
+    "description": "Ícone médio, 20px."
+  },
+  {
+    "name": "cj-theme-icon-lg",
+    "path": [
+      "icon",
+      "lg"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": "{size.22}",
+    "description": "Ícone grande, 22px."
+  },
+  {
+    "name": "cj-theme-icon-xl",
+    "path": [
+      "icon",
+      "xl"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": "{size.24}",
+    "description": "Ícone extragrande, 24px."
+  },
+  {
+    "name": "cj-theme-target-small",
+    "path": [
+      "target",
+      "small"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "2rem",
+    "ref": "{size.32}",
+    "description": "Botão pequeno em cabeçalhos de painel, ao lado do título"
+  },
+  {
+    "name": "cj-theme-target-compact",
+    "path": [
+      "target",
+      "compact"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "2.25rem",
+    "ref": "{size.36}",
+    "description": "Alvo visível compacto (chips, tabs). Mínimo WCAG 2.5.8 é 24px"
+  },
+  {
+    "name": "cj-theme-target-default",
+    "path": [
+      "target",
+      "default"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "2.75rem",
+    "ref": "{size.44}",
+    "description": "Alvo de toque padrão"
+  },
+  {
+    "name": "cj-theme-box-shadow-glass",
+    "path": [
+      "box-shadow",
+      "glass"
+    ],
+    "tier": "theme",
+    "type": "shadow",
+    "value": "inset 1px 1px 0 -0.5px rgba(255,255,255,0.32), inset -1px -1px 0 -0.5px rgba(255,255,255,0.16), 0 6px 18px rgba(0,0,0,0.22)",
+    "ref": "{glass.rim}",
+    "description": "Mesmo valor de glass.rim"
+  },
+  {
+    "name": "cj-theme-box-shadow-stack",
+    "path": [
+      "box-shadow",
+      "stack"
+    ],
+    "tier": "theme",
+    "type": "shadow",
+    "value": "-6px 0 16px rgba(0,0,0,0.45)",
+    "ref": null,
+    "description": "Sombra de itens empilhados"
+  },
+  {
+    "name": "cj-theme-box-shadow-lifted",
+    "path": [
+      "box-shadow",
+      "lifted"
+    ],
+    "tier": "theme",
+    "type": "shadow",
+    "value": "0 24px 48px rgba(0,0,0,0.45)",
+    "ref": null,
+    "description": "Objeto solto sobre a tela, como o card de jogo da votação rápida"
+  },
+  {
+    "name": "cj-theme-animation-duration-instant",
+    "path": [
+      "animation",
+      "duration",
+      "instant"
+    ],
+    "tier": "theme",
+    "type": "duration",
+    "value": "67ms",
+    "ref": "{duration.67}",
+    "description": "Troca quase imediata, 67ms."
+  },
+  {
+    "name": "cj-theme-animation-duration-quick",
+    "path": [
+      "animation",
+      "duration",
+      "quick"
+    ],
+    "tier": "theme",
+    "type": "duration",
+    "value": "100ms",
+    "ref": "{duration.100}",
+    "description": "Resposta ao toque, 100ms."
+  },
+  {
+    "name": "cj-theme-animation-duration-base",
+    "path": [
+      "animation",
+      "duration",
+      "base"
+    ],
+    "tier": "theme",
+    "type": "duration",
+    "value": "200ms",
+    "ref": "{duration.200}",
+    "description": "Movimento de indicador e abas, 200ms."
+  },
+  {
+    "name": "cj-theme-animation-duration-scrim",
+    "path": [
+      "animation",
+      "duration",
+      "scrim"
+    ],
+    "tier": "theme",
+    "type": "duration",
+    "value": "250ms",
+    "ref": "{duration.250}",
+    "description": "Entrada e saída de fundos escuros, 250ms."
+  },
+  {
+    "name": "cj-theme-animation-duration-collapse",
+    "path": [
+      "animation",
+      "duration",
+      "collapse"
+    ],
+    "tier": "theme",
+    "type": "duration",
+    "value": "300ms",
+    "ref": "{duration.300}",
+    "description": "Abrir e fechar áreas, 300ms."
+  },
+  {
+    "name": "cj-theme-animation-easing-out",
+    "path": [
+      "animation",
+      "easing",
+      "out"
+    ],
+    "tier": "theme",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+    "ref": "{easing.out}",
+    "description": "Curva padrão para entradas e respostas ao toque."
+  },
+  {
+    "name": "cj-theme-animation-easing-in",
+    "path": [
+      "animation",
+      "easing",
+      "in"
+    ],
+    "tier": "theme",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+    "ref": "{easing.in}",
+    "description": "Curva para saídas."
+  },
+  {
+    "name": "cj-theme-animation-easing-in-out",
+    "path": [
+      "animation",
+      "easing",
+      "in-out"
+    ],
+    "tier": "theme",
+    "type": "cubicBezier",
+    "value": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+    "ref": "{easing.in-out}",
+    "description": "Curva para mudanças de posição."
+  },
+  {
+    "name": "cj-theme-animation-scale-press",
+    "path": [
+      "animation",
+      "scale",
+      "press"
+    ],
+    "tier": "theme",
+    "type": "number",
+    "value": 1.12,
+    "ref": null,
+    "description": "Botão de ação flutuante: cresce ao tocar"
+  },
+  {
+    "name": "cj-theme-animation-scale-card-press",
+    "path": [
+      "animation",
+      "scale",
+      "card-press"
+    ],
+    "tier": "theme",
+    "type": "number",
+    "value": 0.98,
+    "ref": null,
+    "description": "Cartões e botões: encolhem ao pressionar"
+  },
+  {
+    "name": "cj-theme-animation-blur-morph",
+    "path": [
+      "animation",
+      "blur",
+      "morph"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "8px",
+    "ref": null,
+    "description": "Desfoque do conteúdo durante a transformação do vidro"
+  },
+  {
+    "name": "cj-theme-blur-media",
+    "path": [
+      "blur",
+      "media"
+    ],
+    "tier": "theme",
+    "type": "other",
+    "value": "blur(6px)",
+    "ref": null,
+    "description": "Desfoque da capa usada como fundo de cartões"
+  },
+  {
+    "name": "cj-theme-space-0",
+    "path": [
+      "space",
+      "0"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0",
+    "ref": "{spacing.0}",
+    "description": "0px · Sem espaço"
+  },
+  {
+    "name": "cj-theme-space-1",
+    "path": [
+      "space",
+      "1"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.25rem",
+    "ref": "{spacing.4}",
+    "description": "4px · Entre ícone e texto, entre pílulas e itens colados"
+  },
+  {
+    "name": "cj-theme-space-2",
+    "path": [
+      "space",
+      "2"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.5rem",
+    "ref": "{spacing.8}",
+    "description": "8px · Entre itens de um grupo e respiro interno de controles pequenos"
+  },
+  {
+    "name": "cj-theme-space-3",
+    "path": [
+      "space",
+      "3"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": "{spacing.12}",
+    "description": "12px · Entre blocos relacionados e padding horizontal de controles"
+  },
+  {
+    "name": "cj-theme-space-4",
+    "path": [
+      "space",
+      "4"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{spacing.16}",
+    "description": "16px · Padding de cartões e margem lateral da tela"
+  },
+  {
+    "name": "cj-theme-space-5",
+    "path": [
+      "space",
+      "5"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{spacing.20}",
+    "description": "20px · Padding horizontal de botões grandes"
+  },
+  {
+    "name": "cj-theme-space-6",
+    "path": [
+      "space",
+      "6"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.5rem",
+    "ref": "{spacing.24}",
+    "description": "24px · Entre seções de uma tela"
+  },
+  {
+    "name": "cj-theme-space-8",
+    "path": [
+      "space",
+      "8"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "2rem",
+    "ref": "{spacing.32}",
+    "description": "32px · Respiro de áreas vazias e entre grupos grandes"
+  },
+  {
+    "name": "cj-theme-space-10",
+    "path": [
+      "space",
+      "10"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "2.5rem",
+    "ref": "{spacing.40}",
+    "description": "40px · Área reservada para ícone dentro de campos"
+  },
+  {
+    "name": "cj-theme-space-12",
+    "path": [
+      "space",
+      "12"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "3rem",
+    "ref": "{spacing.48}",
+    "description": "48px · Folga para elementos fixos, como a barra de navegação"
+  },
+  {
+    "name": "cj-theme-space-16",
+    "path": [
+      "space",
+      "16"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "4rem",
+    "ref": "{spacing.64}",
+    "description": "64px · Folga maior para elementos fixos"
+  },
+  {
+    "name": "cj-theme-typography-title-lg-font-family",
+    "path": [
+      "typography",
+      "title",
+      "lg",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Sansation', 'Instrument Sans', system-ui, sans-serif",
+    "ref": "{font-family.sansation}",
+    "description": "Fonte do título grande (card e capa de jogo)."
+  },
+  {
+    "name": "cj-theme-typography-title-lg-font-size",
+    "path": [
+      "typography",
+      "title",
+      "lg",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.375rem",
+    "ref": "{font-size.22}",
+    "description": "Tamanho do título grande (card e capa de jogo)."
+  },
+  {
+    "name": "cj-theme-typography-title-lg-line-height",
+    "path": [
+      "typography",
+      "title",
+      "lg",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.75rem",
+    "ref": "{line-height.28}",
+    "description": "Altura de linha do título grande (card e capa de jogo)."
+  },
+  {
+    "name": "cj-theme-typography-title-lg-font-weight",
+    "path": [
+      "typography",
+      "title",
+      "lg",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 700,
+    "ref": "{font-weight.bold}",
+    "description": "Peso do título grande (card e capa de jogo)."
+  },
+  {
+    "name": "cj-theme-typography-title-md-font-family",
+    "path": [
+      "typography",
+      "title",
+      "md",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Instrument Sans', 'Inter', system-ui, sans-serif",
+    "ref": "{font-family.instrument-sans}",
+    "description": "Fonte do título médio."
+  },
+  {
+    "name": "cj-theme-typography-title-md-font-size",
+    "path": [
+      "typography",
+      "title",
+      "md",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{font-size.16}",
+    "description": "Tamanho do título médio."
+  },
+  {
+    "name": "cj-theme-typography-title-md-line-height",
+    "path": [
+      "typography",
+      "title",
+      "md",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{line-height.20}",
+    "description": "Altura de linha do título médio."
+  },
+  {
+    "name": "cj-theme-typography-title-md-font-weight",
+    "path": [
+      "typography",
+      "title",
+      "md",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 700,
+    "ref": "{font-weight.bold}",
+    "description": "Peso do título médio."
+  },
+  {
+    "name": "cj-theme-typography-title-sm-font-family",
+    "path": [
+      "typography",
+      "title",
+      "sm",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Instrument Sans', 'Inter', system-ui, sans-serif",
+    "ref": "{font-family.instrument-sans}",
+    "description": "Fonte do título pequeno (card de votação)."
+  },
+  {
+    "name": "cj-theme-typography-title-sm-font-size",
+    "path": [
+      "typography",
+      "title",
+      "sm",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{font-size.16}",
+    "description": "Tamanho do título pequeno (card de votação)."
+  },
+  {
+    "name": "cj-theme-typography-title-sm-line-height",
+    "path": [
+      "typography",
+      "title",
+      "sm",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{line-height.20}",
+    "description": "Altura de linha do título pequeno (card de votação)."
+  },
+  {
+    "name": "cj-theme-typography-title-sm-font-weight",
+    "path": [
+      "typography",
+      "title",
+      "sm",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 600,
+    "ref": "{font-weight.semibold}",
+    "description": "Peso do título pequeno (card de votação)."
+  },
+  {
+    "name": "cj-theme-typography-body-md-font-family",
+    "path": [
+      "typography",
+      "body",
+      "md",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do texto padrão."
+  },
+  {
+    "name": "cj-theme-typography-body-md-font-size",
+    "path": [
+      "typography",
+      "body",
+      "md",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.9375rem",
+    "ref": "{font-size.15}",
+    "description": "Tamanho do texto padrão."
+  },
+  {
+    "name": "cj-theme-typography-body-md-line-height",
+    "path": [
+      "typography",
+      "body",
+      "md",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.25rem",
+    "ref": "{line-height.20}",
+    "description": "Altura de linha do texto padrão."
+  },
+  {
+    "name": "cj-theme-typography-body-md-font-weight",
+    "path": [
+      "typography",
+      "body",
+      "md",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 500,
+    "ref": "{font-weight.medium}",
+    "description": "Peso do texto padrão."
+  },
+  {
+    "name": "cj-theme-typography-body-sm-font-family",
+    "path": [
+      "typography",
+      "body",
+      "sm",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do texto secundário."
+  },
+  {
+    "name": "cj-theme-typography-body-sm-font-size",
+    "path": [
+      "typography",
+      "body",
+      "sm",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.8125rem",
+    "ref": "{font-size.13}",
+    "description": "Tamanho do texto secundário."
+  },
+  {
+    "name": "cj-theme-typography-body-sm-line-height",
+    "path": [
+      "typography",
+      "body",
+      "sm",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{line-height.18}",
+    "description": "Altura de linha do texto secundário."
+  },
+  {
+    "name": "cj-theme-typography-body-sm-font-weight",
+    "path": [
+      "typography",
+      "body",
+      "sm",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 400,
+    "ref": "{font-weight.regular}",
+    "description": "Peso do texto secundário."
+  },
+  {
+    "name": "cj-theme-typography-label-md-font-family",
+    "path": [
+      "typography",
+      "label",
+      "md",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do rótulo de botões e selos."
+  },
+  {
+    "name": "cj-theme-typography-label-md-font-size",
+    "path": [
+      "typography",
+      "label",
+      "md",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.875rem",
+    "ref": "{font-size.14}",
+    "description": "Tamanho do rótulo de botões e selos."
+  },
+  {
+    "name": "cj-theme-typography-label-md-line-height",
+    "path": [
+      "typography",
+      "label",
+      "md",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1.125rem",
+    "ref": "{line-height.18}",
+    "description": "Altura de linha do rótulo de botões e selos."
+  },
+  {
+    "name": "cj-theme-typography-label-md-font-weight",
+    "path": [
+      "typography",
+      "label",
+      "md",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 600,
+    "ref": "{font-weight.semibold}",
+    "description": "Peso do rótulo de botões e selos."
+  },
+  {
+    "name": "cj-theme-typography-label-sm-font-family",
+    "path": [
+      "typography",
+      "label",
+      "sm",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do rótulo de chips e grupos."
+  },
+  {
+    "name": "cj-theme-typography-label-sm-font-size",
+    "path": [
+      "typography",
+      "label",
+      "sm",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.8125rem",
+    "ref": "{font-size.13}",
+    "description": "Tamanho do rótulo de chips e grupos."
+  },
+  {
+    "name": "cj-theme-typography-label-sm-line-height",
+    "path": [
+      "typography",
+      "label",
+      "sm",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{line-height.16}",
+    "description": "Altura de linha do rótulo de chips e grupos."
+  },
+  {
+    "name": "cj-theme-typography-label-sm-font-weight",
+    "path": [
+      "typography",
+      "label",
+      "sm",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 500,
+    "ref": "{font-weight.medium}",
+    "description": "Peso do rótulo de chips e grupos."
+  },
+  {
+    "name": "cj-theme-typography-meta-md-font-family",
+    "path": [
+      "typography",
+      "meta",
+      "md",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do metadado."
+  },
+  {
+    "name": "cj-theme-typography-meta-md-font-size",
+    "path": [
+      "typography",
+      "meta",
+      "md",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.75rem",
+    "ref": "{font-size.12}",
+    "description": "Tamanho do metadado."
+  },
+  {
+    "name": "cj-theme-typography-meta-md-line-height",
+    "path": [
+      "typography",
+      "meta",
+      "md",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "1rem",
+    "ref": "{line-height.16}",
+    "description": "Altura de linha do metadado."
+  },
+  {
+    "name": "cj-theme-typography-meta-md-font-weight",
+    "path": [
+      "typography",
+      "meta",
+      "md",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 400,
+    "ref": "{font-weight.regular}",
+    "description": "Peso do metadado."
+  },
+  {
+    "name": "cj-theme-typography-meta-sm-font-family",
+    "path": [
+      "typography",
+      "meta",
+      "sm",
+      "font-family"
+    ],
+    "tier": "theme",
+    "type": "fontFamily",
+    "value": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "ref": "{font-family.inter}",
+    "description": "Fonte do metadado pequeno e legenda."
+  },
+  {
+    "name": "cj-theme-typography-meta-sm-font-size",
+    "path": [
+      "typography",
+      "meta",
+      "sm",
+      "font-size"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.6875rem",
+    "ref": "{font-size.11}",
+    "description": "Tamanho do metadado pequeno e legenda."
+  },
+  {
+    "name": "cj-theme-typography-meta-sm-line-height",
+    "path": [
+      "typography",
+      "meta",
+      "sm",
+      "line-height"
+    ],
+    "tier": "theme",
+    "type": "dimension",
+    "value": "0.875rem",
+    "ref": "{line-height.14}",
+    "description": "Altura de linha do metadado pequeno e legenda."
+  },
+  {
+    "name": "cj-theme-typography-meta-sm-font-weight",
+    "path": [
+      "typography",
+      "meta",
+      "sm",
+      "font-weight"
+    ],
+    "tier": "theme",
+    "type": "fontWeight",
+    "value": 500,
+    "ref": "{font-weight.medium}",
+    "description": "Peso do metadado pequeno e legenda."
+  }
+]

@@ -1,0 +1,107 @@
+/* Card de jogo do clube. Medidas internas seguem o desenho original (305 × 418 e 336 × 448). */
+.cj-club-cover {
+  --cj-club-cover-accent-color: var(--cj-club-cover-accent, var(--cj-component-club-game-cover-accent));
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.cj-club-cover__accent { fill: var(--cj-club-cover-accent-color); }
+.cj-club-cover__stop-top { stop-color: var(--cj-component-club-game-cover-background-top); }
+.cj-club-cover__stop-bottom { stop-color: var(--cj-component-club-game-cover-background-bottom); }
+.cj-club-cover__frame { stroke: var(--cj-component-club-game-cover-frame); }
+.cj-club-cover__svg { position: absolute; inset-block-start: 0; inset-inline-start: 0; }
+.cj-club-cover__pattern { position: absolute; inset: 0; pointer-events: none; }
+.cj-club-cover__pattern svg { display: block; }
+
+/* Capa: moldura escura com padrão, capa recortada e losango. */
+.cj-club-cover--cover {
+  border-radius: var(--cj-theme-border-radius-md);
+  background: var(--cj-component-club-game-cover-mat);
+  box-shadow: inset 0 0 0 1px var(--cj-component-club-game-cover-mat-border);
+}
+.cj-club-cover--compact { border-radius: var(--cj-theme-border-radius-sm); }
+.cj-club-cover--cover .cj-club-cover__pattern { opacity: 0.9; }
+.cj-club-cover__art { position: absolute; }
+.cj-club-cover__fallback {
+  position: absolute;
+  inset: 18% 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--cj-theme-typography-title-lg-font-family);
+  font-weight: var(--cj-font-weight-bold);
+  line-height: 1.15;
+  color: var(--cj-component-club-game-cover-title);
+  overflow-wrap: anywhere;
+}
+.cj-club-cover__diamond { position: absolute; inline-size: 42px; block-size: 42px; transform-origin: 0 0; }
+.cj-club-cover__diamond svg { display: block; }
+
+/* Completo: card solto, com painel de informações na base. */
+.cj-club-cover--full { overflow: visible; }
+.cj-club-cover__stage { position: absolute; inset-block-start: 0; inset-inline-start: 0; inline-size: 336px; block-size: 448px; transform-origin: 0 0; }
+.cj-club-cover__face {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--cj-theme-border-radius-md);
+  overflow: hidden;
+  background: linear-gradient(var(--cj-component-club-game-cover-background-top), var(--cj-component-club-game-cover-background-bottom));
+  box-shadow: var(--cj-component-club-game-cover-shadow);
+}
+.cj-club-cover__front { position: absolute; inset-inline-start: 16px; inset-block-start: 15px; inline-size: 305px; block-size: 418px; }
+.cj-club-cover__logo { position: absolute; inset-inline-start: 100.5px; inset-block-start: 134px; fill: var(--cj-component-club-game-cover-title); }
+.cj-club-cover__panel { position: absolute; inset-inline-start: 0; inset-block-start: 292.5px; inline-size: 336px; block-size: 156px; }
+.cj-club-cover__panel-shadow, .cj-club-cover__panel-edge { position: absolute; inset: 0; overflow: visible; }
+.cj-club-cover__panel-fill {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: linear-gradient(var(--cj-component-club-game-cover-background-top), var(--cj-component-club-game-cover-background-bottom));
+}
+.cj-club-cover__panel-fill::after { content: ''; position: absolute; inset: 0; background: var(--cj-component-club-game-cover-panel); }
+.cj-club-cover__panel-blur { position: absolute; inset-inline-start: 16px; inset-block-start: -277.5px; inline-size: 305px; block-size: 418px; overflow: hidden; }
+.cj-club-cover__panel-blur img { inline-size: 100%; block-size: 100%; object-fit: cover; filter: blur(12px); transform: scale(1.06); }
+.cj-club-cover__badge { position: absolute; inset-inline-start: 147.2px; inset-block-start: 4px; }
+
+.cj-club-cover__info {
+  position: absolute;
+  inset-inline-start: 38px;
+  inset-block-start: 325px;
+  inline-size: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--cj-theme-space-2);
+  text-align: center;
+}
+.cj-club-cover__title {
+  margin: 0;
+  max-inline-size: 236px;
+  font-family: var(--cj-theme-typography-title-lg-font-family);
+  font-weight: var(--cj-font-weight-bold);
+  font-size: var(--cj-component-club-game-cover-title-size);
+  line-height: var(--cj-component-club-game-cover-title-line-height);
+  color: var(--cj-component-club-game-cover-title);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cj-club-cover__meta { display: flex; flex-direction: column; align-items: center; gap: var(--cj-theme-space-1); inline-size: 100%; }
+.cj-club-cover__year, .cj-club-cover__platforms {
+  margin: 0;
+  max-inline-size: 100%;
+  font-family: var(--cj-theme-typography-meta-md-font-family);
+  font-size: var(--cj-theme-typography-meta-md-font-size);
+  line-height: var(--cj-theme-typography-meta-md-line-height);
+  color: var(--cj-component-club-game-cover-meta);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cj-club-cover__year { font-weight: var(--cj-font-weight-semibold); font-variant-numeric: tabular-nums; }
+@media (forced-colors: active) {
+  .cj-club-cover { border: 1px solid CanvasText; }
+}
+
+.cj-club-cover__info .cj-genre-pills__list { justify-content: center; }

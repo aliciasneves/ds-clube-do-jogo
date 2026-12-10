@@ -1,0 +1,65 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './Tag.stories';
+import { Checklist, Stage } from '../../../docs/DocBlocks';
+import { Tag } from './Tag';
+
+<Meta of={Stories} />
+
+# Tag
+
+Rótulo pequeno que classifica um jogo ou lista: gênero, lançamento, quantidade.
+
+<Canvas of={Stories.Genre} />
+
+## Exemplos
+
+### Cor do jogo
+A tag de gênero pega a cor da capa do jogo pela `hue`, com o mesmo brilho do app. Quando a cor é clara demais, ela escurece só o necessário para o texto branco passar de 4.5:1. Sem `hue`, fica roxa.
+
+<Canvas of={Stories.GameColor} />
+
+### Lançamento
+Roxo, com estrela. Marca jogos do ano sobre a capa.
+
+<Canvas of={Stories.Release} />
+
+### Contagem
+Diz quantos itens uma lista tem.
+
+<Canvas of={Stories.Count} />
+
+### Lista de gêneros
+Para os gêneros de um jogo, use o [GenrePills](?path=/docs/componentes-específicos-genrepills--documentação): ele monta a lista, aplica a cor uma vez para todas e resume o que não cabe em “+N”.
+
+## Liquid Glass
+A tag de gênero é uma pílula de vidro colorido: reflexo diagonal, facetas, borda especular, brilho interno de 1px e um halo de 6px na cor do jogo. Veja [Vidro](?path=/docs/fundamentos-vidro--documentação).
+
+### Sobre conteúdo colorido
+<Stage height={200} scene="colorful">
+  <Tag hue={0}>Ação</Tag>
+  <Tag hue={45}>Aventura</Tag>
+  <Tag hue={140}>Mundo aberto</Tag>
+  <Tag>RPG</Tag>
+</Stage>
+
+### Sobre fundo escuro
+<Stage height={200} scene="dark">
+  <Tag hue={200}>Estratégia</Tag>
+  <Tag hue={330}>Ritmo</Tag>
+  <Tag>RPG</Tag>
+</Stage>
+
+## Uso
+- Tags classificam. Para estados, use `Badge`. Para filtrar, use `FilterChip`.
+
+## Conteúdo
+- Gênero com inicial maiúscula: “Ação”, “Mundo aberto”.
+
+## Acessibilidade
+<Checklist items={[
+  'Texto com contraste mínimo de 4.5:1, em qualquer cor de jogo.',
+  'Listas de tags usam lista semântica: o leitor diz quantas são.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

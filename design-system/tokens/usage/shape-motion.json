@@ -1,0 +1,153 @@
+{
+  "border-radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": "{radius.6}",
+      "$description": "Cantos pequenos: abas segmentadas e selos da capa."
+    },
+    "md": {
+      "$value": "{radius.12}",
+      "$description": "Cantos médios: campos, botões de ícone, menus e cards."
+    },
+    "lg": {
+      "$value": "{radius.18}",
+      "$description": "Cantos grandes: botões de escolha, menus e barra de abas."
+    },
+    "xl": {
+      "$value": "{radius.26}",
+      "$description": "Cantos extragrandes: card de jogo."
+    },
+    "full": {
+      "$value": "{radius.999}",
+      "$description": "Pílulas e círculos: botões, tags, chips e avatares."
+    }
+  },
+  "border-width": {
+    "hairline": {
+      "$value": "{border-width.1}",
+      "$type": "dimension",
+      "$description": "Contorno padrão, 1px."
+    },
+    "md": {
+      "$value": "{border-width.1-5}",
+      "$type": "dimension",
+      "$description": "Contorno de seleção, 1,5px."
+    }
+  },
+  "icon": {
+    "$type": "dimension",
+    "sm": {
+      "$value": "{size.16}",
+      "$description": "Ícone pequeno, 16px."
+    },
+    "md": {
+      "$value": "{size.20}",
+      "$description": "Ícone médio, 20px."
+    },
+    "lg": {
+      "$value": "{size.22}",
+      "$description": "Ícone grande, 22px."
+    },
+    "xl": {
+      "$value": "{size.24}",
+      "$description": "Ícone extragrande, 24px."
+    }
+  },
+  "target": {
+    "$type": "dimension",
+    "small": {
+      "$value": "{size.32}",
+      "$description": "Botão pequeno em cabeçalhos de painel, ao lado do título"
+    },
+    "compact": {
+      "$value": "{size.36}",
+      "$description": "Alvo visível compacto (chips, tabs). Mínimo WCAG 2.5.8 é 24px"
+    },
+    "default": {
+      "$value": "{size.44}",
+      "$description": "Alvo de toque padrão"
+    }
+  },
+  "box-shadow": {
+    "glass": {
+      "$type": "shadow",
+      "$value": "{glass.rim}",
+      "$description": "Mesmo valor de glass.rim"
+    },
+    "stack": {
+      "$type": "shadow",
+      "$value": "-6px 0 16px rgba(0,0,0,0.45)",
+      "$description": "Sombra de itens empilhados"
+    },
+    "lifted": {
+      "$type": "shadow",
+      "$value": "0 24px 48px rgba(0,0,0,0.45)",
+      "$description": "Objeto solto sobre a tela, como o card de jogo da votação rápida"
+    }
+  },
+  "animation": {
+    "duration": {
+      "$type": "duration",
+      "instant": {
+        "$value": "{duration.67}",
+        "$description": "Troca quase imediata, 67ms."
+      },
+      "quick": {
+        "$value": "{duration.100}",
+        "$description": "Resposta ao toque, 100ms."
+      },
+      "base": {
+        "$value": "{duration.200}",
+        "$description": "Movimento de indicador e abas, 200ms."
+      },
+      "scrim": {
+        "$value": "{duration.250}",
+        "$description": "Entrada e saída de fundos escuros, 250ms."
+      },
+      "collapse": {
+        "$value": "{duration.300}",
+        "$description": "Abrir e fechar áreas, 300ms."
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "out": {
+        "$value": "{easing.out}",
+        "$description": "Curva padrão para entradas e respostas ao toque."
+      },
+      "in": {
+        "$value": "{easing.in}",
+        "$description": "Curva para saídas."
+      },
+      "in-out": {
+        "$value": "{easing.in-out}",
+        "$description": "Curva para mudanças de posição."
+      }
+    },
+    "scale": {
+      "$type": "number",
+      "press": {
+        "$value": 1.12,
+        "$description": "Botão de ação flutuante: cresce ao tocar"
+      },
+      "card-press": {
+        "$value": 0.98,
+        "$description": "Cartões e botões: encolhem ao pressionar"
+      }
+    },
+    "blur": {
+      "morph": {
+        "$type": "dimension",
+        "$value": "8px",
+        "$description": "Desfoque do conteúdo durante a transformação do vidro"
+      }
+    }
+  },
+  "blur": {
+    "$type": "other",
+    "media": {
+      "$value": "blur(6px)",
+      "$description": "Desfoque da capa usada como fundo de cartões"
+    }
+  }
+}

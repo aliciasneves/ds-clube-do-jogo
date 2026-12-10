@@ -1,0 +1,84 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './ChoiceButton.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# ChoiceButton
+
+Uma opção de escolha única. Fica sempre em grupo, e marcar uma desmarca as outras. É a peça do [ChoiceGroup](?path=/docs/componentes-gerais-choicegroup--documentação) (presença, status no jogo) e dos votos do [ClubGameVoteCard](?path=/docs/componentes-específicos-clubgamevotecard--documentação). Para ações, use o [Button](?path=/docs/componentes-gerais-button--documentação).
+
+<Canvas of={Stories.Default} />
+
+## Exemplos
+
+### Estados
+
+<Canvas of={Stories.States} />
+
+| Estado | O que muda |
+| --- | --- |
+| Padrão | Fundo da superfície. Em `subtle`, texto branco, o mesmo do botão principal; em `raised` e `card`, contorno fino. |
+| Hover | O fundo fica mais forte. A borda e o texto não mudam. |
+| Foco | Anel de 2px na cor de marca, a 2px da opção. Só na navegação por teclado. |
+| Marcada | Fundo, borda e texto mudam juntos, na cor do tom. O ícone vira a versão preenchida. Não depende só da cor. |
+| Indisponível | 40% de opacidade. Continua no foco das setas e é anunciada como indisponível, mas não marca. |
+
+### Tons
+O tom define a cor da opção marcada. `accent` é o padrão: fundo leve e borda de marca. `brand`, `danger` e `neutral` usam as cores dos selos e dão sentido à escolha, como nos votos: “Jogaria” em roxo, “Não jogaria” em vermelho, “Neutro” em cinza.
+
+<Canvas of={Stories.Tones} />
+
+### Superfícies
+Escolha pela superfície onde o grupo fica. `subtle` vai direto na página. `raised` vai dentro de cartões lisos, como o candidato da votação. `card` vai sobre capas e fotos: o fundo escuro translúcido segura o contraste com qualquer imagem.
+
+<Canvas of={Stories.Surfaces} />
+
+### Votos
+Forma `rounded` e contagem só na opção marcada (`showCount="selected"`): ver quantos votaram em cada opção antes de escolher puxa o voto.
+
+<Canvas of={Stories.Votes} />
+
+### Só ícone
+Com `hideLabel`, a opção mostra ícone e contagem. O nome continua para o leitor de tela: “Jogando, 9 jogando”.
+
+<Canvas of={Stories.IconOnly} />
+
+### Indisponível
+Para uma opção que existe mas não pode ser marcada agora, como “Jogaria” quando acabaram os votos. Explique o motivo com `aria-describedby`.
+
+<Canvas of={Stories.Disabled} />
+
+### Só leitura
+Com `readOnly`, a opção mostra o resultado de uma escolha que já fechou, com o mesmo visual da escolha aberta. Vira um item de lista, sem toque nem foco, e um pouco mais baixa (32px). Use em listas com nome, como o progresso do clube no card do mês passado: o status em que você parou fica marcado.
+
+<Canvas of={Stories.ReadOnly} />
+
+## Uso
+
+### ChoiceButton ou Button
+O ChoiceButton marca uma resposta e fica marcado. O Button faz uma ação e volta ao estado normal. Se o toque não deixa nada marcado, use Button.
+
+### Sempre em grupo
+Coloque as opções num elemento com `role="radiogroup"` e nome, e use `useChoiceGroupKeys` para o teclado. Para um grupo pronto, com pergunta, use o ChoiceGroup.
+
+### De 2 a 4 opções
+As opções dividem a linha em partes iguais. Com mais de 4, use um Menu.
+
+## Conteúdo
+- Respostas curtas, na voz da pessoa: “Vou”, “Talvez”, “Não jogaria”.
+- A contagem por extenso (`countLabel`) usa a mesma palavra do contexto: “9 jogando”, “3 pessoas”.
+
+## Acessibilidade
+<Checklist items={[
+  'Cada opção é um radio com aria-checked. O grupo tem role="radiogroup" e nome.',
+  'Setas movem e marcam, pulando as indisponíveis. Só a marcada (ou a primeira disponível) entra no Tab.',
+  'A marcada muda fundo, borda e texto, não só a cor (WCAG 1.4.1).',
+  'Com contagem, o nome é lido junto: “Jogaria, 3 pessoas”.',
+  'Altura mínima de 44px (WCAG 2.5.8). A só leitura não é alvo de toque e fica com 32px.',
+  'Na só leitura, o leitor de tela ouve um item de lista com o resultado: “2 pararam, incluindo você”.',
+  'Com “aumentar contraste”, a marcada ganha borda de 3px na cor de destaque do sistema.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />

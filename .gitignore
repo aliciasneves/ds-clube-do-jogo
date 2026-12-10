@@ -1,22 +1,33 @@
 # Dependências
 node_modules/
 
-# Builds
-storybook-static/
+# Builds e cobertura
 dist/
+storybook-static/
+coverage/
 
-# Logs e cache
-*.log
-npm-debug.log*
+# Caches e logs
 .cache/
 .vite/
-
-# Sistema e editores
-.DS_Store
-.idea/
-.vscode/*
-!.vscode/extensions.json
+*.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Variáveis de ambiente
 .env
 .env.*
+!.env.example
+!.env.*.example
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Configurações locais
+.claude/settings.local.json
