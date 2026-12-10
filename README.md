@@ -65,7 +65,3 @@ Execute na raiz do projeto:
 - Edite os tokens em `design-system/tokens/` e execute `npm run tokens` na raiz. Os arquivos em `design-system/src/generated/tokens/` são gerados automaticamente.
 - Use tokens semânticos de cor (`--cj-theme-*` e `--cj-component-*`) nos componentes.
 - Controles que exibem apenas ícones precisam de um nome acessível.
-
-## Documentação
-
-- [Registro de IA](registro-de-ia/registro-de-ia.md)
