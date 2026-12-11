@@ -10,7 +10,7 @@ const pathfinder = { title: 'Pathfinder: Wrath of the Righteous', year: 2021, co
 /** Guarda o status escolhido, como a tela do clube faria. */
 function WithStatus(props: ClubGameCardProps) {
   const [status, setStatus] = useState<GameStatus | undefined>(props.status);
-  const base = props.progress ?? { playing: 0, stopped: 0, finished: 0 };
+  const base = props.progress ?? { playing: 0, stopped: 0, abandoned: 0, finished: 0 };
   const progress = { ...base };
   if (props.status) progress[props.status] -= 1;
   if (status) progress[status] += 1;
@@ -26,7 +26,7 @@ const meta = {
     variant: 'current',
     period: 'Nov/2026',
     daysLeft: 6,
-    progress: { playing: 9, stopped: 2, finished: 4 },
+    progress: { playing: 9, stopped: 2, abandoned: 1, finished: 4 },
     status: 'playing',
     onPublish: fn(),
     onStatusChange: fn(),
@@ -46,6 +46,9 @@ export const Current: Story = {
     await expect(args.onPublish).toHaveBeenCalled();
     await userEvent.click(c.getByRole('radio', { name: /Parei/ }));
     await expect(c.getByRole('radio', { name: 'Parei, 3 pararam' })).toHaveAttribute('aria-checked', 'true');
+    await userEvent.click(c.getByRole('radio', { name: /Abandonei/ }));
+    await expect(c.getByRole('radio', { name: 'Abandonei, 2 abandonaram' })).toHaveAttribute('aria-checked', 'true');
+    await expect(c.getByRole('radio', { name: 'Parei, 2 pararam' })).toHaveAttribute('aria-checked', 'false');
   },
 };
 
@@ -66,11 +69,12 @@ export const NoGenres: Story = {
 
 export const Month: Story = {
   name: 'Mês passado',
-  args: { game: witcher, variant: 'month', period: 'Outubro 2026', status: 'finished', progress: { playing: 3, stopped: 4, finished: 8 } },
+  args: { game: witcher, variant: 'month', period: 'Outubro 2026', status: 'finished', progress: { playing: 3, stopped: 4, abandoned: 2, finished: 8 } },
   render: (a) => <ClubGameCard {...a} />,
   play: async ({ canvasElement }) => {
     const c = within(canvasElement);
     await expect(c.getByRole('list', { name: 'Progresso do clube' })).toHaveTextContent('8 finalizaram, incluindo você');
+    await expect(c.getByRole('list', { name: 'Progresso do clube' })).toHaveTextContent('2 abandonaram');
     await expect(c.queryByRole('button', { name: 'Publicar' })).toBeNull();
   },
 };

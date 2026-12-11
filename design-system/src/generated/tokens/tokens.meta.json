@@ -614,6 +614,78 @@
     "description": "Contorno dos filtros sem seleção"
   },
   {
+    "name": "cj-component-drawer-background",
+    "path": [
+      "drawer",
+      "background"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#060310",
+    "ref": "{color.background.default}",
+    "description": "Fundo do drawer: o mesmo da página, para ler como uma tela que sobe"
+  },
+  {
+    "name": "cj-component-drawer-border",
+    "path": [
+      "drawer",
+      "border"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "ref": "{color.border.default}",
+    "description": "Contorno fino no topo do drawer e divisores entre grupos"
+  },
+  {
+    "name": "cj-component-drawer-scrim",
+    "path": [
+      "drawer",
+      "scrim"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "ref": "{color.background.overlay.scrim}",
+    "description": "Véu que escurece a tela atrás do drawer"
+  },
+  {
+    "name": "cj-component-drawer-radius",
+    "path": [
+      "drawer",
+      "radius"
+    ],
+    "tier": "component",
+    "type": "dimension",
+    "value": "1.625rem",
+    "ref": "{border-radius.xl}",
+    "description": "Cantos de cima do drawer"
+  },
+  {
+    "name": "cj-component-drawer-item-tile",
+    "path": [
+      "drawer",
+      "item-tile"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "ref": "{color.background.default-raised}",
+    "description": "Fundo do quadrado de ícone ou imagem nas linhas do drawer"
+  },
+  {
+    "name": "cj-component-drawer-item-news",
+    "path": [
+      "drawer",
+      "item-news"
+    ],
+    "tier": "component",
+    "type": "color",
+    "value": "#9249f7",
+    "ref": "{color.background.brand}",
+    "description": "Ponto de novidade nas linhas do drawer"
+  },
+  {
     "name": "cj-color-neutral-white",
     "path": [
       "color",

@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { useState } from 'react';
 import { expect, userEvent, within } from '@storybook/test';
-import { IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconCheck, IconCheckFilled } from '../../../icons';
+import { IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconPlayerStop, IconPlayerStopFilled, IconCheck, IconCheckFilled } from '../../../icons';
 import { ChoiceGroup, type Choice } from './ChoiceGroup';
 
 function Controlled(p: { label: string; options: Choice[]; appearance?: 'text' | 'icon'; surface?: 'default' | 'card'; showLabel?: boolean; initial?: string | null }) {
@@ -17,6 +17,7 @@ const rsvp: Choice[] = [
 const status: Choice[] = [
   { value: 'playing', label: 'Jogando', count: 9, countLabel: '9 jogando', icon: <IconPlayerPlay size={20} />, selectedIcon: <IconPlayerPlayFilled size={20} /> },
   { value: 'stopped', label: 'Parei', count: 2, countLabel: '2 pararam', icon: <IconPlayerPause size={20} />, selectedIcon: <IconPlayerPauseFilled size={20} /> },
+  { value: 'abandoned', label: 'Abandonei', count: 1, countLabel: '1 abandonou', icon: <IconPlayerStop size={20} />, selectedIcon: <IconPlayerStopFilled size={20} /> },
   { value: 'finished', label: 'Finalizei', count: 4, countLabel: '4 finalizaram', icon: <IconCheck size={20} />, selectedIcon: <IconCheckFilled size={20} /> },
 ];
 

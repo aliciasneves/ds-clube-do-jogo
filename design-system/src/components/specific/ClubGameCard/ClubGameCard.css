@@ -29,7 +29,8 @@
 
 /* Texto */
 .cj-club-game__info { display: flex; flex-direction: column; flex: 1; min-inline-size: 0; }
-.cj-club-game__info--spread { justify-content: space-between; gap: var(--cj-theme-space-4); }
+/* Jogo do mês e mês passado: texto e Publicar juntos, centralizados na altura da capa. */
+.cj-club-game__info--centered { justify-content: center; gap: var(--cj-theme-space-4); }
 .cj-club-game__overline {
   margin: 0;
   font-family: var(--cj-theme-typography-meta-md-font-family);
@@ -51,7 +52,7 @@
 .cj-club-game__title { font-size: var(--cj-component-club-game-card-title-size); line-height: var(--cj-component-club-game-card-title-line-height); }
 .cj-club-game__shelf-title { font-size: var(--cj-component-club-game-card-shelf-title-size); line-height: var(--cj-component-club-game-card-shelf-title-line-height); }
 .cj-club-game__year {
-  margin: 0;
+  margin: var(--cj-theme-space-1) 0 0;
   font-family: var(--cj-theme-typography-body-sm-font-family);
   font-size: var(--cj-theme-typography-body-sm-font-size);
   line-height: var(--cj-theme-typography-body-sm-line-height);

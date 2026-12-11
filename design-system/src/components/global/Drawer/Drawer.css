@@ -1,0 +1,140 @@
+/*
+ * Drawer: painel que sobe da borda de baixo sobre um véu escuro.
+ * Cobre a janela; com `container`, cobre só o elemento posicionado que o recebe.
+ */
+.cj-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.cj-drawer--contained { position: absolute; }
+/* Saindo: a tela de trás já recebe toques enquanto o drawer desce. */
+.cj-drawer--leaving { pointer-events: none; }
+/* Montado no body, o drawer fica fora do .cj-root do app; o anel de foco é declarado aqui também. */
+.cj-drawer :focus-visible {
+  outline: var(--cj-component-focus-ring-width) solid var(--cj-component-focus-ring-color);
+  outline-offset: var(--cj-component-focus-ring-offset);
+}
+
+.cj-drawer__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--cj-component-drawer-scrim);
+}
+
+.cj-drawer__sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  inline-size: 100%;
+  max-inline-size: 40rem;
+  /* Sempre sobra um pedaço da tela em cima, para o drawer ler como algo que está por cima dela. */
+  max-block-size: calc(100% - var(--cj-theme-space-12));
+  margin-inline: auto;
+  border: var(--cj-theme-border-width-hairline) solid var(--cj-component-drawer-border);
+  border-block-end: 0;
+  border-start-start-radius: var(--cj-component-drawer-radius);
+  border-start-end-radius: var(--cj-component-drawer-radius);
+  background: var(--cj-component-drawer-background);
+  color: var(--cj-theme-color-content-default);
+}
+
+/* O topo também é a alça: arrastar para baixo fecha. */
+.cj-drawer__header {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--cj-theme-space-3);
+  padding: var(--cj-theme-space-4) var(--cj-theme-space-4) var(--cj-theme-space-2);
+  touch-action: none;
+}
+.cj-drawer__title {
+  margin: 0;
+  min-inline-size: 0;
+  color: var(--cj-theme-color-content-default-strong);
+  font: var(--cj-theme-typography-title-lg-font-weight) var(--cj-theme-typography-title-lg-font-size) / var(--cj-theme-typography-title-lg-line-height) var(--cj-theme-typography-title-lg-font-family);
+}
+
+/* O conteúdo rola dentro do drawer quando passa da altura. `--cj-drawer-inset-bottom` afasta o fim da borda de baixo (ex.: barra do sistema). */
+.cj-drawer__body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--cj-theme-space-2) var(--cj-theme-space-4) calc(var(--cj-theme-space-6) + var(--cj-drawer-inset-bottom, env(safe-area-inset-bottom, 0px)));
+}
+
+.cj-drawer__divider {
+  margin-block: var(--cj-theme-space-3);
+  border-block-start: var(--cj-theme-border-width-hairline) solid var(--cj-component-drawer-border);
+}
+
+/* ---------- DrawerItem ---------- */
+
+/* A linha passa um pouco para os lados, para o fundo do hover não encostar no texto. */
+.cj-drawer-item {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: var(--cj-theme-space-3);
+  box-sizing: border-box;
+  inline-size: calc(100% + 2 * var(--cj-theme-space-2));
+  min-block-size: 64px;
+  margin-inline: calc(-1 * var(--cj-theme-space-2));
+  padding: var(--cj-theme-space-2);
+  border: 0;
+  border-radius: var(--cj-theme-border-radius-lg);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color var(--cj-theme-animation-duration-quick) var(--cj-theme-animation-easing-out);
+}
+.cj-drawer-item:hover { background: var(--cj-theme-color-background-default-subtle); }
+.cj-drawer .cj-drawer-item:focus-visible { outline-offset: -2px; }
+
+.cj-drawer-item__tile {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: var(--cj-theme-target-default);
+  block-size: var(--cj-theme-target-default);
+  overflow: hidden;
+  border-radius: var(--cj-theme-border-radius-md);
+  background: var(--cj-component-drawer-item-tile);
+}
+.cj-drawer-item__tile > img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+.cj-drawer-item__texts { flex: 1; display: grid; gap: 2px; min-inline-size: 0; }
+.cj-drawer-item__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: var(--cj-theme-typography-body-md-font-weight) var(--cj-theme-typography-body-md-font-size) / var(--cj-theme-typography-body-md-line-height) var(--cj-theme-typography-body-md-font-family);
+}
+.cj-drawer-item__desc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--cj-theme-space-3);
+  color: var(--cj-theme-color-content-default-subtle);
+  font: var(--cj-theme-typography-meta-md-font-weight) var(--cj-theme-typography-meta-md-font-size) / var(--cj-theme-typography-meta-md-line-height) var(--cj-theme-typography-meta-md-font-family);
+}
+.cj-drawer-item__news { display: inline-flex; align-items: center; gap: var(--cj-theme-space-1); color: var(--cj-theme-color-content-default); }
+.cj-drawer-item__dot {
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: var(--cj-theme-border-radius-full);
+  background: var(--cj-component-drawer-item-news);
+}
+.cj-drawer-item__check { flex: none; display: inline-flex; color: var(--cj-theme-color-content-default); }
+
+@media (forced-colors: active) {
+  .cj-drawer :focus-visible { outline-color: Highlight; }
+  .cj-drawer__sheet { border-color: CanvasText; }
+  .cj-drawer-item[aria-current='true'] { outline: 2px solid Highlight; }
+}

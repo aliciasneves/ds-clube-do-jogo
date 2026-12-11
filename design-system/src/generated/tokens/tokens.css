@@ -335,4 +335,10 @@
   --cj-component-tag-genre-background: var(--cj-theme-color-background-brand); /* Cor da tag de gênero quando o jogo não define outra */
   --cj-component-tag-genre-text: var(--cj-theme-color-content-media); /* Texto da tag de gênero */
   --cj-component-filter-chip-border: var(--cj-theme-color-border-control-subtle); /* Contorno dos filtros sem seleção */
+  --cj-component-drawer-background: var(--cj-theme-color-background-default); /* Fundo do drawer: o mesmo da página, para ler como uma tela que sobe */
+  --cj-component-drawer-border: var(--cj-theme-color-border-default); /* Contorno fino no topo do drawer e divisores entre grupos */
+  --cj-component-drawer-scrim: var(--cj-theme-color-background-overlay-scrim); /* Véu que escurece a tela atrás do drawer */
+  --cj-component-drawer-radius: var(--cj-theme-border-radius-xl); /* Cantos de cima do drawer */
+  --cj-component-drawer-item-tile: var(--cj-theme-color-background-default-raised); /* Fundo do quadrado de ícone ou imagem nas linhas do drawer */
+  --cj-component-drawer-item-news: var(--cj-theme-color-background-brand); /* Ponto de novidade nas linhas do drawer */
 }

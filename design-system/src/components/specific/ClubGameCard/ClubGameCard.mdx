@@ -13,7 +13,7 @@ Mostra um jogo do clube com o contexto do clube: o mês, o progresso de quem jog
 ## Variantes
 
 ### Jogo do mês
-`current`. Fica no topo da aba Agora enquanto o mês está em andamento. Mostra o prazo, o botão Publicar e o seu status. O número de cada status já conta você.
+`current`. Fica no topo da aba Agora enquanto o mês está em andamento. Mostra o prazo, o botão Publicar e o seu status. O número de cada status já conta você. O texto e o Publicar ficam juntos, centralizados na altura da capa.
 
 ### Sem gêneros
 As pílulas só aparecem quando o jogo tem gêneros cadastrados. Quando não cabem na linha, as que sobram viram uma pílula “+N”.
@@ -25,7 +25,7 @@ As pílulas só aparecem quando o jogo tem gêneros cadastrados. Quando não cab
 
 <Canvas of={Stories.Month} />
 
-Quem não marcou status no mês vê as três contagens sem destaque.
+Quem não marcou status no mês vê as quatro contagens sem destaque.
 
 <Canvas of={Stories.MonthNone} />
 
@@ -59,6 +59,7 @@ No jogo do mês, Publicar é o único botão de destaque. O status fica abaixo, 
 No jogo do mês, use o mês abreviado com o prazo: “Nov/2026 · faltam 6 dias”. Na estante e em meses passados, use o mês por extenso: “Novembro 2026”.
 
 ## Conteúdo
+- Status, nesta ordem: Jogando, Parei, Abandonei e Finalizei. Parei é uma pausa: a pessoa pretende voltar. Abandonei é desistir do jogo. Os ícones seguem os controles de um player (▶ ❚❚ ■) e o ✓ fecha o jogo.
 - Título: nome oficial do jogo. Em até duas linhas nos cartões; numa linha só, truncado, no mosaico.
 - Nota: de 0 a 5, em meios, escrita com vírgula: “4,5”.
 - Finalizaram: “4/15 finalizaram”, quem finalizou sobre o total de membros.
@@ -66,7 +67,7 @@ No jogo do mês, use o mês abreviado com o prazo: “Nov/2026 · faltam 6 dias�
 ## Acessibilidade
 <Checklist items={[
   'No jogo do mês, o título é o link do cartão e a área clicável cobre tudo. Publicar e o status ficam por cima, cada um com seu próprio foco.',
-  'O status é um grupo de opções com nome: “Seu status no jogo”. Cada opção diz o total: “Parei, 2 pararam”.',
+  'O status é um grupo de opções com nome: “Seu status no jogo”. Cada opção diz o total: “Parei, 2 pararam”, “Abandonei, 1 abandonou”.',
   'Na estante, o cartão é um link só. O nome dele é o próprio texto do cartão, na ordem em que aparece: “Novembro 2026, Grand Theft Auto VI, Nota do clube: 4,5, 4/15 finalizaram” (WCAG 2.5.3).',
   'As estrelas e o ícone de pessoas são decorativos: a nota e o total vêm escritos ao lado.',
   'O progresso de meses passados é uma lista com nome, e cada item é lido por extenso. O seu status inclui você: “8 finalizaram, incluindo você”.',

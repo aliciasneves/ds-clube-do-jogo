@@ -276,5 +276,37 @@
       "$type": "color",
       "$description": "Contorno dos filtros sem seleção"
     }
+  },
+  "drawer": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background.default}",
+      "$description": "Fundo do drawer: o mesmo da página, para ler como uma tela que sobe"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$description": "Contorno fino no topo do drawer e divisores entre grupos"
+    },
+    "scrim": {
+      "$type": "color",
+      "$value": "{color.background.overlay.scrim}",
+      "$description": "Véu que escurece a tela atrás do drawer"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{border-radius.xl}",
+      "$description": "Cantos de cima do drawer"
+    },
+    "item-tile": {
+      "$type": "color",
+      "$value": "{color.background.default-raised}",
+      "$description": "Fundo do quadrado de ícone ou imagem nas linhas do drawer"
+    },
+    "item-news": {
+      "$type": "color",
+      "$value": "{color.background.brand}",
+      "$description": "Ponto de novidade nas linhas do drawer"
+    }
   }
 }

@@ -31,9 +31,11 @@ jobs:
       - name: Gerar Storybook
         run: npm run build-storybook -- --output-dir dist/storybook
 
+      - name: Gerar protótipo
+        run: npm run build-prototype
+
       - name: Preparar site
         run: |
-          cp -R prototype dist/prototype
           cp index.html dist/index.html
           touch dist/.nojekyll
 
