@@ -8,6 +8,8 @@ export interface TabItem {
   label: string;
   /** Ícone opcional; se `iconOnly`, o `label` vira o nome acessível. */
   icon?: ReactNode;
+  /** Ícone da aba selecionada (ex.: a versão preenchida), como no TabBar. Sem ele, usa `icon`. */
+  activeIcon?: ReactNode;
   /** Ponto de novidade. Anunciado via `dotLabel`. */
   dot?: boolean;
   dotLabel?: string;
@@ -88,7 +90,7 @@ export function SegmentedTabs({ items, value, onChange, label, iconOnly, labelOn
               onKeyDown={(e) => move(e, i)}
               className="cj-tabs__tab"
             >
-              {t.icon && <span aria-hidden="true" className="cj-tabs__icon">{t.icon}</span>}
+              {t.icon && <span aria-hidden="true" className="cj-tabs__icon">{selected && t.activeIcon ? t.activeIcon : t.icon}</span>}
               <span className={t.icon && (iconOnly || (labelOnSelected && !selected)) ? 'cj-visually-hidden' : undefined}>{t.label}</span>
               {t.dot && (
                 <>

@@ -1,4 +1,6 @@
-/* ChoiceButton: uma opção de escolha única. A opção marcada muda fundo, borda e texto, não só a cor (WCAG 1.4.1). */
+/* ChoiceButton: uma opção de escolha única. A opção marcada muda fundo, borda e texto, não só a cor (WCAG 1.4.1).
+ * As opções dividem a linha em partes iguais, mas nunca ficam menores que o próprio conteúdo:
+ * uma opção com texto mais longo ganha o espaço que precisa e nada é cortado. */
 .cj-choice-btn {
   appearance: none;
   flex: 1;
@@ -6,7 +8,7 @@
   align-items: center;
   justify-content: center;
   gap: var(--cj-theme-space-2);
-  min-inline-size: 0;
+  min-inline-size: max-content;
   min-block-size: var(--cj-theme-target-default);
   padding-inline: var(--cj-theme-space-3);
   border: var(--cj-theme-border-width-md) solid transparent;

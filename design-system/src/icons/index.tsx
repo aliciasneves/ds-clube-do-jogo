@@ -117,6 +117,7 @@ export const IconPlayerPauseFilled = make('PlayerPauseFilled');
 export const IconPlayerPlay = make('PlayerPlay');
 export const IconPlayerPlayFilled = make('PlayerPlayFilled');
 export const IconPlayerStop = make('PlayerStop');
+export const IconPlayerStopFilled = make('PlayerStopFilled');
 export const IconPlaylistAdd = make('PlaylistAdd');
 export const IconPlus = make('Plus');
 export const IconQuestionMark = make('QuestionMark');

@@ -51,3 +51,16 @@ export const CreatePanel: Story = {
 };
 
 export const Collapsed: Story = { name: 'Recolhida', args: { collapsed: true } };
+
+export const CollapsedCreate: Story = {
+  name: 'Recolhida com o Criar aberto',
+  args: { collapsed: true },
+  parameters: { stageHeight: 296 },
+  play: async ({ canvasElement }) => {
+    const c = within(canvasElement);
+    const fab = c.getByRole('button', { name: 'Criar' });
+    await userEvent.click(fab);
+    await expect(fab).toHaveAttribute('aria-expanded', 'true');
+    await c.findByRole('dialog', { name: 'Criar' });
+  },
+};

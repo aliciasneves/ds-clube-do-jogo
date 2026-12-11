@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef, useState, type ReactElement, type MouseEvent, 
 import { motion } from 'motion/react';
 import {
   IconUsers,
-  IconPlus, IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconCheck, IconCheckFilled,
+  IconPlus, IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconPlayerStop, IconPlayerStopFilled, IconCheck, IconCheckFilled,
   IconStar, IconStarFilled, IconStarHalfFilled,
 } from '../../../icons';
 import { pressable } from '../../../motion/motion';
@@ -15,7 +15,8 @@ import { ChoiceButton } from '../../global/ChoiceButton/ChoiceButton';
 import { ChoiceGroup, type Choice } from '../../global/ChoiceGroup/ChoiceGroup';
 import './ClubGameCard.css';
 
-export type GameStatus = 'playing' | 'stopped' | 'finished';
+/** `stopped`: pausou e pode voltar. `abandoned`: desistiu do jogo. */
+export type GameStatus = 'playing' | 'stopped' | 'abandoned' | 'finished';
 
 export interface ClubGame {
   title: string;
@@ -63,6 +64,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 const STATUS: { value: GameStatus; label: string; one: string; many: string; icon: ReactElement; filled: ReactElement }[] = [
   { value: 'playing', label: 'Jogando', one: 'jogando', many: 'jogando', icon: <IconPlayerPlay size={20} />, filled: <IconPlayerPlayFilled size={20} /> },
   { value: 'stopped', label: 'Parei', one: 'parou', many: 'pararam', icon: <IconPlayerPause size={20} />, filled: <IconPlayerPauseFilled size={20} /> },
+  { value: 'abandoned', label: 'Abandonei', one: 'abandonou', many: 'abandonaram', icon: <IconPlayerStop size={20} />, filled: <IconPlayerStopFilled size={20} /> },
   { value: 'finished', label: 'Finalizei', one: 'finalizou', many: 'finalizaram', icon: <IconCheck size={20} />, filled: <IconCheckFilled size={20} /> },
 ];
 
@@ -148,7 +150,7 @@ export function ClubGameCard({
 
   const left = daysLeft === undefined ? null : daysLeft === 0 ? 'último dia' : daysLeft === 1 ? 'falta 1 dia' : `faltam ${daysLeft} dias`;
   const overline = variant === 'current' && left ? `${period} · ${left}` : period;
-  const counts = progress ?? { playing: 0, stopped: 0, finished: 0 };
+  const counts = progress ?? { playing: 0, stopped: 0, abandoned: 0, finished: 0 };
   const choices: Choice[] = STATUS.map((s) => ({
     value: s.value, label: s.label, count: counts[s.value], countLabel: plural(counts[s.value], s.one, s.many), icon: s.icon, selectedIcon: s.filled,
   }));
@@ -158,7 +160,7 @@ export function ClubGameCard({
       {backdrop}
       <div className="cj-club-game__row">
         <ClubGameCover title={game.title} cover={game.cover} hue={hue ?? undefined} width={128} decorative />
-        <div className="cj-club-game__info cj-club-game__info--spread">
+        <div className="cj-club-game__info cj-club-game__info--centered">
           <div>
             <p className="cj-club-game__overline">{overline}</p>
             <h3 className="cj-club-game__title">

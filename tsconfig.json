@@ -12,10 +12,15 @@
       "ES2020",
       "DOM",
       "DOM.Iterable"
-    ]
+    ],
+    "paths": {
+      "@clube-do-jogo/design-system": ["./design-system/src/index.ts"],
+      "@clube-do-jogo/design-system/*": ["./design-system/src/*"]
+    }
   },
   "include": [
     "design-system/src",
+    "prototype/src",
     ".storybook"
   ]
 }

@@ -1,7 +1,10 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { useState } from 'react';
 import { expect, userEvent, within } from '@storybook/test';
-import { IconArticle, IconDeviceGamepad2, IconListDetails, IconUsers, IconChecklist, IconBooks } from '../../../icons';
+import {
+  IconArticle, IconDeviceGamepad2, IconDeviceGamepad2Filled, IconListDetails, IconUsers, IconUsersFilled,
+  IconListCheck, IconListCheckFilled, IconBooks, IconBooksFilled,
+} from '../../../icons';
 import { SegmentedTabs, type TabItem } from './SegmentedTabs';
 
 const ic = (C: typeof IconArticle) => <C size={20} stroke={2} />;
@@ -61,10 +64,10 @@ export const IconOnly: Story = {
       appearance="underline"
       labelOnSelected
       items={[
-        { key: 'now', label: 'Agora', icon: ic(IconDeviceGamepad2), panel: <p>Jogo do mês</p> },
-        { key: 'activity', label: 'Atividades', icon: ic(IconChecklist), dot: true, dotLabel: 'votação pendente', panel: <p>Atividades</p> },
-        { key: 'members', label: 'Membros', icon: ic(IconUsers), panel: <p>Membros</p> },
-        { key: 'shelf', label: 'Estante', icon: ic(IconBooks), panel: <p>Estante</p> },
+        { key: 'now', label: 'Agora', icon: ic(IconDeviceGamepad2), activeIcon: ic(IconDeviceGamepad2Filled), panel: <p>Jogo do mês</p> },
+        { key: 'activity', label: 'Atividades', icon: ic(IconListCheck), activeIcon: ic(IconListCheckFilled), dot: true, dotLabel: 'votação pendente', panel: <p>Atividades</p> },
+        { key: 'members', label: 'Membros', icon: ic(IconUsers), activeIcon: ic(IconUsersFilled), panel: <p>Membros</p> },
+        { key: 'shelf', label: 'Estante', icon: ic(IconBooks), activeIcon: ic(IconBooksFilled), panel: <p>Estante</p> },
       ]}
     />
   ),

@@ -38,10 +38,10 @@ O sistema usa modo escuro, com os temas roxo, vermelho e rosa.
 Em outro terminal, na raiz do projeto:
 
 ```bash
-npx serve prototype
+npm run prototype
 ```
 
-Abra o endereço exibido no terminal, normalmente [localhost:3000](http://localhost:3000). O protótipo já está compilado. O `npx` baixa o servidor estático [serve](https://github.com/vercel/serve) quando necessário.
+Abra [localhost:5173](http://localhost:5173). O protótipo é um app React feito com [Vite](https://vite.dev) que importa componentes, ícones e tokens direto de `design-system/src`, então uma mudança no design system aparece no protótipo na hora.
 
 ## Outros comandos
 
@@ -52,12 +52,15 @@ Execute na raiz do projeto:
 | `npm run tokens` | Gera os arquivos de tokens e verifica o contraste |
 | `npm run test:a11y` | Verifica o contraste dos tokens já gerados |
 | `npm run build-storybook` | Gera o Storybook estático em `storybook-static/` |
+| `npm run build-prototype` | Gera o protótipo estático em `dist/prototype/` |
 
 ## Estrutura
 
 | Caminho | Conteúdo |
 | --- | --- |
-| `prototype/` | Protótipo compilado, imagens e fontes |
+| `prototype/` | Protótipo em React (Vite), que usa os componentes de `design-system/src` |
+| `prototype/src/screens/` | Telas do protótipo: Clube, Explorar e votação |
+| `prototype/src/data.ts` | Dados de exemplo do protótipo |
 | `package.json` e `package-lock.json` | Dependências e comandos do projeto |
 | `.storybook/` | Configuração do Storybook |
 | `design-system/` | Componentes React, tokens, assets e exemplos |

@@ -1,7 +1,7 @@
 import { useState, type ReactElement } from 'react';
 import type { Meta, StoryObj } from '@storybook/react';
 import { expect, fn, userEvent, within } from '@storybook/test';
-import { IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconCheck, IconCheckFilled } from '../../../icons';
+import { IconPlayerPlay, IconPlayerPlayFilled, IconPlayerPause, IconPlayerPauseFilled, IconPlayerStop, IconPlayerStopFilled, IconCheck, IconCheckFilled } from '../../../icons';
 import { ChoiceButton, useChoiceGroupKeys, type ChoiceButtonProps, type ChoiceButtonTone } from './ChoiceButton';
 import { Stage } from '../../../docs/DocBlocks';
 
@@ -34,6 +34,7 @@ const votes = [
 const status = [
   { value: 'playing', label: 'Jogando', icon: <IconPlayerPlay size={20} />, selectedIcon: <IconPlayerPlayFilled size={20} />, count: 9, countLabel: '9 jogando' },
   { value: 'stopped', label: 'Parei', icon: <IconPlayerPause size={20} />, selectedIcon: <IconPlayerPauseFilled size={20} />, count: 2, countLabel: '2 pararam' },
+  { value: 'abandoned', label: 'Abandonei', icon: <IconPlayerStop size={20} />, selectedIcon: <IconPlayerStopFilled size={20} />, count: 1, countLabel: '1 abandonou' },
   { value: 'finished', label: 'Finalizei', icon: <IconCheck size={20} />, selectedIcon: <IconCheckFilled size={20} />, count: 4, countLabel: '4 finalizaram' },
 ];
 

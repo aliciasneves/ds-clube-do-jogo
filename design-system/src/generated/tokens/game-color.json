@@ -390,5 +390,40 @@
     "colors": [
       "rgba(229, 213, 253, 0.25)"
     ]
+  },
+  {
+    "name": "--cj-component-drawer-background",
+    "value": "#060310",
+    "colors": [
+      "#060310"
+    ]
+  },
+  {
+    "name": "--cj-component-drawer-border",
+    "value": "rgba(229, 213, 253, 0.12)",
+    "colors": [
+      "rgba(229, 213, 253, 0.12)"
+    ]
+  },
+  {
+    "name": "--cj-component-drawer-scrim",
+    "value": "rgba(6, 1, 14, 0.6)",
+    "colors": [
+      "rgba(6, 1, 14, 0.6)"
+    ]
+  },
+  {
+    "name": "--cj-component-drawer-item-tile",
+    "value": "rgba(172, 117, 249, 0.14)",
+    "colors": [
+      "rgba(172, 117, 249, 0.14)"
+    ]
+  },
+  {
+    "name": "--cj-component-drawer-item-news",
+    "value": "#9249f7",
+    "colors": [
+      "#9249f7"
+    ]
   }
 ]

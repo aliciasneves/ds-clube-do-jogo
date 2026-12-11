@@ -29,7 +29,7 @@ export interface TabBarProps {
   onNavigate?: (key: string) => void;
   /** Ações do botão Criar. Abrem num painel de vidro que flutua acima da barra. */
   createActions: CreateAction[];
-  /** Recolhe a barra (ex.: ao rolar para baixo). Ela volta quando recebe foco. */
+  /** Recolhe a barra (ex.: ao rolar para baixo). Ela volta quando recebe foco pelo teclado; abrir o Criar não a traz de volta. */
   collapsed?: boolean;
   /** Véu escuro atrás da barra, como no app: o conteúdo que passa por baixo escurece e o vidro fica legível. Desligue só se a tela já tiver o seu. */
   fade?: boolean;
@@ -58,7 +58,8 @@ export function TabBar({ items, current, onNavigate, createActions, collapsed = 
   const [pillW, setPillW] = useState(0);
   const [open, setOpen] = useState(false);
   const [focusExpand, setFocusExpand] = useState(false);
-  const isCollapsed = collapsed && !open && !focusExpand;
+  // Abrir o Criar não traz a barra de volta: o botão fica onde está e o painel abre ao lado dele.
+  const isCollapsed = collapsed && !focusExpand;
   const panelH = 2 * 8 + ROW * createActions.length;
   useSpecular(surfaceRef);
 
@@ -170,7 +171,7 @@ export function TabBar({ items, current, onNavigate, createActions, collapsed = 
       <AnimatePresence>
         {open && (
           <motion.div
-            className="cj-tabbar__panel cj-glass cj-glass--strong"
+            className={`cj-tabbar__panel cj-glass cj-glass--strong${isCollapsed ? ' cj-tabbar__panel--low' : ''}`}
             role="dialog"
             aria-modal="true"
             aria-label="Criar"

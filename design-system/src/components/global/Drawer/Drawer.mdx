@@ -1,0 +1,63 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/blocks';
+import * as Stories from './Drawer.stories';
+import { Checklist } from '../../../docs/DocBlocks';
+
+<Meta of={Stories} />
+
+# Drawer
+
+Painel que sobe da borda de baixo sobre um véu escuro. Serve para escolhas e ações que não cabem na tela, como trocar de clube. Abra o exemplo para ver: o painel sobe em 300ms, o véu aparece junto e, ao fechar, os dois descem e somem.
+
+<Canvas of={Stories.Default} />
+
+## Anatomia
+- **Véu**: escurece a tela de trás. Tocar nele fecha o drawer.
+- **Topo**: título e botão Fechar. O topo também é a alça: arrastar para baixo fecha.
+- **Conteúdo**: rola dentro do drawer quando passa da altura. Sempre sobra um pedaço da tela em cima.
+- **DrawerItem**: linha com quadrado de imagem ou ícone, título, descrição, novidade com ponto roxo e ✓ na opção atual.
+- **DrawerDivider**: linha fina que separa grupos, como os clubes das ações de criar e entrar.
+
+## Exemplos
+
+### Na janela
+Sem `container`, o drawer vai para o fim da página e cobre a janela inteira. A página de trás para de rolar enquanto ele está aberto. Num celular, o drawer ocupa a largura toda; em telas largas, fica centralizado com até 640px.
+
+<Canvas of={Stories.FullWindow} />
+
+### Conteúdo longo
+O topo fica parado e só a lista rola.
+
+<Canvas of={Stories.LongContent} />
+
+### Numa área da tela
+Com `container`, o drawer cobre só o elemento que o recebe, que precisa ser posicionado. O protótipo usa assim, para o drawer ficar dentro da tela do celular. Os exemplos acima também.
+
+## Uso
+
+### Quando usar
+- Para escolher uma opção numa lista que não cabe num menu: trocar de clube, escolher uma lista.
+- Para um grupo de ações ligadas a uma escolha, como criar ou entrar num clube.
+
+### Quando não usar
+- Para poucas ações de um item. Use o [Menu](?path=/docs/componentes-gerais-menu--documentação).
+- Para criar conteúdo. Use o botão Criar da [TabBar](?path=/docs/componentes-gerais-tabbar--documentação).
+- Para uma tarefa que ocupa a tela toda. Abra uma tela nova.
+
+## Conteúdo
+- Título curto, que diga o que há dentro: “Seus clubes”, não “Selecione um clube”.
+- No DrawerItem, a descrição tem uma linha. A novidade é curta e conta algo: “1 atividade”.
+- Ações que levam a outro lugar começam com verbo: “Criar grupo”, “Entrar com código”.
+
+## Acessibilidade
+<Checklist items={[
+  'É um diálogo modal com nome: o título é o nome do diálogo para o leitor de tela.',
+  'Ao abrir, o foco vai para o item marcado com data-autofocus (ex.: o clube atual), senão para o primeiro item, senão para o Fechar.',
+  'Tab e Shift+Tab circulam só dentro do drawer.',
+  'Esc, o botão Fechar e um toque no véu fecham. O foco volta para o botão que abriu.',
+  'Arrastar para baixo é um atalho. Sempre há o botão Fechar, que não depende de gesto.',
+  'A opção atual é anunciada como atual (aria-current) e mostra o ✓. A novidade vem depois de uma vírgula para o leitor de tela.',
+  'Com “reduzir movimento”, o drawer só aparece e some, sem subir nem descer, e o arraste fica desligado.',
+]} />
+
+## Props
+<ArgTypes of={Stories} />
